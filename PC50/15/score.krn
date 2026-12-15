@@ -1,0 +1,726 @@
+**kern	**kern	**dynam
+*part1	*part1	*part1
+*staff2	*staff1	*
+*I"Piano	*	*
+*I'Pno.	*	*
+*clefF4	*clefG2	*
+*k[b-e-a-d-g-c-f-]	*k[b-e-a-d-g-c-f-]	*
+*C-:	*C-:	*
+*M4/4	*M4/4	*
+*met(c)	*met(c)	*
+=1	=1	=1
+*^	*	*
+!	!	!LO:TX:a:t=MARCIA FUNEBRE sulla morte d’un eroe	!
+8.E-L	4rGG	8.e-L	p
+16E-Jk	.	16e-Jk	.
+=	=	=	=
+*	*^	*	*
+4E- 4A- 4c-	1AA-	2AAA-\	4e-	.
+8.E-L 8.A- 8.c-	.	.	8.e-L	.
+16E-Jk 16A- 16c-	.	.	16e-Jk	.
+8.E-L 8.A- 8.c-	.	2AAA-\	8.e-L	.
+16E-K 16A- 16c-	.	.	16e-K	.
+8.E- 8.Gn 8.B-	.	.	8.e-	.
+16E-Jk 16A- 16c-	.	.	16e-Jk	.
+*	*v	*v	*	*
+=	=	=	=
+2.E- 2.B- 2.d-	8.EE-L	2.e-	.
+.	16EE-K	.	.
+.	8.GGn	.	.
+.	16BB-Jk	.	.
+.	4E-	.	.
+8.GnL 8.B-	8.D-L 8.E-	8.e-L	.
+16GJk 16B-	16D-Jk 16E-	16e-Jk	.
+=	=	=	=
+4A- 4c-	4C- 4E-	4e-	.
+8.A-L 8.c-	8.AA-L 8.E-	8.e-L	.
+16A-Jk 16c-	16AA-Jk 16E-	16e-Jk	.
+4B- 4d-	4GGn 4E-	4e-	.
+8.A-L 8.c-	8.AA-L 8.E-	8.e-L	.
+16A-Jk 16c-	16AA-Jk 16E-	16e-Jk	.
+=	=	=	=
+4Gn' 4B-	4EE-'` 4E-	4e-'`	.
+4G' 4B-	4EE-'` 4E-	4e-'`	.
+4G' 4B-	4EE-'` 4E-	4e-'`	.
+8.E-L	4rGG	8.e-L	.
+16E-Jk	.	16e-Jk	.
+=	=	=	=
+*	*^	*	*
+4E- 4A- 4c-	1AA-	2AAA-\	4e-	.
+!	!	!	!LO:TX:a:t=cresc.	!
+8.E-L 8.A- 8.c-	.	.	8.e-L	.
+16E-Jk 16A- 16c-	.	.	16e-Jk	.
+8.E-L 8.A- 8.c-	.	2AAA-\	8.e-L	.
+16E-K 16A- 16c-	.	.	16e-K	.
+8.E- 8.G-X 8.B-	.	.	8.e-	.
+16E-Jk 16Fn 16A-	.	.	16e-Jk	.
+*	*v	*v	*	*
+=	=	=	=
+2.E- 2.G- 2.B-	8.EE-L	2.e-	.
+.	16EE-K	.	.
+.	8.GG-	.	.
+.	16BB-Jk	.	.
+.	4E-	.	.
+8.G-L 8.c-	8.C-L	8.e-L	p
+16G-Jk 16c-	16C-Jk	16e-Jk	.
+=	=	=	=
+1ryy	4AA-	4A- 4c- 4e-	.
+.	8.FF-XL	8.A-L< 8.c-< 8.d-<	.
+.	16FF-Jk	16A-Jk< 16c-< 16d-<	.
+.	4GG-	4G-< 4c-< 4d-<	.
+.	8.GGG-L 8.GG-	8.F-XL< 8.G-< 8.B-< 8.d-<	.
+.	16GGG-Jk 16GG-	16F-Jk< 16G-< 16B-< 16d-<	.
+=	=	=	=
+4ryy	4CC-'` 4C-	4E-'`< 4G-< 4c-<	.
+4ryy	4CC-'` 4C-	4E-'`< 4G-< 4c-<	.
+4ryy	4CC-'` 4C-	4E-'`< 4G-< 4c-<	.
+8.F#XL	4rGG	8.f#XL	.
+16F#Jk	.	16f#Jk	.
+=	=	=	=
+*	*^	*	*
+!	!	!	!LO:TX:a:t=cresc.	!
+4F#X 4Bn 4dn	1BBn	2BBBn\	4f#X	.
+8.F#L 8.B 8.d	.	.	8.f#L	.
+16F#Jk 16B 16d	.	.	16f#Jk	.
+8.F#L 8.B 8.d	.	2BBB\	8.f#L	.
+16F#K 16B 16d	.	.	16f#K	.
+8.F# 8.A#X 8.c#X	.	.	8.f#	.
+16F#Jk 16B 16d	.	.	16f#Jk	.
+*	*v	*v	*	*
+=	=	=	=
+2.F#X 2.c#X	8.FFF#XL 8.FF#X	2.en 2.f#X	f
+.	16FFF#K 16FF#	.	.
+.	8.AAA#X 8.AA#X	.	.
+.	16CC#XJk 16C#X	.	.
+.	4FF#X 4F#X	.	.
+8.F#L 8.A#X 8.c#	8.EEnL 8.En	8.f#L	.
+16F#Jk 16A# 16c#	16EEJk 16E	16f#Jk	.
+=	=	=	=
+4F#X 4Bn 4dn	4DDn 4Dn	4f#X	.
+8.F#L 8.B 8.d	8.BBBnL 8.BBn	8.f#L	.
+16F#Jk 16B 16d	16BBBJk 16BB	16f#Jk	.
+4F# 4c#X 4en	4AAA#X 4AA#X	4f#	.
+8.F#L 8.B 8.d	8.BBBL 8.BB	8.f#L	.
+16F#Jk 16B 16d	16BBBJk 16BB	16f#Jk	.
+=	=	=	=
+4F#X' 4A#X 4c#X	4FFF#X'` 4FF#X	4f#X'`	.
+4F#' 4A# 4c#	4FFF#'` 4FF#	4f#'`	.
+4F#' 4A# 4c#	4FFF#'` 4FF#	4f#'`	.
+8.F#L	4rCC	8.f#L	p
+16F#Jk	.	16f#Jk	.
+=	=	=	=
+*	*^	*	*
+4F#X 4Bn 4dn	1BBn	2BBBn\	4f#X	.
+8.F#L 8.B 8.d	.	.	8.f#L	.
+16F#Jk 16B 16d	.	.	16f#Jk	.
+8.F#L 8.B 8.d	.	2BBB\	8.f#L	.
+16F#K 16B 16d	.	.	16f#K	.
+8.En 8.B 8.c#X	.	.	8.en	.
+16F#Jk 16B 16d	.	.	16f#Jk	.
+*	*v	*v	*	*
+=	=	=	=
+1ryy	8.EEnL	2.Gn 2.Bn 2.en 2.gn	.
+.	16EEK	.	.
+.	8.GGn	.	.
+.	16BBnJk	.	.
+.	4En	.	.
+!	!	!LO:TX:b:t=cresc.	!
+.	8.GGL 8.E	8.GL 8.B 8.e 8.g	.
+.	16GGJk 16E	16GJk 16B 16e 16g	.
+=	=	=	=
+1ryy	4AAn 4Dn 4F#X	4An 4dn 4f#X	.
+.	8.AAL 8.D 8.F#	8.AL 8.d 8.f#	.
+.	16AAJk 16D 16F#	16AJk 16d 16f#	.
+.	4AA 4C#X 4En	4A 4c#X 4en	.
+.	8.AAL 8.C# 8.E	8.AL 8.c# 8.e 8.an	.
+.	16AAJk 16C# 16E	16AJk 16c# 16e 16a	.
+=	=	=	=
+1ryy	4DDn'` 4Dn	4dn'`	p
+.	4DD'` 4D	4d'`	.
+.	4DD'` 4D	4d'`	.
+.	8.DL 8.A-X	8.fnL 8.cc-X	pp
+.	16DJk 16A-	16fJk 16cc-	.
+=	=	=	=
+*	*^	*	*
+1ryy	(2A-	4Dn\	(2fn 2cc-	.
+.	.	4D\	.	.
+.	4B-X	4D\	4f 4b-X	.
+.	4c-X)	4D\	4f) 4a-X	.
+=	=	=	=	=
+1ryy	8.B-L	8.E-'`\L	8.e-X'`L 8.gn	.
+.	16A-Jk	16Dn'`\Jk	16fn'`Jk 16cc-	.
+.	2A-	4D\	2f 2cc-	sf
+.	.	4D\	.	.
+.	8.B-L	8.D\L	8.fL 8.b-	.
+.	16c-Jk	16D\Jk	16fJk 16a-	.
+=	=	=	=	=
+!	!	!	!	!LO:DY:a
+1ryy	8.B-'L	8.E-'`\L	8.e-'`L 8.gn	ff
+.	16A-'K	16Dn'`\K	16fn'`K 16cc-X	.
+.	8.A-'	8.D'`\	8.f'` 8.cc-	.
+.	16A-'Jk	16D'`\Jk	16f'`Jk 16cc-	.
+.	8.A-'L	8.D'`\L	8.f'`L 8.cc-	.
+.	16A-'K	16D'`\K	16f'`K 16cc-	.
+.	8.B-'	8.D'`\	8.f'` 8.b-	.
+.	16c-'Jk	16D'`\Jk	16f'`Jk 16a-	.
+=	=	=	=	=
+1ryy	4B-'`	4E-'`\	4e-'` 4gn	.
+.	2F-X	2.ryy	2f-	sf
+.	(16E-LL	.	(16e-LL	.
+.	16D-	.	16d-X	.
+.	16C-	.	16c-	.
+.	16BB-JJ)	.	16B-JJ)	.
+=	=	=	=	=
+!	!	!	!	!LO:DY:a
+4ryy	1AA-	2AAA-\	4A-	fp
+8.E-L 8.A- 8.c-	.	.	8.e-L	.
+16E-Jk 16A- 16c-	.	.	16e-Jk	.
+8.E-L 8.A- 8.c-	.	2AAA-\	8.e-L	.
+16E-K 16A- 16c-	.	.	16e-K	.
+8.E- 8.Gn 8.B-	.	.	8.e-	.
+16E-Jk 16A- 16c-	.	.	16e-Jk	.
+*	*v	*v	*	*
+=	=	=	=
+2.E- 2.B- 2.d-	8.EE-'`L	2.e-	.
+.	16EE-'`K	.	.
+.	8.GGn'`	.	.
+.	16BB-'`Jk	.	.
+.	4E-	.	.
+8.E-L 8.Gn 8.B-	8.D-L	8.e-L	.
+16E-Jk 16G 16B-	16D-Jk	16e-Jk	.
+=	=	=	=
+*	*^	*	*
+*	*	*Xtuplet	*	*
+!	!	!LO:TUP:r=4.	!	!
+4E- 4A- 4c-	4.C-T	88%3C-yy	4e-	sf
+.	.	88%3D-yy	.	.
+.	.	88%3C-yy	.	.
+.	.	88%3D-yy	.	.
+.	.	88%3C-yy	.	.
+.	.	88%3D-yy	.	.
+.	.	88%3C-yy	.	.
+.	.	88%3D-yy	.	.
+8.E-L 8.A- 8.c-	.	.	8.e-L	.
+.	.	88%3C-yy	.	.
+.	.	88%3D-yy	.	.
+.	.	88%3C-yy	.	.
+.	16BB-LL	3...ryy	.	.
+16E-Jk 16A- 16c-	16AA-JJ	.	16e-Jk	.
+4E- 4B- 4d-	4GGn	.	4e-	.
+8.E-L 8.A- 8.c-	8.AA-L	.	8.e-L	.
+16E-Jk 16A- 16c-	16AA-Jk	.	16e-Jk	.
+*	*v	*v	*	*
+=	=	=	=
+4E-' 4Gn 4B-	4EE-'`	4e-'`	.
+4E-' 4G 4B-	4EE-'`	4e-'`	.
+4E-' 4G 4B-	4EE-'`	4e-'`	.
+8.E-L	4rEE	8.e-L	p
+16E-Jk	.	16e-Jk	.
+=	=	=	=
+*	*^	*	*
+4E- 4A- 4cn	1AA-	2AAA-\	4e-	.
+8.E-L 8.A- 8.c	.	.	8.e-L	.
+16E-Jk 16A- 16c	.	.	16e-Jk	.
+8.E-L 8.A- 8.c	.	2AAA-\	8.e-L	.
+16E-K 16A- 16c	.	.	16e-K	.
+8.D- 8.A- 8.B-	.	.	8.d-	.
+16E-Jk 16A- 16c	.	.	16e-Jk	.
+*	*v	*v	*	*
+=	=	=	=
+!	!	!LO:TX:b:t=cresc.	!
+2.F-X 2.A- 2.d-	8.DD-'`L	2.f-X	.
+.	16DD-'`K	.	.
+.	8.FF-'`	.	.
+.	16AA-'`Jk	.	.
+.	4D-	.	.
+4F- 4A- 4d-	4rGG	4f-	.
+=	=	=	=
+1ryy	8.r	2.d- 2.f- 2.b--X 2.dd-	f
+.	16BBB--X'`KL 16BB--X	.	.
+.	8.DD-'` 8.D-	.	.
+.	16FF-'`Jk 16F-	.	.
+.	4BB-- 4B--X	.	.
+.	4r	4d-'` 4f- 4b-- 4dd-	.
+=	=	=	=
+1ryy	8.r	2.b-X 2.dd- 2.ee- 2.bb-X	sf
+.	16GGn'`KL 16Gn	.	.
+.	8.BB-X'` 8.B-X	.	.
+.	16E-'`Jk 16e-	.	.
+.	4G'` 4gn	.	.
+.	4GG'` 4G	4b-'` 4dd- 4ee- 4bb-	.
+=	=	=	=
+1ryy	4AA-'` 4A-	4cc-'` 4ee- 4ccc-	ff
+.	4r	4r	.
+.	4DD-'` 4D-	4b-'` 4dd- 4ff- 4bb-	.
+.	4EE-'` 4E-	4gn'` 4b- 4dd- 4ggn	.
+=	=	=	=
+1ryy	4AAA-'` 4AA-	4a-'` 4cc- 4aa-	.
+.	4AAA-'` 4AA-	4C-'`< 4E-< 4A-<	.
+.	4AAA-'`	4AA-'`<	.
+.	4r	4ryy	.
+=!|:	=!|:	=!|:	=!|:
+*k[b-e-a-d-]	*	*k[b-e-a-d-]	*
+*A-:	*	*A-:	*
+1ryy	32AAA-LLL	32cLLL<	p
+.	32AA-	32E-<	.
+.	32AAA-	32c<	.
+.	32AA-	32E-<	.
+!	!	!LO:TX:b:t=cresc.	!
+.	32AAA-	32c<	.
+.	32AA-	32E-<	.
+.	32AAA-	32c<	.
+.	32AA-JJJ	32E-JJJ<	.
+.	32AAA-LLL	32cLLL<	.
+.	32AA-	32E-<	.
+.	32AAA-	32c<	.
+.	32AA-	32E-<	.
+.	32AAA-	32c<	.
+.	32AA-	32E-<	.
+.	32AAA-	32c<	.
+.	32AA-JJJ	32E-JJJ<	.
+.	8AAA-	8C< 8A-<	f
+.	16r	16r	.
+.	16A-'` 16c	16a-'` 16cc	ff
+.	8c'` 8e-	8cc'` 8ee-	.
+.	8r	8r	.
+=	=	=	=
+1ryy	32AAA-LLL	32cLLL<	p
+.	32AA-	32E-<	.
+.	32AAA-	32c<	.
+.	32AA-	32E-<	.
+!	!	!LO:TX:b:t=cresc.	!
+.	32AAA-	32c<	.
+.	32AA-	32E-<	.
+.	32AAA-	32c<	.
+.	32AA-JJJ	32E-JJJ<	.
+.	32AAA-LLL	32cLLL<	.
+.	32AA-	32E-<	.
+.	32AAA-	32c<	.
+.	32AA-	32E-<	.
+.	32AAA-	32c<	.
+.	32AA-	32E-<	.
+.	32AAA-	32c<	.
+.	32AA-JJJ	32E-JJJ<	.
+.	8AAA-	8C< 8A-<	f
+.	16r	16r	.
+*clefG2	*	*	*
+.	16a-'` 16cc	16aa-'` 16ccc	ff
+.	8cc'` 8ee-	8ccc'` 8eee-	.
+.	8r	8r	.
+*clefF4	*	*	*
+*clefF4	*	*	*
+=	=	=	=
+1ryy	8BB-'`	8B-'`	sf
+.	16r	16r	.
+*clefG2	*	*	*
+.	16e-'` 16g	16ee-'` 16gg	.
+.	8b-'`	8bb-'`	.
+.	8r	8r	.
+*clefF4	*	*	*
+.	8BB-'`	8B-'`	.
+.	16r	16r	.
+*clefG2	*	*	*
+.	16dn'` 16f	16ddn'` 16ff	.
+.	8b-'`	8bb-'`	.
+.	16r	16r	.
+*clefF4	*	*	*
+.	16BB-'` 16B-	16b-'`	.
+=	=	=	=
+1ryy	8E-'` 8e-	8ee-'`	.
+.	8r	16r	.
+.	.	16B-'`	.
+.	8EE-'` 8GG 8BB- 8E-	8e-'`	.
+.	8r	16r	.
+.	.	16BB-'`<	.
+.	8EE-'` 8GG	8E-'`<	.
+.	8r	8r	.
+.	4r	4r	.
+=:|!|:	=:|!|:	=:|!|:	=:|!|:
+1ryy	32EE-LLL	32d-XLLL	p
+.	32E-	32B-	.
+.	32EE-	32d-	.
+.	32E-	32B-	.
+!	!	!LO:TX:b:t=cresc.	!
+.	32EE-	32d-	.
+.	32E-	32B-	.
+.	32EE-	32d-	.
+.	32E-JJJ	32B-JJJ	.
+.	32EE-LLL	32d-LLL	.
+.	32E-	32B-	.
+.	32EE-	32d-	.
+.	32E-	32B-	.
+.	32EE-	32d-	.
+.	32E-	32B-	.
+.	32EE-	32d-	.
+.	32E-JJJ	32B-JJJ	.
+!	!	!	!LO:DY:a
+.	8EE-	8G 8B-	f
+.	16r	16r	.
+.	16G'` 16B-	16g'` 16b-	ff
+.	8B-'` 8d-	8b-'` 8dd-	.
+.	8r	8r	.
+=	=	=	=
+1ryy	32EE-LLL	32d-XLLL	p
+.	32E-	32B-	.
+.	32EE-	32d-	.
+.	32E-	32B-	.
+!	!	!LO:TX:b:t=cresc.	!
+.	32EE-	32d-	.
+.	32E-	32B-	.
+.	32EE-	32d-	.
+.	32E-JJJ	32B-JJJ	.
+.	32EE-LLL	32d-LLL	.
+.	32E-	32B-	.
+.	32EE-	32d-	.
+.	32E-	32B-	.
+.	32EE-	32d-	.
+.	32E-	32B-	.
+.	32EE-	32d-	.
+.	32E-JJJ	32B-JJJ	.
+.	8EE-	8G 8B-	f
+.	16r	16r	ff
+*clefG2	*	*	*
+.	16g'` 16b-	16gg'` 16bb-	.
+.	8b-'` 8dd-	8bb-'` 8ddd-	.
+.	8r	8r	.
+*clefF4	*	*	*
+*clefF4	*	*	*
+=	=	=	=
+1ryy	8AA-'` 8A-	8a-'`	sf
+.	16r	16r	.
+*clefG2	*	*	*
+.	16a-'` 16cc	16aa-'` 16ccc	.
+.	8ee-'`	8eee-'`	.
+.	8r	8r	.
+*clefF4	*	*	*
+.	8EE-'` 8E-	8e-'`	sf
+.	16r	16r	.
+*clefG2	*	*	*
+.	16g'` 16b-	16gg'` 16bb-	.
+.	8ee-'`	8eee-'`	.
+.	16r	16r	.
+*clefF4	*	*	*
+.	16E-'` 16e-	16ee-'`	.
+=	=	=	=
+1ryy	8A-'` 8a-	8aa-'`	.
+.	8r	16r	.
+.	.	16e-'`	.
+.	8AA-'` 8C 8E- 8A-	8a-'`	.
+.	8rGG	16r	.
+.	.	16E-'`<	.
+.	8AAA-'` 8CC 8EE- 8AA-	8A-'`<	.
+.	8rGG	8r	.
+.	4rGG	4r	.
+=:|!	=:|!	=:|!	=:|!
+8ryy	8A-'` 8a-	8aa-'`	.
+16ryy	8r	16r	.
+16ryy	.	16e-'`	.
+8ryy	8AA-'` 8C 8E- 8A-	8a-'`	.
+16ryy	8rGG	16r	.
+16ryy	.	16E-'`<	.
+8ryy	8AAA-'` 8CC 8EE- 8AA-	8A-'`<	.
+8ryy	8rGG	8r	.
+8.E-L	4rGG	8.e-L	p
+16E-Jk	.	16e-Jk	.
+=||	=||	=||	=||
+*k[b-e-a-d-g-c-f-]	*	*k[b-e-a-d-g-c-f-]	*
+*C-:	*	*C-:	*
+*	*^	*	*
+4E- 4A- 4c-	1AA-	2AAA-\	4e-	.
+8.E-L 8.A- 8.c-	.	.	8.e-L	.
+16E-Jk 16A- 16c-	.	.	16e-Jk	.
+8.E-L 8.A- 8.c-	.	2AAA-\	8.e-L	.
+16E-K 16A- 16c-	.	.	16e-K	.
+8.E- 8.Gn 8.B-	.	.	8.e-	.
+16E-Jk 16A- 16c-	.	.	16e-Jk	.
+*	*v	*v	*	*
+=	=	=	=
+2.E- 2.B- 2.d-	8.EE-L	2.e-	.
+.	16EE-K	.	.
+.	8.GGn	.	.
+.	16BB-Jk	.	.
+.	4E-	.	.
+8.GnL 8.B-	8.D-L 8.E-	8.e-L	.
+16GJk 16B-	16D-Jk 16E-	16e-Jk	.
+=	=	=	=
+4A- 4c-	4C- 4E-	4e-	.
+8.A-L 8.c-	8.AA-L 8.E-	8.e-L	.
+16A-Jk 16c-	16AA-Jk 16E-	16e-Jk	.
+4B- 4d-	4GGn 4E-	4e-	.
+8.A-L 8.c-	8.AA-L 8.E-	8.e-L	.
+16A-Jk 16c-	16AA-Jk 16E-	16e-Jk	.
+=	=	=	=
+4Gn' 4B-	4EE-'` 4E-	4e-'`	.
+4G' 4B-	4EE-'` 4E-	4e-'`	.
+4G' 4B-	4EE-'` 4E-	4e-'`	.
+8.E-L	4rGG	8.e-L	.
+16E-Jk	.	16e-Jk	.
+=	=	=	=
+*	*^	*	*
+4E- 4A- 4c-	1AA-	2AAA-\	4e-	.
+!	!	!	!LO:TX:a:t=cresc.	!
+8.E-L 8.A- 8.c-	.	.	8.e-L	.
+16E-Jk 16A- 16c-	.	.	16e-Jk	.
+8.E-L 8.A- 8.c-	.	2AAA-\	8.e-L	.
+16E-K 16A- 16c-	.	.	16e-K	.
+8.E- 8.G-X 8.B-	.	.	8.e-	.
+16E-Jk 16Fn 16A-	.	.	16e-Jk	.
+*	*v	*v	*	*
+=	=	=	=
+2.E- 2.G- 2.B-	8.EE-L	2.e-	.
+.	16EE-K	.	.
+.	8.GG-	.	.
+.	16BB-Jk	.	.
+.	4E-	.	.
+8.G-L 8.c-	8.C-L	8.e-L	p
+16G-Jk 16c-	16C-Jk	16e-Jk	.
+=	=	=	=
+1ryy	4AA-	4A- 4c- 4e-	.
+.	8.FF-XL	8.A-L< 8.c-< 8.d-<	.
+.	16FF-Jk	16A-Jk< 16c-< 16d-<	.
+.	4GG-	4G-< 4c-< 4d-<	.
+.	8.GGG-L 8.GG-	8.F-XL< 8.G-< 8.B-< 8.d-<	.
+.	16GGG-Jk 16GG-	16F-Jk< 16G-< 16B-< 16d-<	.
+=	=	=	=
+4ryy	4CC-'` 4C-	4E-'`< 4G-< 4c-<	.
+4ryy	4CC-'` 4C-	4E-'`< 4G-< 4c-<	.
+4ryy	4CC-'` 4C-	4E-'`< 4G-< 4c-<	.
+8.F#XL	4rGG	8.f#XL	.
+16F#Jk	.	16f#Jk	.
+=	=	=	=
+*	*^	*	*
+!	!	!	!LO:TX:a:t=cresc.	!
+4F#X 4Bn 4dn	1BBn	2BBBn\	4f#X	.
+8.F#L 8.B 8.d	.	.	8.f#L	.
+16F#Jk 16B 16d	.	.	16f#Jk	.
+8.F#L 8.B 8.d	.	2BBB\	8.f#L	.
+16F#K 16B 16d	.	.	16f#K	.
+8.F# 8.A#X 8.c#X	.	.	8.f#	.
+16F#Jk 16B 16d	.	.	16f#Jk	.
+*	*v	*v	*	*
+=	=	=	=
+2.F#X 2.c#X	8.FFF#XL 8.FF#X	2.en 2.f#X	f
+.	16FFF#K 16FF#	.	.
+.	8.AAA#X 8.AA#X	.	.
+.	16CC#XJk 16C#X	.	.
+.	4FF#X 4F#X	.	.
+8.F#L 8.A#X 8.c#	8.EEnL 8.En	8.f#L	.
+16F#Jk 16A# 16c#	16EEJk 16E	16f#Jk	.
+=	=	=	=
+4F#X 4Bn 4dn	4DDn 4Dn	4f#X	.
+8.F#L 8.B 8.d	8.BBBnL 8.BBn	8.f#L	.
+16F#Jk 16B 16d	16BBBJk 16BB	16f#Jk	.
+4F# 4c#X 4en	4AAA#X 4AA#X	4f#	.
+8.F#L 8.B 8.d	8.BBBL 8.BB	8.f#L	.
+16F#Jk 16B 16d	16BBBJk 16BB	16f#Jk	.
+=	=	=	=
+4F#X' 4A#X 4c#X	4FFF#X'` 4FF#X	4f#X'`	.
+4F#' 4A# 4c#	4FFF#'` 4FF#	4f#'`	.
+4F#' 4A# 4c#	4FFF#'` 4FF#	4f#'`	.
+8.F#L	4rCC	8.f#L	p
+16F#Jk	.	16f#Jk	.
+=	=	=	=
+*	*^	*	*
+4F#X 4Bn 4dn	1BBn	2BBBn\	4f#X	.
+8.F#L 8.B 8.d	.	.	8.f#L	.
+16F#Jk 16B 16d	.	.	16f#Jk	.
+8.F#L 8.B 8.d	.	2BBB\	8.f#L	.
+16F#K 16B 16d	.	.	16f#K	.
+8.En 8.B 8.c#X	.	.	8.en	.
+16F#Jk 16B 16d	.	.	16f#Jk	.
+*	*v	*v	*	*
+=	=	=	=
+1ryy	8.EEnL	2.Gn 2.Bn 2.en 2.gn	.
+.	16EEK	.	.
+.	8.GGn	.	.
+.	16BBnJk	.	.
+.	4En	.	.
+!	!	!LO:TX:b:t=cresc.	!
+.	8.GGL 8.E	8.GL 8.B 8.e 8.g	.
+.	16GGJk 16E	16GJk 16B 16e 16g	.
+=	=	=	=
+1ryy	4AAn 4Dn 4F#X	4An 4dn 4f#X	.
+.	8.AAL 8.D 8.F#	8.AL 8.d 8.f#	.
+.	16AAJk 16D 16F#	16AJk 16d 16f#	.
+.	4AA 4C#X 4En	4A 4c#X 4en	.
+.	8.AAL 8.C# 8.E	8.AL 8.c# 8.e 8.an	.
+.	16AAJk 16C# 16E	16AJk 16c# 16e 16a	.
+=	=	=	=
+1ryy	4DDn'` 4Dn	4dn'`	p
+.	4DD'` 4D	4d'`	.
+.	4DD'` 4D	4d'`	.
+.	8.DL 8.A-X	8.fnL 8.cc-X	pp
+.	16DJk 16A-	16fJk 16cc-	.
+=	=	=	=
+*	*^	*	*
+1ryy	(2A-	4Dn\	(2fn 2cc-	.
+.	.	4D\	.	.
+.	4B-X	4D\	4f 4b-X	.
+.	4c-X)	4D\	4f) 4a-X	.
+=	=	=	=	=
+1ryy	8.B-L	8.E-'`\L	8.e-X'`L 8.gn	.
+.	16A-Jk	16Dn'`\Jk	16fn'`Jk 16cc-	.
+.	2A-	4D\	2f 2cc-	sf
+.	.	4D\	.	.
+.	8.B-L	8.D\L	8.fL 8.b-	.
+.	16c-Jk	16D\Jk	16fJk 16a-	.
+=	=	=	=	=
+1ryy	8.B-'L	8.E-'`\L	8.e-'`L 8.gn	ff
+.	16A-'K	16Dn'`\K	16fn'`K 16cc-X	.
+.	8.A-'	8.D'`\	8.f'` 8.cc-	.
+.	16A-'Jk	16D'`\Jk	16f'`Jk 16cc-	.
+.	8.A-'L	8.D'`\L	8.f'`L 8.cc-	.
+.	16A-'K	16D'`\K	16f'`K 16cc-	.
+.	8.B-'	8.D'`\	8.f'` 8.b-	.
+.	16c-'Jk	16D'`\Jk	16f'`Jk 16a-	.
+=	=	=	=	=
+1ryy	4B-'`	4E-'`\	4e-'` 4gn	.
+.	2F-X	2.ryy	2f-	sf
+.	(16E-LL	.	(16e-LL	.
+.	16D-	.	16d-X	.
+.	16C-	.	16c-	.
+.	16BB-JJ)	.	16B-JJ)	.
+=	=	=	=	=
+!	!	!	!	!LO:DY:a
+4ryy	1AA-	2AAA-\	4A-	fp
+8.E-L 8.A- 8.c-	.	.	8.e-L	.
+16E-Jk 16A- 16c-	.	.	16e-Jk	.
+8.E-L 8.A- 8.c-	.	2AAA-\	8.e-L	.
+16E-K 16A- 16c-	.	.	16e-K	.
+8.E- 8.Gn 8.B-	.	.	8.e-	.
+16E-Jk 16A- 16c-	.	.	16e-Jk	.
+*	*v	*v	*	*
+=	=	=	=
+2.E- 2.B- 2.d-	8.EE-'`L	2.e-	.
+.	16EE-'`K	.	.
+.	8.GGn'`	.	.
+.	16BB-'`Jk	.	.
+.	4E-	.	.
+8.E-L 8.Gn 8.B-	8.D-L	8.e-L	.
+16E-Jk 16G 16B-	16D-Jk	16e-Jk	.
+=	=	=	=
+*	*^	*	*
+!	!	!LO:TUP:r=4.	!	!
+4E- 4A- 4c-	4.C-T	88%3C-yy	4e-	sf
+.	.	88%3D-yy	.	.
+.	.	88%3C-yy	.	.
+.	.	88%3D-yy	.	.
+.	.	88%3C-yy	.	.
+.	.	88%3D-yy	.	.
+.	.	88%3C-yy	.	.
+.	.	88%3D-yy	.	.
+8.E-L 8.A- 8.c-	.	.	8.e-L	.
+.	.	88%3C-yy	.	.
+.	.	88%3D-yy	.	.
+.	.	88%3C-yy	.	.
+.	16BB-LL	3...ryy	.	.
+16E-Jk 16A- 16c-	16AA-JJ	.	16e-Jk	.
+4E- 4B- 4d-	4GGn	.	4e-	.
+8.E-L 8.A- 8.c-	8.AA-L	.	8.e-L	.
+16E-Jk 16A- 16c-	16AA-Jk	.	16e-Jk	.
+*	*v	*v	*	*
+=	=	=	=
+4E-' 4Gn 4B-	4EE-'`	4e-'`	.
+4E-' 4G 4B-	4EE-'`	4e-'`	.
+4E-' 4G 4B-	4EE-'`	4e-'`	.
+8.E-L	4rEEyy	8.e-L	p
+16E-Jk	.	16e-Jk	.
+=	=	=	=
+*	*^	*	*
+4E- 4A- 4cn	1AA-	2AAA-\	4e-	.
+8.E-L 8.A- 8.c	.	.	8.e-L	.
+16E-Jk 16A- 16c	.	.	16e-Jk	.
+8.E-L 8.A- 8.c	.	2AAA-\	8.e-L	.
+16E-K 16A- 16c	.	.	16e-K	.
+8.D- 8.A- 8.B-	.	.	8.d-	.
+16E-Jk 16A- 16c	.	.	16e-Jk	.
+*	*v	*v	*	*
+=	=	=	=
+!	!	!LO:TX:b:t=cresc.	!
+2.F-X 2.A- 2.d-	8.DD-'`L	2.f-X	.
+.	16DD-'`K	.	.
+.	8.FF-'`	.	.
+.	16AA-'`Jk	.	.
+.	4D-	.	.
+4F- 4A- 4d-	4rGG	4f-	.
+=	=	=	=
+1ryy	8.r	2.d- 2.f- 2.b--X 2.dd-	f
+.	16BBB--X'`KL 16BB--X	.	.
+.	8.DD-'` 8.D-	.	.
+.	16FF-'`Jk 16F-	.	.
+.	4BB-- 4B--X	.	.
+.	4r	4d-'` 4f- 4b-- 4dd-	.
+=	=	=	=
+1ryy	8.r	2.b-X 2.dd- 2.ee- 2.bb-X	sf
+.	16GGn'`KL 16Gn	.	.
+.	8.BB-X'` 8.B-X	.	.
+.	16E-'`Jk 16e-	.	.
+.	4G'` 4gn	.	.
+.	4GG'` 4G	4b-'` 4dd- 4ee- 4bb-	.
+=	=	=	=
+1ryy	4AA-'` 4A-	4cc-'` 4ee- 4ccc-	.
+.	4r	4r	.
+.	4DD-'` 4D-	4b-'` 4dd- 4ff- 4bb-	.
+.	4EE-'` 4E-	4gn'` 4b- 4dd- 4ggn	.
+=	=	=	=
+1ryy	4AAA- 4AA-	4a- 4cc- 4aa-	.
+.	8.AA-L	4r	.
+.	16AA-Jk	.	.
+.	4AA-	4r	.
+*	*^	*	*
+.	4AA-	(8.Cn/L	(8.g-XL 8.b--X	p
+.	.	16D-/Jk)	16f-Jk) 16a-	.
+=	=	=	=	=
+!	!	!	!LO:TX:a:t=cresc.	!
+1ryy	(4..E-	4AA-\	(4..e- 4..g-	.
+.	.	4AA-\	.	.
+.	16F-	.	16d-) 16f-	.
+.	4G-	4AA-\	(4d-' 4e-	.
+.	4Gn)	4AA-\	4d-') 4e-	.
+=	=	=	=	=
+1ryy	4A-	4AA-\	4cn 4e-	p
+.	4rA	8.AA-\L	4r	.
+.	.	16AA-\Jk	.	.
+.	4rA	4AA-\	4r	.
+!	!	!	!LO:TX:b:t=cresc.	!
+.	(8..B--XL	4AA-\	(8..e-L 8..g- 8..ccn	.
+.	32A-Jkk	.	32f-Jkk 32a- 32dd-	.
+=	=	=	=	=
+1ryy	4..G-	4AA-\	4..g- 4..b--X 4..ee-	.
+.	.	4AA-\	.	.
+.	16F-	.	16a- 16dd- 16ff-	.
+.	4E-	4AA-\	4b-- 4ccn 4gg-	.
+.	4D-)	4AA-\	4b-X) 4ff-X 4ggn	.
+=	=	=	=	=
+2ccn> 2ee->	2Cn	4AA-\	2aa-	p
+.	.	8.AA-\L	.	.
+.	.	16AA-\Jk	.	.
+4..b--X>	((2D- 2F-	4AA-\	(4..bb--X	> sf
+.	.	8.AA-\L	.	.
+16gn>	.	16AA-\Jk	16ggn)	]
+=	=	=	=	=
+*	*	*^	*	*
+4a->	[1AA-	4AA-\	4Cn/)) 4E-	4aa-	.
+*	*	*v	*v	*	*
+4r>yy	.	8.AAA-\L	4r	.
+.	.	16AAA-\Jk	.	.
+2d-> 2f->	.	4AAA-\	(4..b--X	>
+.	.	8.AAA-\L	.	.
+.	.	16AAA-\Jk	16gn)	]
+=	=	=	=	=
+!	!	!	!LO:TX:b:t=dim.	!
+4cn> 4e->	1AA-]	4AAA-\	4a-	.
+4r>	.	8.AAA-\L	4r	.
+.	.	16AAA-\Jk	.	.
+4c'>	.	4AAA-\	4e-'	.
+4c'>	.	8.AAA-\L	4e-'	.
+.	.	16AAA-\Jk	.	.
+*	*v	*v	*	*
+=	=	=	=
+2.ryy	2.AAA-; 2.AA-	2.A-; 2.cn 2.e-	pp
+*v	*v	*	*
+==	==	==
+*-	*-	*-
+!!!system-decoration: {(s1,s2)}
+!!!RDF**kern: > = above
+!!!RDF**kern: < = below

@@ -1,0 +1,684 @@
+**kern	**kern	**dynam
+*part1	*part1	*part1
+*staff2	*staff1	*
+*I"Piano	*	*
+*I'Pno.	*	*
+*clefF4	*clefG2	*
+*k[b-e-a-]	*k[b-e-a-]	*
+*E-:	*E-:	*
+*M4/4	*M4/4	*
+=1	=1	=1
+!	!LO:TX:a:t=Andante sostenuto	!
+4r	(4g	p
+=	=	=
+8CCL	8.ccL	.
+8G	.	.
+.	16ddK	.
+8c 8e-	8.ee-	.
+8GJ	.	.
+.	16ffJk	.
+8CL	4gg	.
+8G	.	.
+8c 8e- 8g	4gg	.
+8GJ	.	.
+=	=	=
+8CL	8.ff#XL	.
+8G	.	.
+.	16ggK	.
+.	(32qqgg/LLL	.
+.	32qqbb-/JJJ	.
+8Bn 8f	8.aa-)	.
+8GJ	.	.
+.	16ggJk	.
+8CL	2cc)	.
+8G	.	.
+8c 8e-	.	.
+8GJ	.	.
+=	=	=
+8GGL	(8.ddL	.
+!	!LO:TX:b:t=simile	!
+8G	.	.
+.	16gK	.
+.	(32qqg/LLL	.
+!	!LO:TX:b:t=poco cresc.	!
+.	32qqb-/JJJ	.
+8Bn 8f	8.a-)	.
+8GJ	.	.
+.	16gJk	.
+8CL	4g	.
+8G	.	.
+8c 8e-	4cc	.
+8GJ	.	.
+=	=	=
+!	!LO:TUP:r=2:br	!
+8GGL	24ccLL	<
+.	24dd	.
+.	24cc	.
+8G	24bn	.
+.	24cc	.
+.	24dd	.
+8c 8e-	24ee-	.
+.	24een	.
+.	24ff	.
+8GJ	24ff#X	.
+.	24aa-	.
+.	24ggJJ	[
+!	!	!LO:DY:a
+8GGL	2dd)	>
+8G	.	.
+8Bn 8d	.	.
+8GJ	.	]
+=	=	=
+!	!	!LO:DY:a
+8CCL	(8.ccL	p
+8G	.	.
+.	16ddK	.
+8c 8e-	8.ee-	.
+8GJ	.	.
+.	16ffJk	.
+8CL	4gg	.
+8G	.	.
+8c 8e- 8g	4gg	.
+8GJ	.	.
+=	=	=
+8CL	8.ff#XL	.
+8G	.	.
+.	16ggK	.
+.	(32qqgg/LLL	.
+.	32qqbb-/JJJ	.
+8Bn 8f	8.aa-)	.
+8GJ	.	.
+.	16ggJk	.
+8CL	2cc)	.
+8G	.	.
+8c 8e-	.	.
+8GJ	.	.
+=	=	=
+8GGL	(8.ddL	.
+8G	.	.
+.	16gK	.
+.	(32qqg/LLL	.
+.	32qqb-/JJJ	.
+8Bn 8f	8.a-)	.
+8GJ	.	.
+.	16gJk	.
+8CL	4g	.
+8G	.	.
+8c 8e-	4cc	.
+8GJ	.	.
+=	=	=
+!	!LO:TUP:br	!
+!	!LO:TX:b:t=dim.	!
+8GGL	20ddLL	.
+.	20ee-	.
+.	20dd	.
+8G	.	.
+.	20cc	.
+.	20ddJJ	.
+8Bn 8f	8.ee-L	.
+8GJ	.	.
+.	16ddJk	.
+8CL	4cc)	.
+8G	.	.
+8c 8e-	8r	.
+8GJ	(8g	.
+=	=	=
+8CCL	8.ccL	pp
+8G	.	.
+.	16ddK	.
+8c 8e-	8.ee-	.
+8GJ	.	.
+.	16ffJk	.
+8CL	4gg	.
+8G	.	.
+8c 8e- 8g	4gg	.
+8GJ	.	.
+=	=	=
+8CL	8.ff#XL	.
+8G	.	.
+.	16ggK	.
+.	(32qqgg/LLL	.
+.	32qqbb-/JJJ	.
+8Bn 8f	8.aa-)	.
+8GJ	.	.
+.	16ggJk	.
+8CL	2cc)	.
+8G	.	.
+8c 8e-	.	.
+8GJ	.	.
+=	=	=
+8GGL	(8.ddL	.
+8G	.	.
+.	16gK	.
+.	(32qqg/LLL	.
+!	!LO:TX:b:t=poco cresc.	!
+.	32qqb-/JJJ	.
+8Bn 8f	8.a-)	.
+8GJ	.	.
+.	16gJk	.
+8CL	4g	.
+8G	.	.
+8c 8e-	4cc	.
+8GJ	.	.
+=	=	=
+!	!LO:TUP:r=2:br	!
+8GGL	24ccLL	<
+.	24dd	.
+.	24cc	.
+8G^	24bn	.
+.	24cc	.
+.	24dd	.
+8c 8e-	24ee-	.
+.	24een	.
+.	24ff	.
+8GJ	24ff#X	.
+.	24aa-	.
+.	24ggJJ	[
+!	!	!LO:DY:a
+8GGL	2dd)	>
+8G^	.	.
+8Bn 8d	.	.
+8GJ	.	]
+=	=	=
+8CL	(8.ccL	p
+8G	.	.
+.	16ddK	.
+8c 8e-	8.ee-	.
+8GJ	.	.
+.	16ffJk	.
+8CL	4gg	.
+8G	.	.
+8c 8e-	4gg	.
+8GJ	.	.
+=	=	=
+8CL	8.ff#XL	.
+8G 8B-	.	.
+.	16ggK	.
+!	!	!LO:DY:a
+.	(32qqgg/LLL	<
+.	32qqbb-/JJJ	.
+8c	8.aa-)	.
+8enJ	.	.
+.	16ggJk	.
+8FFL	[2ccc	.
+8F	.	[
+8A- 8c 8f	.	.
+8FJ	.	.
+=	=	=
+8FFL	8cccL]	.
+8F	16bb-L	.
+.	16aa-JJ	.
+8A- 8d	16ggLL	.
+.	16ff	.
+8FJ	16ee-	.
+.	16ddJJ	.
+!	!LO:TX:b:t=dim.	!
+8GGL	8.ee-L	.
+8G	.	.
+.	16ddJk	.
+8c	4cc	.
+8e-J	.	.
+=	=	=
+8GGL	8gL	.
+8G	16a-L	.
+.	16gJJ	.
+8Bn 8fn	16f#XLL	.
+.	16g	.
+8GJ	16ee-	.
+.	16ddJJ	.
+8CCL	4cc)	.
+(8C	.	.
+8G	8r	.
+8cJ) 8e-	(8ccc	.
+=	=	=
+8CL	8.ddd-XL	mf
+8G	.	.
+.	16cccJk	.
+!	!LO:TUP:br	!
+8B- 8en	12bb-L	.
+.	12.aa-	.
+8GJ	.	.
+.	24ggJk	.
+8FL	8.aa-L	.
+8A-	.	.
+.	16ggJk	.
+8c 8f	[4ff	.
+8A-J	.	.
+=	=	=
+8CL	8ffL]	p
+8A-	16ee-L	.
+.	16dd-XJJ	.
+8d-X 8f	16ccLL	.
+.	16dd-	.
+8A-J	16a-	.
+.	16b-JJ	.
+8CL	2cc)	.
+8G	.	.
+8c 8en	.	.
+8GJ	.	.
+=	=	=
+!	!LO:TUP:br	!
+8CL	(12cccL	f
+.	12ddd-X	.
+8G	.	.
+.	12cccJ	.
+!	!LO:TUP:br	!
+8en	12bb-L	.
+.	12.aa-	.
+8GJ	.	.
+.	24ggJk	.
+8FL	8.aa-L	.
+8A-	.	.
+.	16ggJk	.
+8f	[4ff	.
+8cJ	.	.
+=	=	=
+8CL	8ffL]	p
+8A-	16ee-L	.
+.	16dd-XJJ	.
+8d-X 8f	16ccLL	.
+.	16dd-	.
+8A-J	16a-	.
+.	16b-JJ	.
+8CL	2cc)	.
+8G	.	.
+8c 8en	.	.
+8GJ	.	.
+=	=	=
+!	!LO:TX:a:t=animato	!
+8EnL	(8.bnL	.
+8B-X	.	.
+.	16ccK	.
+8c	8.ff	.
+8gJ	.	.
+.	16ggJk	.
+8FL 8A-	4aa-	.
+8c	.	.
+8f	4ff	.
+8cJ	.	.
+=	=	=
+!	!LO:TUP:br	!
+!	!LO:TX:b:t=cresc.	!
+8GL 8B-	24eenLL	.
+.	24ff	.
+.	24eeJJ	.
+8c	32dd#XLLL	.
+.	32ee	.
+.	32ff	.
+.	32bb-JJJ	.
+8en	8.ddd-XL	.
+8cJ	.	.
+.	16cccJk	.
+8A-L	4ccc	.
+8c	.	.
+8f	([4fff)	f
+8cJ	.	.
+=	=	=
+8BB-L	8fffL]	.
+8G	8ddd-X	>
+8d-X 8f	8bb-	.
+8GJ	8ffJ	.
+8CL	8.aa-L	.
+8A-	.	.
+.	16ggJk	.
+8c 8f	4ff)	]
+8A-J	.	.
+=	=	=
+8CL	16r	.
+.	(16ccLL	.
+8B-	16dd-X	.
+.	16ccJJ	.
+8c 8en	16bnLL	.
+.	16cc	.
+8B-J	16aa-	.
+.	16ggJJ	.
+8FL	2ff)	.
+8A-	.	.
+8c 8f	.	.
+8A-J	.	.
+=	=	=
+!	!LO:TUP:br	!
+8CL	(18bnLL	p
+.	18cc	.
+.	18cc#X	.
+8B-X	.	.
+.	18dd	.
+.	18ee-	.
+8c	.	.
+.	18een	.
+.	18ff	.
+8enJ	.	.
+.	18ff#X	.
+.	18ggJJ	.
+8FL 8A-	4aa-	.
+8c	.	.
+8f	4ffn)	.
+8cJ	.	.
+=	=	=
+8GL 8B-	32r	.
+.	32eenLLL	.
+.	32ff	.
+.	32eeJJJ	.
+8c	32dd#XLLL	<
+.	32ee	.
+.	32gg	.
+.	32bb-JJJ	.
+8en	8.ddd-XL	.
+8cJ	.	.
+.	16cccJk	.
+8A-L	4ccc	.
+8c	.	.
+.	(8qfff/	[ f
+8f	([4ffff^)	.
+8cJ	.	.
+=	=	=
+!	!LO:TUP:br	!
+8BB-L	88%3ffffLL]	.
+.	88%3dddd-X	.
+.	88%3bbb-	.
+.	88%3ggg	.
+8G	.	.
+.	88%3fff	.
+.	88%3ddd-X	.
+.	88%3bb-	.
+.	88%3gg	.
+8d-X 8f	.	.
+.	88%3ff	.
+.	88%3dd-X	.
+.	88%3b-JJ	.
+8GJ	16.fLL	.
+.	32gJJk	>
+8CL	8.a-L	.
+8F	.	.
+.	16gJk	.
+8A- 8c	4f)	]
+8FJ	.	.
+=	=	=
+!	!LO:TUP:r=2	!
+8CL	28r	<
+.	(28fLL	.
+.	28en	.
+.	28f	.
+8B-	.	.
+.	28a-	.
+.	28g	.
+.	28dd-X	.
+8c	28cc	.
+.	28ff	.
+.	28een	.
+.	28aa-	.
+8enJ	.	.
+.	28gg	.
+.	28ddd-X	[
+.	28cccJJ	.
+!	!	!LO:DY:a
+8FL 8A-	2ff)	>
+8c	.	.
+8f	.	.
+8cJ	.	]
+=	=	=
+!	!LO:TUP:br	!
+8E-XL	(20ee-XLL	mf
+.	20ff	.
+.	20ee-	.
+8d-X	.	.
+.	20ddn	.
+.	20ee-JJ	.
+.	(32qqee-/LLL	.
+.	32qqgg/JJJ	.
+8e-	8.ffL)	.
+8gJ	.	.
+.	16ee-Jk	.
+8E-L	8ee-L	.
+8c	8aa-	.
+8e- 8a-	8.gg	.
+8cJ	.	.
+.	16ffJk	.
+=	=	=
+!	!LO:TUP:br	!
+8E-L	12ffL	.
+.	12ee-	.
+8e-	.	.
+.	12dd-XJ	.
+*	*^	*
+*	*	*Xtuplet	*
+!	!	!LO:TUP:r=640%53	!
+!	!LO:TUP:br	!LO:N:vis=1920%53.	!
+8d-X 8g	12dd-ML	1920%53dd#yy	.
+!	!	!LO:N:vis=1920%53.	!
+.	.	1920%53ee-yy	.
+!	!	!LO:N:vis=1920%53.	!
+.	.	1920%53dd#yy	.
+.	.	1920ryy	.
+*	*v	*v	*
+.	12.cc	.
+8e-J	.	.
+.	24b-Jk	.
+8E-L	4ff	.
+8c	.	.
+8e- 8a-	4ee-)	.
+8cJ	.	.
+=	=	=
+*	*tuplet	*
+!	!LO:TUP:br	!
+!	!LO:TX:b:t=poco più forte	!
+8E-L	(20ee-LL	.
+.	20ff	.
+.	20ee-	.
+8d-X	.	.
+.	20ddn	.
+.	20ee-JJ	.
+.	(32qqee-/LLL	.
+.	32qqgg/JJJ	.
+8e-	8.ffL)	.
+8gJ	.	.
+.	16ee-Jk	.
+!	!LO:TUP:br	!
+8E-L	20ee-LL	.
+.	20ccc	.
+.	20gg	.
+8c	.	.
+.	20bb-	.
+.	20aa-JJ	.
+!	!LO:TUP:br	!
+8e- 8a-	12ee-L	.
+.	12cc	.
+8cJ	.	.
+.	12a-J	.
+=	=	=
+!	!LO:TUP:br	!
+720..ryy	18gLL	<
+8E-L	.	.
+.	18b-	.
+.	18dd-X	.
+8e-	.	.
+.	18ff	.
+.	18ee-	.
+8d-X 8g	.	.
+.	18aa-	.
+.	18gg	.
+8e-J	.	.
+.	640%53ccc	.
+.	36bb-JJk	[
+.	5760%17ryy	.
+8A-L 8c	2aa-)	.
+!	!	!LO:DY:a
+8c	.	>
+8a-	.	.
+8e-J	.	]
+=	=	=
+8BBnL	(8.aa-L	p
+8G	.	.
+.	16ggJk	.
+!	!LO:TUP:br	!
+8d	12ffL	.
+.	12.ee-	.
+8fJ	.	.
+.	24ddJk	.
+8CL	8.ee-L	.
+8G	.	.
+.	16ddJk	.
+8c	[4cc	.
+8e-J	.	.
+=	=	=
+8GGL	8ccL]	mf
+8E-	16b-L	.
+.	16a-JJ	.
+8A- 8c	16gLL	.
+.	16a-	.
+8E-J	16e-	.
+.	16fJJ	.
+8GGL	2g)	.
+8D	.	.
+8G 8Bn	.	.
+8DJ	.	.
+=	=	=
+!	!LO:TUP:br	!
+8GGL	(12ggL	p
+.	12aa-	.
+8F	.	.
+.	12ggJ	.
+!	!LO:TUP:br	!
+8G	12ffL	.
+.	12.ee-	.
+8BnJ	.	.
+.	24ddJk	.
+8GGL	8.ee-L	.
+8E-	.	.
+.	16ddJk	.
+8G	[4cc	.
+8cJ	.	.
+=	=	=
+8CL	8ccL]	mf
+8A-	16b-L	.
+.	16a-JJ	.
+8d-X 8f	16gLL	.
+.	16a-	.
+!	!LO:TX:a:t=rit.	!
+8A-J	16e-	.
+.	16fJJ	.
+8CL	2g)	.
+8G	.	.
+8c 8en	.	.
+8GJ	.	.
+=	=	=
+!	!LO:TX:a:t=a tempo	!
+8BBnL	(8.f#XL	.
+8Fn	.	.
+.	16gK	.
+8G	8.cc	.
+8dJ	.	.
+.	16ddJk	.
+8CL	4ee-	.
+8G	.	.
+8c 8e-	4cc	.
+8GJ	.	.
+=	=	=
+!	!LO:TUP:br	!
+!	!LO:TX:b:t=cresc.	!
+8DL	24bnLL	.
+.	24cc	.
+.	24bJJ	.
+8G	32anLLL	.
+.	32b	.
+.	32dd	.
+.	32ffJJJ	.
+8Bn 8f	8.aa-XL	.
+8GJ	.	.
+.	16ggJk	.
+8E-L	4gg)	.
+8G	.	.
+8c 8e-	([4ccc	f
+8GJ	.	.
+=	=	=
+8FFL	8cccL]	>
+8D	8aa-	.
+8A- 8c	8ff	.
+8DJ	8ccJ	.
+8GGL	8.ee-L	.
+8E-	.	.
+.	16ddJk	.
+8G 8c	4cc)	]
+8E-J	.	.
+=	=	=
+8GGL	16r	.
+.	(16gLL	.
+8F	16a-	.
+.	16gJJ	.
+8G	16f#XLL	.
+.	16g	.
+8BnJ	16ee-	.
+.	16ddJJ	.
+8CL	2cc)	.
+8E-	.	.
+8G 8c	.	.
+8E-J	.	.
+=	=	=
+8GGL	(16gLL	p
+.	16a-	.
+8F	16an	.
+.	16b-	.
+8G	16bn	.
+.	16cc	.
+8BnJ	16cc#X	.
+.	16ddJJ	.
+8CL 8E-	4ee-	.
+8G	.	.
+8c	4ccn)	.
+8GJ	.	.
+=	=	=
+8DL 8F	32r	.
+!	!LO:TX:b:t=molto cresc.	!
+.	(32bnLLL	.
+.	32cc	.
+.	32bJJJ	.
+8G	32a#XLLL	.
+.	32b	.
+.	32dd	.
+.	32ffJJJ	.
+8d	8.aa-XL	.
+8GJ	.	.
+.	16ggJk	.
+8E-L	4gg)	.
+8G	.	.
+.	(8qccc/	f
+8c	([4cccc^)	.
+8e-J	.	.
+=	=	=
+8FFL	24ccccLL]	>
+.	24aaa-	.
+.	24fff	.
+8F	32dddL	.
+.	32ccc	.
+.	32aa-	.
+.	32ff	.
+8A- 8d	32dd	.
+.	32cc	.
+.	32a-	.
+.	32fJJJ	.
+8FJ	16.cLL	.
+.	32dJJk	.
+8GGL	8.e-L	.
+8C	.	.
+.	16dJk	.
+8E- 8G	4c)	]
+8CJ	.	.
+=	=	=
+!	!LO:TUP:r=2	!
+!	!LO:TX:b:t=dim. e rall.	!
+8GGGL 8GG	24r	.
+.	(24gLL	.
+.	24f#X	.
+8G	24g	.
+.	24a-	.
+.	24g	.
+8d 8f	24cc	.
+.	24bn	.
+.	24ee-	.
+8GJ	24dd	.
+.	24aa-	.
+.	24ggJJ	.
+2C: 2G: 2e-:	2cc)	.
+==	==	==
+*-	*-	*-
+!!!system-decoration: {(s1,s2)}

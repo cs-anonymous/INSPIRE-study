@@ -1,0 +1,9 @@
+.git
+.gitignore
+backup
+apps-script
+scripts
+data
+__pycache__
+*.py[cod]
+core

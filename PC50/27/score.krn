@@ -1,0 +1,888 @@
+!!!COM: Edvard Grieg
+!!!OTL: Lyric Pieces (Book 3)
+**kern	**kern
+*part1	*part1
+*staff2	*staff1
+*I"Piano	*
+*I'Pno.	*
+*clefG2	*clefG2
+*k[f#c#g#d#a#e#]	*k[f#c#g#d#a#e#]
+*M6/4	*M6/4
+=1	=1
+!	!LO:TX:a:B:t=Allegro appassionato
+1.r	4r
+.	4ff# 4aa# 4ccc#
+.	4ff# 4aa# 4ccc#
+.	4ff# 4aa# 4ccc#
+.	4ff# 4aa# 4ccc#
+.	4ff# 4aa# 4ccc#
+=	=
+1.r	4r
+.	4ff# 4aa# 4ccc#
+.	4ff# 4aa# 4ccc#
+.	4ff# 4aa# 4ccc#
+.	4ff# 4aa# 4ccc#
+.	4ff# 4aa# 4ccc#
+=!|:	=!|:
+*MM225	*MM225
+!	!LO:TX:a:t=[quarter]=225
+[2.cc#	4r
+.	4ff# 4aa# 4ccc#
+.	4ff# 4aa# 4ccc#
+4.cc#]	4ff# 4aa# 4ccc#
+.	4ff# 4aa# 4ccc#
+4.dd#	.
+.	4ff# 4aa# 4ddd#
+=	=
+2.dd#	4r
+.	4ff# 4aa# 4ddd#
+.	4ff# 4aa# 4ddd#
+4.cc#	4r
+.	4ff# 4aa# 4ccc#
+4.a#	.
+.	4cc# 4ff# 4aa#
+=	=
+2.f#	4r
+.	4b 4dd# 4ff#
+.	4b 4dd# 4ff#
+2.g#	4r
+.	4b 4dd# 4gg#
+.	4b 4dd# 4gg#
+=	=
+1.a#	4r
+.	4cc# 4ff# 4aa#
+.	4cc# 4ff# 4aa#
+.	4cc# 4ff# 4aa#
+.	4cc# 4ff# 4aa#
+.	4cc# 4ff# 4aa#
+=	=
+2.cc#	4r
+.	4ff# 4aa# 4ccc#
+.	4ff# 4aa# 4ccc#
+4ee#	4ff# 4aa# 4eee#
+4dd#	4ff# 4aa# 4ddd#
+4cc#	4ff# 4aa# 4ccc#
+=	=
+4.dd#	4r
+.	4ff# 4aa# 4ddd#
+4.cc#	.
+.	4ff# 4aa# 4ccc#
+4.a#	4r
+.	4cc# 4ff# 4aa#
+4.f#	.
+.	4a# 4cc# 4ff#
+=	=
+2.f#	4r
+.	4b 4dd# 4ff#
+.	4b 4dd# 4ff#
+4a#	4b 4dd# 4aa#
+4g#	4b 4dd# 4gg#
+4f#	4b 4dd# 4ff#
+=	=
+[2.a#	4r
+.	4cc# 4ff# 4aa#
+.	4cc# 4ff# 4aa#
+2a#]	4cc# 4ff# 4aa#
+.	4cc# 4ff# 4aa#
+4r	4cc# 4ff# 4aa#
+=	=
+[2.a#	4r
+.	4cc##X 4ff# 4aa#
+.	4cc## 4ff# 4aa#
+4.a#]	4F#< 4c##X<
+.	4cc## 4ff# 4aa#
+4.a#	.
+.	4cc## 4ff# 4aa#
+=	=
+2.a#	4r
+.	4dd# 4ff# 4aa#
+.	4dd# 4ff# 4aa#
+2.d#	4r
+.	4f# 4a# 4dd#
+.	4f# 4a# 4dd#
+=	=
+1a#	4r
+.	4cc##X 4ff# 4aa#
+.	4cc## 4ff# 4aa#
+.	4F#< 4c##X<
+4b	4cc## 4ff# 4bb
+4cc#	4cc## 4ff# 4ccc#
+=	=
+1.a#	4r
+.	4dd# 4ff# 4aa#
+.	4dd# 4ff# 4aa#
+.	4dd# 4ff# 4aa#
+.	4dd# 4ff# 4aa#
+.	4dd# 4ff# 4aa#
+=	=
+!	!LO:TX:b:i:t=rit. molto
+*MM222	*MM222
+!	!LO:TX:a:t=[quarter]=222
+[2.a#	4r
+*	*MM219
+!	!LO:TX:a:t=[quarter]=219
+.	4ddn 4ff# 4aa#
+*	*MM216
+!	!LO:TX:a:t=[quarter]=216
+.	4dd 4ff# 4aa#
+*MM213	*MM213
+!	!LO:TX:a:t=[quarter]=213
+4.a#]	4dd 4ff# 4aa#
+*	*MM210
+!	!LO:TX:a:t=[quarter]=210
+.	4dd 4ff# 4aa#
+4.an	.
+*	*MM207
+!	!LO:TX:a:t=[quarter]=207
+.	4dd 4ff# 4aan
+=	=
+!	!LO:TX:a:B:t=a tempo
+2.an	4r
+.	4cc# 4ee# 4aan
+.	4cc# 4ee# 4aa
+2.g#	4r
+.	4cc# 4ee# 4gg#
+.	4cc# 4ee# 4gg#
+=	=
+2.g#	4r
+.	4b#X 4dd##X 4gg#
+.	4b# 4dd## 4gg#
+4.a#	4r
+.	4b# 4dd## 4aa#
+4.b#X	.
+.	4dd## 4bb#X
+=	=
+2.g#	4r
+.	4cc# 4ee# 4gg#
+.	4cc# 4ee# 4gg#
+4ee#	4eee#
+4cc#	4ee# 4gg# 4ccc#
+4b#X	4ee# 4gg# 4bb#X
+=	=
+1b	4r
+.	4cc# 4ee# 4bb
+.	4cc# 4ee# 4bb
+.	4cc# 4ee# 4bb
+4a#	4cc# 4ee# 4aa#
+4an	4cc# 4ee# 4aan
+=	=
+2.an	4r
+.	4cc# 4ee# 4aan
+.	4cc# 4ee# 4aa
+2g#	4r
+.	4cc# 4ee# 4gg#
+4a	4cc# 4ee# 4aa
+=	=
+2.a#	4r
+.	4dd# 4ff# 4aa#
+.	4dd# 4ff# 4aa#
+!	!LO:TX:b:i:t=poco ritard.
+*MM222	*MM222
+!	!LO:TX:a:t=[quarter]=222
+4cc#	4dd# 4ff# 4ccc#
+*MM219	*MM219
+!	!LO:TX:a:t=[quarter]=219
+4b#X	4dd# 4ff# 4bb#X
+*MM216	*MM216
+!	!LO:TX:a:t=[quarter]=216
+4a#	4dd# 4ff# 4aa#
+=	=
+*MM213	*MM213
+!	!LO:TX:a:t=[quarter]=213
+1.cc#	4r
+*	*MM210
+!	!LO:TX:a:t=[quarter]=210
+.	4ee# 4gg# 4ccc#
+*	*MM207
+!	!LO:TX:a:t=[quarter]=207
+.	4ee# 4gg# 4ccc#
+*	*MM204
+!	!LO:TX:a:t=[quarter]=204
+.	4ee# 4gg# 4ccc#
+*	*MM202
+!	!LO:TX:a:t=[quarter]=202
+.	4ee# 4gg# 4ccc#
+*	*MM200
+!	!LO:TX:a:t=[quarter]=200
+.	4ee# 4gg# 4ccc#
+*clefF4	*clefF4
+=:|!	=:|!
+8qCC#/	.
+[2.C#	16ryy
+.	[8.c#
+*	*^
+!	!LO:TX:a:B:t=a tempo	!
+.	1c#]	4E# 4G# 4B
+.	.	4E# 4G# 4B
+2C#]	.	4E# 4G# 4B
+.	.	4E# 4G# 4B
+4Dn	4dn	4r
+=	=	=
+2.Dn	2.dn	4r
+.	.	4E# 4G# 4B
+.	.	4E# 4G# 4B
+2.C#	2.c#	4r
+.	.	4E# 4G# 4B
+.	.	4E# 4G# 4B
+=	=	=
+2.Dn	2.dn	4r
+.	.	4G# 4B
+.	.	4G# 4B
+4F#	4f#	4r
+4D	4d	4G# 4B
+4En	4en	4r
+=	=	=
+*^	*	*
+1.C#	32%47ryy	1.c#	4r
+.	.	.	4E# 4G# 4B
+.	.	.	4E# 4G# 4B
+.	.	.	4E# 4G# 4B
+.	.	.	4E# 4G# 4B
+.	.	.	4E# 4G# 4B
+.	32EE#	.	.
+*v	*v	*	*
+*	*clefG2	*
+=	=	=
+[2.E#	[2.e#	4r
+.	.	4G# 4B 4dn
+.	.	4G# 4B 4d
+2E#]	2e#]	4G# 4B 4d
+.	.	4G# 4B 4d
+4F#	4f#	4r
+=	=	=
+2.F#	2.f#	4r
+.	.	4G# 4B 4dn
+.	.	4G# 4B 4d
+2.E#	2.e#	4r
+.	.	4G# 4B 4d
+.	.	4G# 4B 4d
+=	=	=
+2.F#	2.f#	4r
+.	.	4B 4dn
+.	.	4B 4d
+4An	4an	4r
+4F#	4f#	4B 4d
+4G#	4g#	4r
+=	=	=
+1.E#	1.e#	4r
+.	.	4B 4dn
+.	.	4B 4d
+.	.	4B 4d
+.	.	4B 4d
+.	.	4B 4d
+=	=	=
+4An	4an	4r
+4F#	4f#	4B 4dn
+4G#	4g#	2r
+2.E#	2.e#	.
+.	.	4B 4d
+.	.	4B 4d
+=	=	=
+4An	4an	4r
+4F#	4f#	4B 4dn
+4G#	4g#	2r
+2.E#	2.e#	.
+.	.	4B 4d
+.	.	4B 4d
+*	*v	*v
+=	=
+4c#	4cc#
+4An	4dn 4e# 4an
+4B	4b
+*	*^
+2.G#	2.g#	4ryy
+.	.	4d 4e#
+.	.	4d 4e#
+*	*v	*v
+=	=
+4c#	4cc#
+4An	4dn 4e# 4an
+4B	4b
+*	*^
+2.G#	2.g#	4ryy
+.	.	4d 4e#
+.	.	4d 4e#
+*	*v	*v
+=	=
+4en	4een
+4c#	4e# 4g# 4cc#
+4dn	4ddn
+4B	4e# 4g# 4b
+4e	4ee
+4c#	4e# 4g# 4cc#
+=	=
+4dn	4ddn
+4B	4e# 4g# 4b
+4en	4een
+4c#	4e# 4g# 4cc#
+4d	4dd
+4B	4e# 4g# 4b
+=	=
+4r	[1.e# [1.ee#
+4C# 4E# 4G# 4c#	.
+4C# 4E# 4G# 4c#	.
+4C# 4E# 4G# 4c#	.
+4C# 4E# 4G# 4c#	.
+4C# 4E# 4G# 4c#	.
+=	=
+4C# 4E# 4G# 4c#	1e#] 1ee#]
+4C# 4E# 4G# 4c#	.
+4C# 4E# 4G# 4c#	.
+4C# 4E# 4G# 4c#	.
+4C# 4E# 4G# 4c#	4.r
+4r	.
+*	*^
+.	8ee#	8e#
+=	=	=
+4r	[1.f# [1.ff#	4ryy
+4BB 4F# 4B	.	4dn
+4BB 4F# 4B	.	4d
+4BB 4F# 4B	.	4d
+4BB 4F# 4B	.	4d
+4BB 4F# 4B	.	4d
+=	=	=
+4BB 4F# 4B	1f#] 1ff#]	4dn
+4BB 4F# 4B	.	4d
+4BB 4F# 4B	.	4d
+4BB 4F# 4B	.	4d
+4BB 4F# 4B	4.r	4d
+4r	.	8r
+.	8ff#	8f#
+=	=	=
+4r	[1.an [1.aan	4ryy
+4AAn 4F# 4An	.	4dn
+4AA 4F# 4A	.	4d
+4AA 4F# 4A	.	4d
+4AA 4F# 4A	.	4d
+4AA 4F# 4A	.	4d
+=	=	=
+4AAn 4F# 4An	1a] 1aa]	4dn
+4AA 4F# 4A	.	4d
+4AA 4F# 4A	.	4d
+4AA 4F# 4A	.	4d
+4AA 4F# 4A	4.r	4d
+4r	.	8r
+.	8aan	8an
+=	=	=
+!	!LO:TX:b:i:t=ritar.	!
+*MM222	*MM222	*MM222
+!	!LO:TX:a:t=[quarter]=222	!
+4r	1.b 1.bb	4ryy
+*MM219	*MM219	*MM219
+!	!LO:TX:a:t=[quarter]=219	!
+4GG# 4F#	.	4B 4dn 4f#
+*MM216	*MM216	*MM216
+!	!LO:TX:a:t=[quarter]=216	!
+4GG# 4F#	.	4B 4d 4f#
+*MM213	*MM213	*MM213
+!	!LO:TX:a:t=[quarter]=213	!
+4GG# 4F#	.	4B 4d 4f#
+*MM210	*MM210	*MM210
+!	!LO:TX:a:t=[quarter]=210	!
+4GG# 4F#	.	4B 4d 4f#
+*MM207	*MM207	*MM207
+!	!LO:TX:a:t=[quarter]=207	!
+4GG# 4F#	.	4B 4d 4f#
+=	=	=
+*MM204	*MM204	*MM204
+!	!LO:TX:a:t=[quarter]=204	!
+4r	[2.b#X [2.bb#X	4ryy
+*MM201	*MM201	*MM201
+!	!LO:TX:a:t=[quarter]=201	!
+4GGn 4E#	.	4B 4c# 4e#
+*MM198	*MM198	*MM198
+!	!LO:TX:a:t=[quarter]=198	!
+4GG 4E#	.	4B 4c# 4e#
+*MM195	*MM195	*MM195
+!	!LO:TX:a:t=[quarter]=195	!
+4GG 4E#	2b#] 2bb#]	4B 4c# 4e#
+*MM192	*MM192	*MM192
+!	!LO:TX:a:t=[quarter]=192	!
+4GG 4E#	.	4B 4c# 4e#
+*MM189	*MM189	*MM189
+!	!LO:TX:a:t=[quarter]=189	!
+4r	4cc# 4ccc#	4r
+=	=	=
+8r	4r	[2.cc#: [2.ccc#:
+8FF#L	.	.
+8C#	4ff# 4aa#	.
+8F#	.	.
+8A#	4ff# 4aa#	.
+8c#J	.	.
+8f#L>	4ff# 4aa#	2cc#] 2ccc#]
+8c#>	.	.
+8f#>	4ff# 4aa#	.
+8a#J>	.	.
+*MM200	*MM200	*MM200
+!	!LO:TX:a:t=[quarter]=200	!
+4r	4r	4dd#: 4ddd#:
+=	=	=
+!	!LO:TX:a:B:t=a tempo	!
+*MM225	*MM225	*MM225
+!	!LO:TX:a:t=[quarter]=225	!
+8r	2.dd# 2.ddd#	4ryy
+8FF#L	.	.
+8C#	.	4ff# 4aa#
+8F#	.	.
+8A#	.	4ff# 4aa#
+8c#J	.	.
+8f#L	2cc# 2ccc#	4r
+8c#	.	.
+8f#	.	4ff# 4aa#
+8a#J	.	.
+4r	4a# 4aa#	4r
+=	=	=
+*MM160	*MM160	*MM160
+!	!LO:TX:a:t=[half]=80	!
+8r	2.f#: 2.ff#:	4r
+8FF#L	.	.
+8D#	.	4b 4dd#
+8F#	.	.
+8B	.	4b 4dd#
+8d#J	.	.
+2.r	2.g# 2.gg#	4r
+.	.	4b 4dd#
+.	.	4b 4dd#
+=	=	=
+*MM160	*MM160	*MM160
+!	!LO:TX:a:t=[half]=80	!
+!	!LO:TX:a:t=[quarter]=225	!
+8r	1.a#: 1.aa#:	4ryy
+8FF#L	.	.
+8C#	.	4cc# 4ff#
+8F#	.	.
+8A#	.	4cc# 4ff#
+8c#J	.	.
+8f#L	.	4cc# 4ff#
+8c#	.	.
+8f#	.	4cc# 4ff#
+8a#J	.	.
+4r	.	4cc# 4ff#
+=	=	=
+*MM160	*MM160	*MM160
+!	!LO:TX:a:t=[half]=80	!
+!	!LO:TX:a:t=[quarter]=225	!
+8r	2.cc#: 2.ccc#:	4ryy
+8FF#L	.	.
+8C#	.	4ff# 4aa#
+8F#	.	.
+8A#	.	4ff# 4aa#
+8c#J	.	.
+*	*v	*v
+*clefG2	*
+4e# 4f# 4a#	4ee# 4eee#
+4d# 4f# 4a#	4dd# 4ddd#
+4c# 4f# 4a#	4cc# 4ccc#
+*clefF4	*
+=	=
+*MM160	*MM160
+!	!LO:TX:a:t=[half]=80
+!	!LO:TX:a:t=[quarter]=225
+*	*^
+8r	2dd#: 2ddd#:	4ryy
+8FF#L	.	.
+8C#	.	2ff# 2aa#
+8F#	.	.
+8A#	4cc# 4ccc#	.
+8c#J	.	.
+2.r	2a# 2aa#	4r
+.	.	2cc# 2ff#
+.	4f# 4ff#	.
+=	=	=
+*MM160	*MM160	*MM160
+!	!LO:TX:a:t=[half]=80	!
+!	!LO:TX:a:t=[quarter]=225	!
+8r	2.f#: 2.ff#:	4ryy
+8FF#L	.	.
+8D#	.	4b 4dd#
+8F#	.	.
+8B	.	4b 4dd#
+8d#J	.	.
+*	*v	*v
+4A# 4B 4d#	4a# 4aa#
+4G# 4B 4d#	4g# 4gg#
+4F# 4B 4d#	4f# 4ff#
+=	=
+*MM160	*MM160
+!	!LO:TX:a:t=[half]=80
+!	!LO:TX:a:t=[quarter]=225
+*	*^
+8r	1.a#: 1.aa#:	4ryy
+8FF#L	.	.
+8C#	.	4cc# 4ff#
+8F#	.	.
+8A#	.	4cc# 4ff#
+8c#J	.	.
+8f#L	.	4cc# 4ff#
+8c#	.	.
+8f#	.	4cc# 4ff#
+8a#J	.	.
+4r	.	4cc# 4ff#
+=	=	=
+*MM180	*MM180	*MM180
+!	!LO:TX:a:t=[quarter]=180	!
+!	!LO:TX:a:t=[quarter]=225	!
+8r	4r	[2.a#: [2.aa#:
+8FF#L	.	.
+8C##X	4cc##X 4ee#	.
+8E#	.	.
+8A#	4cc## 4ee#	.
+8c##XJ	.	.
+2.r	4cc## 4ee#	2a#] 2aa#]
+.	4cc## 4ee#	.
+.	4r	4a# 4aa#
+=	=	=
+*MM160	*MM160	*MM160
+!	!LO:TX:a:t=[half]=80	!
+!	!LO:TX:a:t=[quarter]=225	!
+8r	2.a#: 2.aa#:	4ryy
+8FF#L	.	.
+8D#	.	4dd# 4ff#
+8F#	.	.
+8A#	.	4dd# 4ff#
+8d#J	.	.
+2.r	2.d# 2.dd#	4r
+.	.	4f# 4a#
+.	.	4f# 4a#
+=	=	=
+*MM160	*MM160	*MM160
+!	!LO:TX:a:t=[half]=80	!
+!	!LO:TX:a:t=[quarter]=225	!
+8r	1a#: 1aa#:	4ryy
+8FF#L	.	.
+8C##X	.	4cc##X 4ee#
+8E#	.	.
+8A#	.	4cc## 4ee#
+8c##XJ	.	.
+!	!LO:TX:b:i:t=pcr	!
+*MM210	*MM210	*MM210
+!	!LO:TX:a:t=[quarter]=210	!
+4r	.	4cc## 4ee#
+*	*v	*v
+*MM195	*MM195
+!	!LO:TX:a:t=[quarter]=195
+4B 4c## 4e#	4b 4bb
+*MM180	*MM180
+!	!LO:TX:a:t=[quarter]=180
+4c#X 4dn 4e#	4cc#X 4ccc#
+=	=
+*MM225	*MM225
+!	!LO:TX:a:t=[quarter]=225
+*	*^
+8r	1.a#: 1.aa#:	4ryy
+8FF#L	.	.
+8D#	.	4dd# 4ff#
+8F#	.	.
+8A#	.	4dd# 4ff#
+8d#J	.	.
+8f#L	.	4dd# 4ff#
+8F#	.	.
+8A#	.	4dd# 4ff#
+8d#	.	.
+8f#	.	4dd# 4ff#
+8a#J	.	.
+=	=	=
+!	!LO:TX:a:B:t=a tempo	!
+*MM180	*MM180	*MM180
+!	!LO:TX:a:t=[quarter]=180	!
+8r	4r	[2.dd#: [2.ddd#:
+4BB#X	.	.
+.	4ff# 4aa#	.
+8F#L	.	.
+8A#	4ff# 4aa#	.
+[8d#J	.	.
+*MM210	*MM210	*MM210
+*^	*	*
+!	!	!LO:TX:a:t=[quarter]=210	!
+4r	2d#]	4ff# 4aa#	2dd#] 2ddd#]
+*	*	*MM195	*
+!	!	!LO:TX:a:t=[quarter]=195	!
+4f# 4a#	.	4ff# 4aa#	.
+*MM180	*MM180	*MM180	*MM180
+!	!	!LO:TX:a:t=[quarter]=180	!
+4f# 4a#	4dn	4r	4ddn 4dddn
+*v	*v	*	*
+=	=	=
+*MM225	*MM225	*MM225
+!	!LO:TX:a:t=[quarter]=225	!
+8r	2.ddn: 2.dddn:	4ryy
+8C#L	.	.
+8A#	.	4ff# 4aa#
+8c#	.	.
+8f#	.	4ff# 4aa#
+8a#J	.	.
+2.r	2.cc# 2.ccc#	4r
+.	.	4ff# 4aa#
+.	.	4ff# 4aa#
+=	=	=
+*MM160	*MM160	*MM160
+!	!LO:TX:a:t=[half]=80	!
+!	!LO:TX:a:t=[quarter]=225	!
+8r	2.cc#: 2.ccc#:	4ryy
+8C#L	.	.
+8G##X	.	4ee# 4gg##X
+8c#	.	.
+8e#	.	4ee# 4gg##
+8g##XJ	.	.
+*MM200	*MM200	*MM200
+!	!LO:TX:a:t=[quarter]=200	!
+4r	2dd#: 2ddd#:	4r
+*MM225	*MM225	*MM225
+!	!LO:TX:a:t=[quarter]=225	!
+4d# 4e# 4g##	.	4ee# 4gg##
+4e#	4ee# 4eee#	4r
+=	=	=
+*MM160	*MM160	*MM160
+!	!LO:TX:a:t=[half]=80	!
+!	!LO:TX:a:t=[quarter]=225	!
+8r	2.cc#: 2.ccc#:	4ryy
+8FF#L	.	.
+8C#	.	4ff# 4aa#
+8F#	.	.
+8A#	.	4ff# 4aa#
+8c#J	.	.
+*	*v	*v
+4a#	4aa# 4aaa#
+4f# 4a#	4ff# 4fff#
+4e# 4f# 4a#	4ee# 4eee#
+=	=
+*MM160	*MM160
+!	!LO:TX:a:t=[half]=80
+!	!LO:TX:a:t=[quarter]=225
+*	*^
+8r	1een: 1eeen:	4ryy
+4BB#X	.	.
+.	.	4ff# 4aa#
+8F#L	.	.
+8A#J	.	4ff# 4aa#
+4.en	.	.
+.	.	4ff# 4aa#
+4d# 4f# 4a#	4dd# 4ddd#	4ff# 4aa#
+4c##X 4f# 4a#	4cc##X 4ccc##X	4ff# 4aa#
+=	=	=
+*MM160	*MM160	*MM160
+!	!LO:TX:a:t=[half]=80	!
+!	!LO:TX:a:t=[quarter]=225	!
+8r	2.cc##X: 2.ccc##X:	4ryy
+8C#L	.	.
+8A#	.	4ff# 4aa#
+8c#	.	.
+8f#	.	4ff# 4aa#
+8a#J	.	.
+4r	2b##X 2bb##X	4r
+4B##X 4f# 4a#	.	4ff# 4aa#
+4c##X 4f# 4a#	4cc## 4ccc##	4ff# 4aa#
+=	=	=
+!	!LO:TX:b:i:t=ritard.	!
+*MM160	*MM160	*MM160
+!	!LO:TX:a:t=[half]=80	!
+!	!LO:TX:a:t=[quarter]=225	!
+8r	2.dd#: 2.ddd#:	4ryy
+8C#L	.	.
+*MM222	*MM222	*MM222
+!	!LO:TX:a:t=[quarter]=222	!
+8G#	.	4gg# 4bb
+8B	.	.
+*clefG2	*	*
+*MM216	*MM216	*MM216
+!	!LO:TX:a:t=[quarter]=216	!
+8d#	.	4gg# 4bb
+8g#J	.	.
+*MM210	*MM210	*MM210
+!	!LO:TX:a:t=[quarter]=210	!
+4f# 4g# 4b	4ff# 4fff#	4gg# 4bb
+*MM195	*MM195	*MM195
+!	!LO:TX:a:t=[quarter]=195	!
+4e# 4g# 4b	4ee# 4eee#	4gg# 4bb
+*MM180	*MM180	*MM180
+!	!LO:TX:a:t=[quarter]=180	!
+4d# 4g# 4b	4dd# 4ddd#	4gg# 4bb
+*clefF4	*	*
+=	=	=
+*	*8va	*
+*MM213	*MM213	*MM213
+!	!LO:TX:a:t=[quarter]=213	!
+!	!LO:TX:a:t=[quarter]=219	!
+!	!LO:TX:a:t=[quarter]=225	!
+8r	1.ff#: 1.fff#:	4ryy
+8BBL	.	.
+8F#	.	4bb 4dddn
+8B	.	.
+8dn	.	4bb 4ddd
+8f#J	.	.
+*clefG2	*	*
+8bL	.	4bb 4ddd
+8ddnJ	.	.
+2r	.	4bb 4ddd
+.	.	4bb 4ddd
+*clefF4	*	*
+=	=	=
+!	!LO:TX:b:i:t=ri--------------------tar--------------------dan-------------do	!
+!	!LO:TX:a:B:t=a tempo	!
+*MM160	*MM160	*MM160
+!	!LO:TX:a:t=[half]=80	!
+8r	1.ggn: 1.gggn:	4ryy
+8GGnL	.	.
+*MM224	*MM224	*MM224
+!	!LO:TX:a:t=[quarter]=224	!
+8Dn	.	4bb 4dddn
+8Gn	.	.
+*MM222	*MM222	*MM222
+!	!LO:TX:a:t=[quarter]=222	!
+8B	.	4bb 4ddd
+8dnJ	.	.
+*clefG2	*	*
+*MM220	*MM220	*MM220
+!	!LO:TX:a:t=[quarter]=220	!
+8gnL	.	4bb 4ddd
+8bJ	.	.
+*MM218	*MM218	*MM218
+!	!LO:TX:a:t=[quarter]=218	!
+2r	.	4bb 4ddd
+.	.	4bb 4ddd
+*clefF4	*	*
+=	=	=
+*MM160	*MM160	*MM160
+!	!LO:TX:a:t=[half]=80	!
+!	!LO:TX:a:t=[quarter]=219	!
+!	!LO:TX:a:t=[quarter]=221	!
+!	!LO:TX:a:t=[quarter]=223	!
+!	!LO:TX:a:t=[quarter]=225	!
+8r	1.gg#: 1.ggg#:	4ryy
+8EEnL	.	.
+*MM217	*MM217	*MM217
+!	!LO:TX:a:t=[quarter]=217	!
+8BB	.	4bb 4eeen
+8En	.	.
+*MM215	*MM215	*MM215
+!	!LO:TX:a:t=[quarter]=215	!
+8G#	.	4bb 4eee
+8BJ	.	.
+*MM213	*MM213	*MM213
+!	!LO:TX:a:t=[quarter]=213	!
+8enL	.	4bb 4eee
+8g#J	.	.
+*MM211	*MM211	*MM211
+!	!LO:TX:a:t=[quarter]=211	!
+2r	.	4bb 4eee
+*	*MM210	*MM210
+!	!LO:TX:a:t=[quarter]=210	!
+.	.	4bb 4eee
+=	=	=
+*MM160	*MM160	*MM160
+!	!LO:TX:a:t=[half]=80	!
+!	!LO:TX:a:t=[quarter]=212	!
+!	!LO:TX:a:t=[quarter]=214	!
+!	!LO:TX:a:t=[quarter]=216	!
+!	!LO:TX:a:t=[quarter]=218	!
+8r	1.aan: 1.aaan:	4ryy
+8DDnL	.	.
+*MM208	*MM208	*MM208
+!	!LO:TX:a:t=[quarter]=208	!
+8AAn	.	4dddn 4fff#
+8Dn	.	.
+*MM206	*MM206	*MM206
+!	!LO:TX:a:t=[quarter]=206	!
+8F#	.	4ddd 4fff#
+8AnJ	.	.
+*MM204	*MM204	*MM204
+!	!LO:TX:a:t=[quarter]=204	!
+8dnL	.	4ddd 4fff#
+8f#J	.	.
+*MM202	*MM202	*MM202
+!	!LO:TX:a:t=[quarter]=202	!
+2r	.	4ddd 4fff#
+*	*MM201	*MM201
+!	!LO:TX:a:t=[quarter]=201	!
+.	.	4ddd 4fff#
+=	=	=
+*MM203	*MM203	*MM203
+!	!LO:TX:a:t=[quarter]=203	!
+!	!LO:TX:a:t=[quarter]=205	!
+!	!LO:TX:a:t=[quarter]=207	!
+!	!LO:TX:a:t=[quarter]=209	!
+8r	[1.aa#: [1.aaa#:	4ryy
+8FFF#L	.	.
+8CC#	.	4ccc# 4fff#
+8FF#	.	.
+8AA#	.	4ccc# 4fff#
+8C#J	.	.
+8F#L	.	4ccc# 4fff#
+8C#	.	.
+8F#	.	4ccc# 4fff#
+8A#	.	.
+8c#	.	4ccc# 4fff#
+8d#J	.	.
+*clefG2	*	*
+=	=	=
+*MM225	*MM225	*MM225
+!	!LO:TX:a:t=[quarter]=225	!
+8f#L	4ccc# 4fff#	2.aa#] 2.aaa#]
+8a#	.	.
+8cc#	4ccc# 4fff#	.
+8dd#J	.	.
+8ff#L	4ccc# 4fff#	.
+8aa#	.	.
+*	*v	*v
+*	*X8va
+*MM215	*MM215
+!	!LO:TX:a:t=[quarter]=215
+8ccc#	2.r
+8ddd#J	.
+*8va	*
+8fff#L	.
+8aaa#	.
+8cccc#	.
+8dddd#J	.
+=	=
+*MM165	*MM165
+!	!LO:TX:a:t=[quarter]=165
+!	!LO:TX:a:t=[quarter]=175
+!	!LO:TX:a:t=[quarter]=185
+!	!LO:TX:a:t=[quarter]=195
+!	!LO:TX:a:t=[quarter]=205
+2ffff#	1r
+*X8va	*
+*^	*
+2..r	16%13ryy	.
+*	*	*^
+.	.	4...r	4..ryy
+*clefF4	*	*	*
+*	*^	*	*
+.	[8.BBB	32ryy	.	.
+.	.	[32BB\KKL	.	.
+32r	.	8BB\J_ [8An	.	.
+[16.d#	.	.	.	.
+.	.	.	.	[16f#
+.	.	.	[32an	.
+*	*v	*v	*	*
+*	*	*v	*v
+=	=	=
+*MM150	*MM150	*MM150
+!	!	!LO:TX:a:t=[quarter]=150
+2.d#]	1.BBB] 1.BB] 1.A]	1.f#] 1.a] 1.ff#
+2.dn	.	.
+*	*	*clefF4
+=	=	=
+*MM120	*MM120	*MM120
+!	!	!LO:TX:a:t=[quarter]=120
+!	!	!LO:TX:a:t=[quarter]=135
+*	*	*^
+*	*	*	*^
+4r	[1.FFF#	2.r	2ryy	2ryy
+[2FF#	.	.	.	.
+*	*	*	*	*^
+.	.	.	4ryy	[1C#	2ryy
+2.FF#_	.	2r	[2.F#	.	.
+.	.	.	.	.	[2A#\
+.	.	[4c#	.	.	.
+*v	*v	*	*	*	*
+*	*v	*v	*v	*v
+=	=
+1.FFF#;] 1.FF#]	1.C#;] 1.F#] 1.A#] 1.c#] 1.f#
+==	==
+*-	*-
+!!!system-decoration: {(s1,s2)}
+!!!RDF**kern: > = above
+!!!RDF**kern: < = below
+!!!COM: Grieg, Edvard

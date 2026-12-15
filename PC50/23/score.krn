@@ -1,0 +1,687 @@
+!!!COM: J. S. Bach Arr F. Busoni
+!!!OTL: Choralvorspiel ''Nun komm' der Heiden Heiland''
+**kern	**fing	**kern	**fing	**dynam
+*part1	*part1	*part1	*part1	*part1
+*staff2	*staff2	*staff1	*staff1	*
+*I"Piano	*	*	*	*
+*I'Pno.	*	*	*	*
+*clefF4	*	*clefG2	*	*
+*k[b-e-]	*	*k[b-e-]	*	*
+*M4/4	*	*M4/4	*	*
+*met(c)	*	*met(c)	*	*
+=1	=1	=1	=1	=1
+*	*	*^	*	*
+!	!	!LO:TX:b:i:t=(una corda *)	!	!	!
+!	!	!LO:TX:a:B:t=Adagio	!	!	!
+8GGGL 8GG	.	2r	4r	.	p
+8AAA 8AA	.	.	.	.	.
+*	*	*clefF4	*	*	*
+8BBB- 8BB-	.	.	(4G	.	.
+8CCJ 8C	.	.	.	.	.
+8DDL 8D	.	4rA	4G	.	.
+8EE- 8E-	.	.	.	.	.
+8DD 8D	.	(4d	4F	.	.
+8CCJ 8C	.	.	.	.	.
+=	=	=	=	=	=
+8BBB-L 8BB-	.	4d	4.B-	.	.
+8DD 8D	.	.	.	.	.
+8FF 8F	.	4c	.	.	.
+8EE-J 8E-	.	.	16ALL	.	.
+.	.	.	16GJJ	.	.
+8DDL 8D	.	4.f	4A)	.	.
+8CC 8C	.	.	.	.	.
+8BBBn 8BBn	.	.	[4G	.	.
+8GGGJ 8GG	.	16e-LL	.	.	.
+.	.	16dJJ	.	.	.
+=	=	=	=	=	=
+!	!	!LO:TX:b:i:t=senza rallentando	!	!	!
+8CCL 8C	.	2e-)	4G]	.	.
+8BBB-X 8BB-X	.	.	.	.	.
+8AAA 8AA	.	.	2c	.	.
+8GGGJ 8GG	.	.	.	.	.
+8FFF#XL 8FF#X	.	2d	.	.	.
+8DDD 8DD	.	.	.	.	.
+8GGG 8GG	.	.	8B-L	.	.
+8FFFnJ 8FFn	.	.	8AJ	.	.
+=	=	=	=	=	=
+!	!	!	!	!	!LO:DY:a
+8EEE-L 8EE-	.	4d	8GL	.	p
+8DDDJ 8DD	.	.	8F#XJ	.	.
+*	*	*clefG2	*	*	*
+*	*	*	*^	*	*
+!	!	!LO:TX:b:t=(tre corde)	!	!	!	!
+!	!	!LO:TX:a:B:t=T	!	!	!	!
+!	!	!LO:TX:a:t=Canto.	!	!	!	!
+!	!	!LO:TX:a:i:t=sostenuto ed espressivo assai	!	!	!	!
+!	!	!LO:TX:a:t=sehr ausdrucksvoll mit vollem Anschlag	!	!	!	!
+4EEE- 4EE-	.	4g	4c	8G\L	.	.
+.	.	.	.	8A\J	.	.
+[2DDD [2DD	.	4g	[2d	8B-\L	.	.
+.	.	.	.	16A\L	.	.
+.	.	.	.	16G/JJ<	.	.
+.	.	((8f#XL	.	[4D/< 4A<	.	.
+.	.	16gL)	.	.	.	.
+.	.	16aJJ)	.	.	.	.
+*	*	*	*v	*v	*	*
+=	=	=	=	=	=
+*^	*	*	*	*	*
+!	!	!	!	!	!	!LO:DY:a
+8DL] 8A	8DDDL] 8DD]	.	[4b-	4d]	.	p
+16GL>	8DD 8D	1	.	.	.	.
+16F#XJJ>	.	2	.	.	.	.
+*	*	*	*v	*v	*	*
+8GL>	8EE- 8E-	.	16b-LL]	1	.
+.	.	.	(16g	.	.
+[8B-J>	8DDJ 8D	1	32aL	.	.
+.	.	.	32g	.	.
+.	.	.	32f#X	.	.
+.	.	.	32gJJJ)	.	.
+8B-L]>	8EEnL 8En	.	[4cc	.	.
+16AL>	8CC 8C	1	.	.	.
+16GJJ>	.	2	.	.	.
+!	!	!	!	!	!LO:DY:a
+8AL>	8FFn 8Fn	.	16ccLL]	.	p
+.	.	.	16a	.	.
+[8cJ>	8EEJ 8E	.	32b-L	.	.
+.	.	.	32a	.	.
+.	.	.	32g	.	.
+.	.	.	32aJJJ	.	.
+*v	*v	*	*	*	*
+=	=	=	=	=
+*	*	*^	*	*
+8FF#XL 8F#X	.	[4dd	8cL]	.	.
+8DD 8D	.	.	16B-L	1	.
+.	.	.	16AJJ	1	.
+8GG 8G	.	16ddLL]	8B-L	.	.
+.	.	32g~L	.	3	.
+.	.	32a~	.	4	.
+8GGGJ 8GG	.	32b-~	[8dJ 8g	3	.
+.	.	32cc~J	.	.	.
+.	.	16dd~JJ	.	.	.
+*^	*	*	*	*	*
+(8CCL 8C	16dKL]>	.	8.ee-L	8gL	.	.
+.	8c	.	.	.	.	.
+8D	.	.	.	8f#XJ	.	.
+.	16B-Jk	.	16ddJk	.	.	.
+8E-)	16ALL	.	16ccLL	8gL	.	.
+.	16GJ	.	32b-L	.	.	.
+.	.	.	32aJ	.	.	.
+8CCJ 8C	8cJ>	.	16a	8e-J	.	.
+.	.	.	32b-L	.	.	.
+.	.	.	32ccJJJ	.	.	.
+*v	*v	*	*	*	*	*
+=	=	=	=	=	=
+8DDL 8D	.	16gLL	4A 4d	.	.
+.	.	16f#X	.	.	.
+8CC 8C	.	16en	.	.	.
+.	.	16dJJ	.	.	.
+8BBB- 8BB-	.	[4g	8r	.	.
+8EE-XJ 8E-X	.	.	[8G 8B-	.	.
+*	*	*	*^	*	*
+8CCL 8C	.	32gLLL]	8GL]	4e-X\	.	.
+!	!	!	!	!	!	!LO:DY:a
+.	.	32a	.	.	.	p
+.	.	32g	.	.	.	.
+.	.	32f#J	.	.	.	.
+8AAA 8AA	.	16g	8cJ	.	.	.
+.	.	32ccL	.	.	.	.
+.	.	32aJJJ	.	.	.	.
+8DD 8D	.	(8gL	8dL	4A\	.	.
+8DDDJ 8DD	.	16.f#mL)	[8cJ	.	.	.
+.	.	32gJJk	.	.	.	.
+=	=	=	=	=	=	=
+8GGGL 8GG	.	2g	8cL]	[2G\	.	.
+!	!	!LO:TX:b:t=(u.c.)	!	!	!	!
+8AAA 8AA	.	.	16B-L	.	.	.
+.	.	.	16cJJ	.	.	.
+8BBB- 8BB-	.	.	8dL	.	.	.
+8CCJ 8C	.	.	16cL	.	.	.
+.	.	.	16B-JJ	.	.	.
+*	*	*	*v	*v	*	*
+8DDL 8D	.	4.A	4G]	.	.
+8EE- 8E-	.	.	.	.	.
+8DD 8D	.	.	[4F	.	.
+8CCJ 8C	.	16B-LL	.	.	.
+.	.	16cJJ	.	.	.
+=	=	=	=	=	=
+8BBB-L 8BB-	.	8dL	4F]	.	.
+8CC 8C	.	8e-	.	.	.
+8DD 8D	.	8f	2B-	.	.
+8EE-J 8E-	.	8gJ	.	.	.
+8FFL 8F	.	4.c	.	.	.
+8GG 8G	.	.	.	.	.
+8FF 8F	.	.	[4A	.	.
+8EE-J 8E-	.	16dLL	.	.	.
+.	.	16e-JJ	.	.	.
+=	=	=	=	=	=
+8DDL 8D	.	4.f	8AL]	.	.
+8CC 8C	.	.	16BnL	.	.
+.	.	.	16cJJ	.	.
+8BBBn 8BBn	.	.	[4d	.	.
+8GGGJ 8GG	.	16gLL	.	.	.
+.	.	16fJJ	.	.	.
+8CCL 8C	.	2e-	8dL]	.	.
+8DD 8D	.	.	16cL	.	.
+.	.	.	16BJJ	.	.
+8EE- 8E-	.	.	[4c	.	.
+8CCJ 8C	.	.	.	.	.
+=	=	=	=	=	=
+*	*	*	*^	*	*
+*	*	*	*	*^	*	*
+!	!	!LO:TX:b:t=(t.c.)	!	!	!	!	!
+!	!	!LO:TX:a:t=Canto.	!	!	!	!	!LO:DY:a
+8GGL 8G	.	8g~L	8cL]	8ryy	4d\	.	p
+8GGG 8GG	.	((16b-L	16B-XL	16ryy	.	.	.
+.	.	16aJJ	16cJJ	16ryy	.	.	.
+*	*	*	*v	*v	*v	*	*
+8GG 8G	.	32b-LLL	8dL	.	.
+.	.	32aJJ	.	.	.
+.	.	8.b-J))	.	.	.
+8FFJ 8F	.	.	16e-L	.	.
+.	.	.	16fJJ	.	.
+8EE-L 8E-	.	(4cc~	16gLL	.	.
+.	.	.	16f	.	.
+*	*	*	*^	*	*
+8CC 8C	.	.	16e-	(8g/L	.	.
+.	.	.	16dJJ	.	.	.
+8FF 8F	.	16ccLL)	8c	8a/J)	.	.
+.	.	16b-	.	.	.	.
+*	*	*v	*v	*v	*	*
+8GGJ 8G	.	16a	.	.
+.	.	16b-JJ	.	.
+=	=	=	=	=
+*	*	*^	*	*
+8AAL 8A	.	16ccLL	8r	.	.
+.	.	16ddJ	.	.	.
+(8GG~ 8B-	.	[8ee-J	(8g	.	.
+!	!	!LO:TX:b:i:t=ten	!	!	!
+8AA~ 8c	.	16ee-LL]	[4f)	.	.
+.	.	16cc	.	.	.
+8FF~J) 8A	.	16b-	.	.	.
+.	.	16ccJJ	.	.	.
+*^	*	*	*	*	*
+8BB-L 8B-	8fL>	.	16ddLL	4f]	.	.
+.	.	.	16ee-J	.	.	.
+8B-	16dL	.	[8ffJ	.	.	.
+.	16cJJ	.	.	.	.	.
+8BB- 8B-	4ryy	.	16ffLL]	8dL	.	.
+.	.	.	16dd	.	.	.
+8AA-XJ 8A-X	.	.	16cc	8fJ 8b-	.	.
+.	.	.	16ddJJ	.	.	.
+*v	*v	*	*	*	*	*
+=	=	=	=	=	=
+!	!	!LO:TX:b:i:t=ten	!	!	!
+8GGL 8G	.	16ee-~LL	4b-	.	.
+.	.	16ff~J	.	.	.
+*^	*	*	*	*	*
+8F	16e-LL	.	[8gg~J	.	.	.
+.	16dJJ	.	.	.	.	.
+8E-	4c	.	16ggLL]	8r	.	.
+.	.	.	16cc	.	.	.
+[8EE-J [8E-	.	.	16dd	8g	.	.
+.	.	.	16ee-JJ	.	.	.
+*	*	*	*	*^	*	*
+8EE-L] 8E-]	2ryy	.	16b-LL	4f	8c\L	.	.
+.	.	.	16a	.	.	.	.
+8EEE- 8EE-	.	.	16g	.	16B-\L	.	.
+.	.	.	16fJJ	.	16A\JJ	.	.
+8DDD 8DD	.	.	4f [4ff	16b-LL	8ryy	.	.
+.	.	.	.	16ccJ	.	.	.
+8CCJ 8C	.	.	.	[8ddJ	(8a-X\	.	.
+*v	*v	*	*	*	*	*	*
+=	=	=	=	=	=	=
+8BBBnL 8BBn	.	16ffLL]	4dd]	8g\L)	.	.
+.	.	32ggL	.	.	.	.
+.	.	32ff	.	.	.	.
+8GGG 8GG	.	32ee-	.	16cc\L	.	.
+.	.	32ffJ	.	.	.	.
+.	.	16ddJJ	.	16bn\JJ	.	.
+8CC 8C	.	[4ee-	[4cc	8r	.	.
+8BBB-XJ 8BB-X	.	.	.	(8g\	.	.
+8AAAL 8AA	.	16ee-LL]	4cc]	8f\L)	.	.
+.	.	32aaL	.	.	.	.
+.	.	32bb-J	.	.	.	.
+8FFF 8FF	.	16ccc	.	16b-X\L	1	.
+.	.	16ee-JJ	.	16a\JJ	1	.
+8BBB- 8BB-	.	[4dd	[4b-	8r	.	.
+8DDJ 8D	.	.	.	(8f\	.	.
+*	*	*	*v	*v	*	*
+=	=	=	=	=	=
+!	!	!	!	!	!LO:DY:a
+(8EE-L 8E-	.	16ddLL]	8g~) 8b-]	.	p
+.	.	16g	.	.	.
+8DD 8D	.	32gML	8r	.	.
+.	.	32fJ	.	.	.
+.	.	16gJJ	.	.	.
+8EE- 8E-	.	32ccLLL	8e-~ 8g	.	.
+.	.	32b-J	.	.	.
+.	.	16a	.	.	.
+8DDJ 8D	.	32b-L	8r	.	.
+.	.	32aJ	.	.	.
+.	.	16gJJ	.	.	.
+8EE-L 8E-	.	16fLL	8A~ 8c	.	.
+.	.	32gL	.	.	.
+.	.	32a	.	.	.
+8DD 8D	.	32b-	8r	.	.
+.	.	32cc	.	.	.
+.	.	32dd	.	.	.
+.	.	32ee-JJJ	.	.	.
+8EE- 8E-	.	[4ff	8r	.	.
+8CCJ) 8C	.	.	8a 8ee-	.	.
+=	=	=	=	=	=
+*	*	*	*^	*	*
+8DDL 8D	.	16ffLL]	4dd	8b-\L	.	pp
+.	.	32ggL	.	.	.	.
+.	.	32ff	.	.	.	.
+8EE- 8E-	.	32ee-	.	8g\J	.	.
+.	.	32dd	.	.	.	.
+.	.	32cc	.	.	.	.
+.	.	32b-JJJ	.	.	.	.
+8FF 8F	.	(8ddL	(8b-L	(16f\LL	.	.
+.	.	.	.	16d\J	.	.
+!	!	!LO:TX:a:i:t=dim.	!	!	!	!
+!	!	!LO:TX:a:B:t=T	!	!	!	!
+8FFFJ 8FF	.	16.ccML	8aJ)	[8e-\J)	.	.
+.	.	32b-JJk)	.	.	.	.
+8BBB-L 8BB-	.	2b-	8e-L]	8b-\L	.	.
+!	!	!LO:TX:b:t=(u.c.)	!	!	!	!
+8CC 8C	.	.	16dL	8A\J	.	.
+.	.	.	16e-JJ	.	.	.
+8DD 8D	.	.	8fL	[4B-~\	.	.
+8EE-J 8E-	.	.	16e-L	.	.	.
+.	.	.	16dJJ	.	.	.
+*	*	*	*v	*v	*	*
+=	=	=	=	=	=
+8FFL 8F	.	4.c	4B-]	.	.
+8GG 8G	.	.	.	.	.
+8FF 8F	.	.	[4A	.	.
+8EE-J 8E-	.	16dLL	.	.	.
+.	.	16e-JJ	.	.	.
+8DDL 8D	.	[2f	8AL]	.	.
+8CC 8C	.	.	16BnL	.	.
+.	.	.	16cJJ	.	.
+8BBBn 8BBn	.	.	16dLL	.	.
+.	.	.	16c	.	.
+8GGGJ 8GG	.	.	16B	.	.
+.	.	.	16AJJ	.	.
+=	=	=	=	=	=
+8CCL 8C	.	8fL]	[4G	.	.
+8DD 8D	.	16e-L	.	.	.
+.	.	16dJJ	.	.	.
+8CC 8C	.	8e-L	8.GL]	.	.
+8BBB-XJ 8BB-X	.	8ccJ	.	.	.
+.	.	.	32ALL	.	.
+.	.	.	32B-JJJ	.	.
+8AAAL 8AA	.	8f#XL	16cLL	.	.
+.	.	.	16dJJ	.	.
+8GGG 8GG	.	8gJ	4e-	.	.
+8FFF#X 8FF#X	.	[4a	.	.	.
+8DDDJ 8DD	.	.	16dLL	.	.
+.	.	.	16cJJ	.	.
+=	=	=	=	=	=
+*	*	*	*^	*	*
+!	!	!LO:TX:a:t=Canto.	!	!	!	!
+!	!	!LO:TX:b:t=(t.c.)	!	!	!	!
+8GGGL 8GG	.	(8b-L	8aL]	8B-\	.	.
+8GG 8G	.	32ccLL	8gJ	(4e-/	.	.
+.	.	32b-	.	.	.	.
+.	.	32a	.	.	.	.
+.	.	32b-JJJ)	.	.	.	.
+8AA 8A	.	(8ccL	[4fn	.	.	.
+8FFJ 8F	.	32ddLL	.	16d\LL	.	.
+.	.	32cc	.	.	.	.
+.	.	32b-	.	16c\JJ)	.	.
+.	.	32ccJJJ)	.	.	.	.
+8BB-L 8B-	.	16ddLL	8fL]	4.B-/<	.	.
+.	.	16b-	.	.	.	.
+8CC 8C	.	16a	8e-	.	.	.
+.	.	16b-JJ	.	.	.	.
+8DD 8D	.	16b-KL	8d	.	.	.
+.	.	8ff	.	.	.	.
+*	*	*	*v	*v	*	*
+8EE-J 8E-	.	.	8B-J 8g	.	.
+.	.	32ee-LL	.	5	.
+.	.	32ddJJJ	.	5	.
+=	=	=	=	=	=
+8FFL 8F	.	16ccLL	8f 8a	.	.
+.	.	32ddL	.	.	.
+.	.	32ccJ	.	.	.
+8FFF 8FF	.	16bn	8r	.	pp
+.	.	16ccJJ	.	.	.
+8EEE- 8EE-	.	16ddLL	8r	.	.
+.	.	32ee-L	.	.	.
+.	.	32ddJ	.	.	.
+8DDDJ 8DD	.	16ccn	8f 8b	.	.
+.	.	16ddJJ	.	.	.
+8CCCL 8CC	.	16ee-LL	8gL 8cc	.	.
+.	.	16cc	.	.	.
+8DDD 8DD	.	16b	8fJ	.	.
+.	.	16ccJJ	.	.	.
+*	*	*	*^	*	*
+8EEE- 8EE-	.	16ccKL	4e-	8ryy	.	.
+.	.	8gg	.	.	.	.
+8CCCJ 8CC	.	.	.	8a/	.	.
+.	.	32ffLL	.	.	.	.
+.	.	32ee-JJJ	.	.	.	.
+*	*	*	*v	*v	*	*
+=	=	=	=	=	=
+*^	*	*	*	*	*
+*	*^	*	*	*	*	*
+8r	8GGL	4GGG\	.	16ddLL	4b-X	.	.
+.	.	.	.	32ggL	.	.	.
+.	.	.	.	32aaJ	.	.	.
+([8dL	8GJ	.	.	16bb-	.	.	.
+.	.	.	.	16ffJJ	.	.	.
+8g>	8r	2.ryy	.	(16ee-LL	8ryy	.	.
+.	.	.	.	16dd)	.	.	.
+8fJ>	8GG 8G	.	.	(16dd	(8b-'	.	.
+.	.	.	.	16ccJJ)	.	.	.
+8e-L	8GL	.	.	16ccLL	4a~)	.	.
+.	.	.	.	32ff#XL	.	.	.
+.	.	.	.	32ggJ	.	.	.
+8dJ])	8F#XJ	.	.	16aa	.	.	.
+.	.	.	.	16ee-JJ	.	.	.
+8r	16ryy	.	.	(16ddLL	8r	.	.
+.	16ryy	.	.	16cc)	.	.	.
+8FF#X 8F#	16ryy	.	.	(16cc	[8d' 8a	.	.
+.	16ryy	.	.	16b-JJ)	.	.	.
+*v	*v	*v	*	*	*	*	*
+=	=	=	=	=	=
+8GGL 8G	.	16b-LL	4d~] 4g	.	.
+.	.	16.gg	.	.	.
+8FFnJ 8Fn	.	.	.	.	.
+.	.	32ffnL	.	.	.
+.	.	32ee-	.	.	.
+.	.	32ddJJJ	.	.	.
+*^	*	*	*	*	*
+[4EE- [4E-	16r	.	32ccLLL	16r	.	.
+.	.	.	32dd	.	.	.
+.	(16dLL	.	32cc	(16fLL	.	.
+.	.	.	32bnJJ	.	.	.
+.	16e-	.	[8ccJ	16g	.	.
+.	16dJJ	.	.	16fJJ	.	.
+8EE-L] 8E-]	8c)	.	16ccLL]	8g)	.	.
+.	.	.	32ee-L	.	.	.
+.	.	.	32dd	.	.	.
+8DDJ 8D	16ryy	.	32cc	8r	.	.
+.	.	.	32ddJ	.	.	.
+.	16r	.	[16ee-JJ	.	.	.
+*	*	*	*v	*v	*	*
+[4CC [4C	16ryy	.	32ee-LLL]	.	.
+.	.	.	32cc	.	.
+.	(16BnLL 16d	.	32a-X	.	.
+.	.	.	32gJJ	.	.
+.	16c 16e-	.	[8a-J	.	.
+.	16BJJ 16d	.	.	.	.
+=	=	=	=	=	=
+!	!	!	!LO:TX:b:i:t=dramatico	!	!LO:DY:a
+8CCL] 8C]	8c) 8e-	.	16a-XLL]	.	mp
+.	.	.	32ee-L	.	.
+.	.	.	32dd	.	.
+8CCCJ 8CC	8r	.	32ee-	.	.
+.	.	.	32cc	.	.
+.	.	.	32bn	.	.
+.	.	.	32ccJJJ	.	.
+[4CC [4C	8r	.	32ccLLL	.	.
+.	.	.	32a-	.	.
+.	.	.	32g	.	.
+.	.	.	32a-	.	.
+*	*	*	*^	*	*
+*	*	*	*	*^	*	*
+.	3...ryy	.	32a-	8e-	16c\LL	1	.
+.	.	.	32g	.	.	4	.
+.	.	.	32f#X	.	16B-\JJ	3	.
+.	.	.	32gJJJ	.	.	.	.
+8CCL] 8C]	.	.	16f#LL	8AnL 8d	4ryy	.	.
+.	.	.	32anL	.	.	.	.
+.	.	.	32ccJ	.	.	.	.
+8AAA 8AA	.	.	16ee-	8cJ 8f#	.	.	.
+.	.	.	16ddJJ	.	.	.	.
+8BBB- 8BB-	.	.	[4dd	16dLL	8g/L	.	.
+.	.	.	.	16c	.	.	.
+8FFF#XJ 8FF#X	.	.	.	16c	8a/J	.	.
+.	.	.	.	16B-JJ	.	.	.
+*v	*v	*	*	*	*	*	*
+*	*	*	*v	*v	*	*
+=	=	=	=	=	=
+8GGGL 8GG	.	32ddLLL]	8B-L 8d	.	.
+.	.	32gg	.	.	.
+.	.	32ff#X	.	.	.
+.	.	32eenJ	.	.	.
+8BBB- 8BB-	.	16.dd	[8gJ	.	.
+.	.	32ccJJk	.	.	.
+8CC 8C	.	(8b-L	8gL]	.	.
+*	*	*	*^	*	*
+!	!	!	!	!	!	!LO:DY:a
+8DDJ 8D	.	32amLL	8f#XJ	[8d~\	.	p
+.	.	32gJ	.	.	.	.
+.	.	16aJJ)	.	.	.	.
+8EE-L 8E-	.	2g~	[2G	8d/L]	.	.
+!	!	!LO:TX:b:t=(u.c.)	!	!	!	!
+8FFn 8Fn	.	.	.	16c/L	.	.
+.	.	.	.	16Bn/JJ	.	.
+8EE- 8E-	.	.	.	(16c/LL	.	.
+.	.	.	.	16d/)	.	.
+8DDJ 8D	.	.	.	(16d/	.	.
+.	.	.	.	16e-/JJ)	.	.
+*	*	*	*v	*v	*	*
+=	=	=	=	=	=
+8CCL 8C	.	[2e-	8GL]	.	.
+8CCCJ 8CC	.	.	16GL	.	.
+.	.	.	16F#XJJ	.	.
+8r	.	.	(16GLL	.	.
+.	.	.	16A)	.	.
+8CC 8C	.	.	(16A	.	.
+.	.	.	16B-JJ)	.	.
+8GGGL 8GG	.	8e-L]	[2B-	.	.
+8GG 8G	.	16dL	.	.	.
+.	.	16cJJ	.	.	.
+8FFn 8Fn	.	(16dLL	.	.	.
+.	.	16e-X)	.	.	.
+8EE-J 8E-	.	(16e-	.	.	.
+.	.	16fnJJ)	.	.	.
+=	=	=	=	=	=
+8DDL 8D	.	([2f	8B-L]	.	.
+8DDD 8DD	.	.	16AL	.	.
+.	.	.	16GJJ	.	.
+8DD 8D	.	.	(16ALL	.	.
+.	.	.	16Bn)	.	.
+8GGGJ 8GG	.	.	(16B	.	.
+.	.	.	16cJJ)	.	.
+8CCL 8C	.	16fLL]	[2c	.	.
+.	.	16e-)	.	.	.
+8EE- 8E-	.	(16g	.	.	.
+.	.	16fJJ)	.	.	.
+8AAA-X 8AA-X	.	(16fLL	.	.	.
+.	.	16e-)	.	.	.
+8CCJ 8C	.	(16e-	.	.	.
+.	.	16dJJ)	.	.	.
+=	=	=	=	=	=
+8FFFL 8FF	.	(16dLL	2c]	.	.
+.	.	16a-X)	.	.	.
+8FF 8F	.	(16a-	.	.	.
+.	.	16gJJ)	.	.	.
+8EE- 8E-	.	(16gLL	.	.	.
+.	.	16f)	.	.	.
+8AA-XJ 8A-X	.	(16f	.	.	.
+.	.	16e-JJ)	.	.	.
+8GGL 8G	.	(8.e-L	(8.cL	.	.
+8FF 8F	.	.	.	.	.
+.	.	16fJk	16dJk)	.	.
+8GG 8G	.	32e-LLL	(32cLLL	.	.
+.	.	[32dJJ	32Bn	.	.
+.	.	8d]	32c	1	.
+.	.	.	32B	2	.
+8GGGJ 8GG	.	.	32c	1	.
+.	.	.	32B	2	.
+.	.	16gJk)	32An	.	.
+.	.	.	32BJJJ	2	.
+=	=	=	=	=	=
+8CCL 8C	.	(16e-LL	8c)	.	.
+.	.	16f)	.	.	.
+8DD 8D	.	(16f	8r	.	.
+.	.	16e-JJ)	.	.	.
+!	!	!LO:TX:a:t=Canto.	!	!	!
+8CC 8C	.	(4g~	(16e-LL	.	.
+.	.	.	16d)	.	.
+8BBB-XJ 8BB-X	.	.	(16d	.	.
+.	.	.	16cJJ)	.	.
+8AAAL 8AA	.	32gLLL	(16cLL	.	.
+.	.	32f#XJ	.	.	.
+.	.	16g	16B-)	.	.
+8DDDJ 8DD	.	32aL	(16B-	.	.
+.	.	32g	.	.	.
+.	.	32f#	16AJJ)	.	.
+.	.	32gJJJ	.	.	.
+[4DD [4D	.	8f#L	8AL	.	.
+.	.	16gL	16B-L	.	.
+.	.	16aJJ)	16cJJ	.	.
+=	=	=	=	=	=
+8DDL] 8D]	.	4b-~	8F#XL<	.	.
+8BBB- 8BB-	.	.	8d	.	.
+8EE- 8E-	.	16b-LL	8G	.	.
+.	.	([16g	.	.	.
+8DDJ 8D	.	64gLL]	[8B-J	.	.
+.	.	64a	.	.	.
+.	.	64g	.	.	.
+.	.	64f#XJJ	.	.	.
+.	.	16gJJ)	.	.	.
+8EEnL 8En	.	[4cc~	8B-L]	1	.
+8CC 8C	.	.	16AL	1	.
+.	.	.	16GJJ	2	.
+8FFn 8Fn	.	16ccLL]	8AL	.	.
+.	.	([16a	.	.	.
+8EEJ 8E	.	64aLL]	[8cJ	.	.
+.	.	64b-	.	.	.
+.	.	64a	.	.	.
+.	.	64gJJ	.	.	.
+.	.	16aJJ)	.	.	.
+=	=	=	=	=	=
+8FF#XL 8F#X	.	[4dd~	8cL]	.	.
+8DD 8D	.	.	16B-L	1	.
+.	.	.	16AJJ	1	.
+8GG 8G	.	16ddLL]	8B-L	.	.
+.	.	32gL	.	.	.
+.	.	32a	.	.	.
+8GGGJ 8GG	.	32b-	[8dJ [8g	.	.
+.	.	32cc~J	.	.	.
+.	.	16dd~JJ	.	.	.
+*	*	*	*^	*	*
+!	!	!LO:TX:a:B:t=T	!	!	!	!
+!	!	!LO:TX:a:i:t=ritenutamente	!	!	!	!
+8CCL 8C	.	8.ee-^L	8gL]	16d\KL]	.	.
+.	.	.	.	8c\	.	.
+8DD 8D	.	.	8f#XJ	.	.	.
+.	.	16ddJk	.	16B-\Jk	.	.
+8EE-X 8E-X	.	16gLL 16cc	16ryy	16A\LL	.	.
+.	.	32b-L	32ryy	16G/<	.	.
+.	.	32aJ	32ryy	.	.	.
+8CCJ 8C	.	16a	16ryy	16c\ 16e-	.	.
+.	.	32b-L	32ryy	16B-\JJ	.	.
+.	.	32ccJJJ	32ryy	.	.	.
+*	*	*	*v	*v	*	*
+=	=	=	=	=	=
+8DDL 8D	.	16gLL	4A 4d	.	.
+.	.	16f#X	.	.	.
+8CC 8C	.	16en	.	.	.
+.	.	16dJJ	.	.	.
+8BBB- 8BB-	.	[4g	8r	.	.
+8EE-J 8E-	.	.	8G 8B-	.	.
+*	*	*	*^	*	*
+8CCL 8C	.	32gLLL]	8GL	4e-X\	.	.
+.	.	32a	.	.	.	.
+.	.	32g	.	.	.	.
+.	.	32f#J	.	.	.	.
+8AAA 8AA	.	16g	8cJ	.	.	.
+.	.	32ccL	.	.	.	.
+.	.	32aJJJ	.	.	.	.
+8DD 8D	.	(8gL	8dL	4A\	.	.
+8DDDJ 8DD	.	16.f#mL)	8cJ	.	.	.
+!	!	!	!	!	!	!LO:DY:a
+.	.	32gJJk	.	.	.	f
+*	*	*v	*v	*v	*	*
+=	=	=	=	=
+*^	*	*	*	*
+*	*^	*	*	*	*
+!	!	!	!	!LO:TX:a:i:t=dolce	!	!
+!	!	!	!	!LO:TX:a:i:t=ten.	!	!
+!	!	!	!	!LO:TX:a:i:t=con grand' espress. e largamente	!	!LO:DY:a
+8GL> 8Bn>	[2GG~	1GGG	5	16gLL	.	<
+.	.	.	.	16ggJ	.	[
+([8C 8A	.	.	.	[8ffnJ	.	.
+8D 8Bn	.	.	.	16ffLL]	.	.
+.	.	.	.	32ee-L	.	.
+.	.	.	.	32dd	.	.
+8BB-J [8G	.	.	.	32gg	.	.
+.	.	.	.	32ff	.	.
+.	.	.	.	32ee-	.	.
+.	.	.	.	32ddJJJ	.	.
+8CL]) 8G]	8GG]	.	.	32ffLLL	.	.
+.	.	.	.	32ee-	.	.
+.	.	.	.	32dd	.	.
+.	.	.	.	32ccJJ	.	.
+((8FJ 8d	4.G	.	.	[8bb-XJ	.	.
+8E-L 8c	.	.	.	32bb-LLL]	.	.
+.	.	.	.	32aa	.	.
+.	.	.	.	32bb-	.	.
+.	.	.	.	32ccc	.	.
+16DL 16d	.	.	.	32bb-	.	.
+.	.	.	.	32aa	.	.
+16E-JJ 16B-X	.	.	.	32gg	.	.
+.	.	.	.	32aaJJJ	.	.
+=	=	=	=	=	=	=
+8CL)) 8A	(2GG~	4ryy	.	32ggLLL	.	.
+.	.	.	.	32ff#X	.	.
+.	.	.	.	32gg	.	.
+.	.	.	.	32aaJJ	.	.
+(N(8E- 8G	.	.	.	[8ccJ	.	.
+!	!	!	!	!	!	!LO:DY:a
+8F#X	.	8D\L	.	32ccLLL]	.	>
+.	.	.	.	32ee-	.	.
+.	.	.	.	32dd	.	.
+.	.	.	.	32cc	.	.
+16AL	.	8F#\J	.	32dd	.	.
+.	.	.	.	32cc	.	.
+16e-JJ>	.	.	.	32b-	.	.
+.	.	.	.	32aJJJ	.	.
+*	*	*	*	*^	*	*
+!	!	!	!	!LO:TX:a:i:t=dim.	!	!	!
+!	!	!	!	!LO:TX:a:B:t=T	!	!	!LO:DY:a
+8GGL)	4G)	2ryy	.	16b-LL	8dLN)	.	p
+.	.	.	.	32ggL	.	.	.
+.	.	.	.	32ee-	.	.	.
+8BBB-~ 8BB-	.	.	.	32cc#X~	[8dJ [8g	.	.
+.	.	.	.	32dd~J	.	.	.
+.	.	.	.	16g~JJ	.	.	.
+*	*	*	*	*	*^	*	*
+8DD~ 8D	8ryy	.	.	8b-L	8gL]	8.d\L]	.	.
+8DDD~J 8DD	32ryy	.	.	32amLL	8f#XJ	.	.	.
+.	32ryy	.	.	32gJ	.	.	.	.
+.	16ryy	.	.	16aJJ	.	[16c\Jk	.	.
+*v	*v	*v	*	*	*	*	*	*
+=	=	=	=	=	=	=
+*	*	*	*	*^	*	*
+!	!	!LO:TX:a:B:t=(Adagio)	!	!	!	!	!LO:DY:a
+*^	*	*	*	*	*	*	*
+1GGG; 1GG	2ryy	.	[4.G;	16cKL]	16ryy	1g	.	] pp
+!	!	!	!LO:TX:a:i:t=tenuto	!	!	!	!	!
+!	!	!	!LO:TX:a:t=+	!	!	!	!	!
+.	.	.	.	[8.Bn~J	16B/LL	.	.	.
+.	.	.	.	.	16f~/	.	.	.
+.	.	.	.	.	16d~/JJ	.	.	.
+.	.	.	.	4e-	16B/LL]	.	.	.
+.	.	.	.	.	16B/J	.	.	.
+.	.	.	16GLL]	.	8c/J	.	.	.
+.	.	.	16F#XJJ	.	.	.	.	.
+!	!	!	!	!	!	!	!	!LO:DY:a
+!	!	!	!	!	!	!	!	!LO:DY:a
+.	2DD 2BBn	.	2d;	2G 2Bn	2ryy	.	.	ppp pp
+*v	*v	*	*	*	*	*	*	*
+*	*	*v	*v	*v	*v	*	*
+==	==	==	==	==
+*-	*-	*-	*-	*-
+!!!system-decoration: {(s1,s2)}
+!!!RDF**kern: > = above
+!!!RDF**kern: < = below
+!!!RDF**kern: N = linked
+!!!COM: Busoni, J. S. Bach Arr F.

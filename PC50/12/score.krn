@@ -1,0 +1,714 @@
+!!!COM: Edvard Grieg
+!!!OTL: Papillon Op 43 No.1
+**kern	**kern	**dynam
+*part1	*part1	*part1
+*staff2	*staff1	*
+*I"Piano	*	*
+*I'Pno.	*	*
+*clefF4	*clefG2	*
+*k[f#c#g#]	*k[f#c#g#]	*
+*M4/4	*M4/4	*
+*met(c)	*met(c)	*
+=1	=1	=1
+!	!LO:TX:a:B:t=Allegro grazioso	!
+(16r	(8.ff#^L	p
+(16DLL	.	.
+16G#	.	.
+16BJJ)	16g#Jk	.
+8f#')	16aLL	.
+.	16a#X	.
+8r	16b	.
+.	16b#XJJ	.
+4r	16cc#LL	<
+.	16dd	.
+.	16dd#X	.
+.	16eeJJ	.
+16r	16aanLL	.
+(16C#LL	16ee	.
+16A	16cc#	.
+16eJJ)	16anJJ)	.
+=	=	=
+16r	(8.f##X^L	[
+(16AA#XLL	.	.
+16E	.	.
+16c#JJ)	16eeJk	.
+16r	8.g#^L	.
+(16BBLL	.	.
+16E	.	.
+16dJJ)	16eeJk	.
+16r	8.f##^L	.
+(16AA#LL	.	.
+16E	.	.
+16c#JJ)	16ff#Jk	.
+16r	8.g#^L	>
+(16BBLL	.	.
+16E	.	.
+16dJJ)	16ee#XJk)	.
+=	=	=
+16r	(8.ff#^L	]
+(16DLL	.	.
+16G#	.	.
+16BJJ	16g#Jk	.
+8f#')	16aLL	.
+.	16a#X	.
+8r	16b	.
+.	16b#XJJ	.
+4r	16cc#LL	.
+.	16dd	.
+.	16dd#X	.
+.	16eeJJ	.
+16r	16aanLL	.
+(16C#LL	16ee	.
+16A	16cc#	.
+16eJJ)	16anJJ)	.
+*clefG2	*	*
+=	=	=
+!	!LO:TX:b:i:t=cresc.	!
+16r	(8.ccc#^L	.
+(16ALL	.	.
+16d#X	.	.
+16f#JJ	16dd#XJk	.
+8cc#)	16eeLL	.
+.	16ee#X	.
+8r	16ff#	.
+.	16ff##XJJ	<
+4r	16gg#LL	.
+.	16aa	.
+.	16aa#X	.
+.	16bbJJ	.
+16r	16eeenLL	.
+(16G#LL	16bb	.
+16e	16gg#	.
+16bJJ)	16eenJJ)	.
+*clefF4	*	*
+=	=	=
+16r	(8.bL	[ f
+(16BBLL	.	.
+16G#	.	.
+16eJJ)	16gg#Jk	.
+4r	8.g#L	>
+.	16eeJk	.
+16r	8.eL	.
+(16BBLL	.	.
+16Gn	.	.
+16eJJ)	16cc#Jk	.
+4r	8.c#L	p
+.	16a#XJk	.
+=	=	=
+!	!LO:TX:a:t=poco rit.	!
+16r	8.cnL	]
+(16BBLL	.	.
+16F#	.	.
+16d#XJJ)	16anJk	.
+4r	8.AL	.
+.	16f#Jk	.
+16r	8.G#L	.
+(16EELL	.	.
+16BBJJ)	.	.
+16r	16eJk)	.
+4EEE	4r	.
+=:|!	=:|!	=:|!
+!	!LO:TX:b:i:t=cresc.	!
+!	!LO:TX:a:B:t=Allegro grazios	!
+16r	(8.gn^L	.
+(16BBLL	.	.
+16Gn	.	.
+16dJJ)	16bJk	.
+4r	16dd^LL	.
+.	16ggn	.
+.	16cc#^	.
+.	16cc#JJ 16gg	.
+2r	16b^LL	<
+.	16dd 16gg	.
+.	16a^	.
+.	16bJJ 16dd	.
+.	16gn^LL	.
+.	16g 16b	.
+.	16f#^	.
+.	16gJJ) 16b	.
+=	=	=
+16r	(8.e#X^L	[
+(16C#LL	.	.
+16BJJ)	.	.
+16r	16g#XJk) 16cc#	.
+16r	(8.f#^L	.
+(16C#LL	.	.
+16c#JJ)	.	.
+16r	16aJk) 16cc#	.
+16r	(8.d#X^L	.
+(16C#LL	.	.
+16BJJ)	.	.
+16r	16f#Jk) 16cc#	.
+16r	(8.e#^L	.
+(16C#LL	.	.
+16BJJ)	.	.
+16r	16g#Jk) 16cc#	.
+=	=	=
+16r	(8.c#^L	.
+(16FF#LL	.	.
+16C#	.	.
+16AJJ)	16f#Jk 16a 16cc#	.
+4r	16d^LL	.
+.	16f# 16a 16cc#	.
+.	16en^	.
+.	16f#JJ) 16a 16cc#	.
+16r	(8.c#^L	.
+(16FF#LL	.	.
+16C#	.	.
+16BJJ)	16e#XJk 16a 16cc#	.
+16r	8.c#^L	.
+(16FF#LL	.	.
+16C#	.	.
+16BJJ)	16e#Jk) 16a 16cc#	.
+=	=	=
+*	*^	*
+16r	4r	1c#	.
+(16FF#LL	.	.	.
+16E	.	.	.
+16A	.	.	.
+16f#>	(16r	.	>
+16g#	16r	.	.
+16a>	16r	.	.
+16cc#JJ)	16r	.	.
+(16F#LL	16r	.	.
+16c#	16r	.	.
+16a	16r)	.	.
+16ff#>	8.r	.	.
+16gg#>	.	.	.
+16aa	.	.	.
+16ccc#JJ>)	8r	.	.
+16r	.	.	.
+*	*v	*v	*
+=	=	=
+*MM156	*MM156	*
+!	!LO:TX:a:t=[quarter]=156	!
+16r	(8.ccnL	]
+(16ELL	.	.
+16cn	.	.
+16gnJJ)	16eeJk	.
+4r	16ggn^LL	.
+.	16cccn	.
+.	16ff#^	.
+.	16ggJJ 16ccc	.
+2r	16ee^LL	.
+.	16gg 16ccc	.
+.	16dd^	.
+.	16eeJJ 16gg	.
+.	16cc^LL	.
+.	16ee 16gg	.
+.	16b^	.
+.	16eeJJ) 16gg	.
+=	=	=
+16r	(8.a#XL	.
+(16F#LL	.	.
+16eJJ)	.	.
+16r	16cc#XJk) 16ff#	.
+16r	(8.bL	.
+(16F#LL	.	.
+16f#JJ)	.	.
+16r	16ddJk) 16ff#	.
+16r	(8.g#L	.
+(16F#LL	.	.
+16f#JJ)	.	.
+16r	16bJk) 16ff#	.
+16r	(8.a#L	.
+(16F#LL	.	.
+16eJJ)	.	.
+16r	16cc#Jk) 16ff#	.
+=	=	=
+16r	(8.f#^L	.
+(16BBLL	.	.
+16F#	.	.
+16dJJ)	16bJk 16dd 16ff#	.
+4r	16gn^LL	.
+.	16b 16dd 16ff#	.
+.	16a^	.
+.	16bJJ) 16dd 16ff#	.
+16r	(8.f#^L	.
+(16BBLL	.	.
+16F#	.	.
+16eJJ)	16a#XJk) 16dd 16ff#	.
+16r	(8.f#^L	.
+(16BBLL	.	.
+16F#	.	.
+16eJJ)	16a#Jk) 16dd 16ff#	.
+=	=	=
+16r	(8.f#^L	.
+(16BBLL	.	.
+16F#	.	.
+16d#XJJ)	16bJk 16dd#X 16ff#	.
+4r	16g#X^LL	.
+.	16b 16dd# 16ff#	.
+.	16a#X^	.
+.	16cc#JJ 16ee 16ff#	.
+16r	8.f#^L	.
+(16BBLL	.	.
+16F#	.	.
+16eJJ)	16a#Jk 16dd# 16ff#	.
+16r	8.f#^L	.
+(16BBLL	.	.
+16F#	.	.
+16eJJ)	16a#Jk) 16dd# 16ff#	.
+=	=	=
+*	*^	*
+16r	1r	2f#^	.
+(16BBLL	.	.	.
+16F#	.	.	.
+16d#X	.	.	.
+16a>	.	.	.
+16cc#	.	.	.
+16dd#X>	.	.	.
+16fff#JJ)	.	.	.
+16r	.	2f#^	.
+(16BBLL	.	.	.
+16F#	.	.	.
+16d#	.	.	.
+16b	.	.	.
+16cc#>	.	.	.
+16dd#X>	.	.	.
+16ff#JJ)	.	.	.
+*	*v	*v	*
+=	=	=
+!	!LO:TX:a:t=dolce	!
+!	!LO:TX:a:B:t=Allegro grazioso	!
+(16DDLL 16D	(8.ff#^L	.
+16G#X	.	.
+16B	.	.
+16f#JJ)	16g#XJk	.
+4r	16aLL	<
+.	16a#X	.
+.	16b	.
+.	16b#XJJ	.
+4r	16cc#LL	.
+.	16dd	.
+.	16dd#X	.
+.	16eeJJ	.
+16r	16aanLL	.
+(16C#LL	16ee	.
+16A	16cc#	.
+16eJJ)	16anJJ)	.
+=	=	=
+16r	(8.f##X^L	[
+(16AA#XLL	.	.
+16E	.	.
+16c#JJ)	16eeJk	.
+16r	8.g#^L	.
+(16C#LL	.	.
+16E	.	.
+16dJJ)	16eeJk	.
+16r	8.f##^L	.
+(16AA#LL	.	.
+16E	.	.
+16c#JJ)	16eeJk	.
+16r	8.g#^L	>
+(16BBLL	.	.
+16E	.	.
+16dJJ)	16ee#XJk)	.
+=	=	=
+!	!LO:TX:b:i:t=cresc.	!
+16r	(8.ff#^L	]
+(16DLL	.	.
+16G#)	.	.
+16BJJ	16g#Jk	.
+16f#	16aLL	.
+16r	16a#X	.
+8r	16b	.
+.	16b#XJJ	.
+!	!LO:TX:a:t=poco a poco	!
+4r	16cc#LL	.
+.	16dd	.
+.	16dd#X	.
+.	16eeJJ	.
+16r	16aanLL	>
+(16C#LL	16ee	.
+16A	16cc#	.
+16eJJ)	16anJJ)	.
+*clefG2	*	*
+=	=	=
+!	!LO:TX:a:t=con moto e poco stretto	!
+16r	(8.ccc#^L	]
+(16ALL	.	.
+16d#X	.	.
+16f#JJ	16dd#XJk	.
+8cc#)	16eeLL	<
+.	16ee#X	.
+8r	16ff#	.
+.	16ff##XJJ	.
+4r	16gg#LL	.
+.	16aa	.
+.	16aa#X	.
+.	16bbJJ	.
+16r	16eeenLL	.
+(16G#LL	16bb	.
+16e	16gg#	.
+16bJJ)	16eenJJ)	.
+=	=	=
+16r	(8.fff#^L	[ f
+(16dLL	.	.
+16g#	.	.
+16bJJ	16gg#Jk	.
+8ff#)	16aaLL	.
+.	16aa#X	.
+8r	16bb	.
+.	16bb#XJJ	.
+4r	16ccc#LL	<
+.	16ddd	.
+.	16ddd#X	.
+.	16eeeJJ	.
+16r	16aaanLL	.
+(16c#LL	16eee	.
+16a	16ccc#	.
+16eeJJ)	16aanJJ)	.
+*clefF4	*	*
+=	=	=
+16r	(8.ee^L	[
+(16ELL	.	.
+16c#	.	.
+16aJJ)	16ccc#Jk	.
+4r	8.cc#^L	.
+.	16aaJk	.
+!	!LO:TX:b:i:t=dim.	!
+16r	8.a^L	.
+(16ELL	.	.
+16cn	.	.
+16aJJ)	16ff#Jk	.
+4r	8.f#^L	.
+.	16dd#XJk	.
+=	=	=
+16r	8.fn^L	.
+(16ELL	.	.
+16B	.	.
+16g#JJ)	16ddnJk	.
+4r	8.d^L	.
+.	16bJk	.
+!	!LO:TX:a:t=rit.	!
+16r	8.c#^L)	.
+(16AALL	.	.
+16EJJ)	.	.
+16r	16aJk	.
+4AAA	4r	.
+=	=	=
+!	!LO:TX:a:B:t=Allegro grazioso	!
+16r	(8.gnL	.
+(16BBLL	.	.
+16Gn	.	.
+16dJJ)	16bJk	.
+4r	16dd^LL	.
+.	16ggn	.
+.	16cc#^	.
+.	16ddJJ 16gg	.
+2r	16b^LL	.
+.	16dd 16gg	.
+.	16a^	.
+.	16bJJ 16dd	.
+.	16g^LL	.
+.	16b 16dd	.
+.	16f#^	.
+.	16bJJ) 16dd	.
+=	=	=
+16r	(8.e#X^L	.
+(16C#LL	.	.
+16BJJ)	.	.
+16r	16g#XJk) 16cc#	.
+16r	(8.f#^L	.
+(16C#LL	.	.
+16c#JJ)	.	.
+16r	16aJk) 16cc#	.
+16r	(8.d#X^L	.
+(16C#LL	.	.
+16AJJ)	.	.
+16r	16aJk) 16cc#	.
+16r	(8.e#^L	.
+(16C#LL	.	.
+16AJJ)	.	.
+16r	16g#Jk) 16cc#	.
+=	=	=
+16r	(8.c#^L	.
+(16FF#LL	.	.
+16C#	.	.
+16AJJ)	16f#Jk 16a 16cc#	.
+4r	16d^LL	.
+.	16f# 16a 16cc#	.
+.	16en^	.
+.	16f#JJ) 16a 16cc#	.
+16r	(8.c#^L	<
+(16FF#LL	.	.
+16C#	.	.
+16BJJ)	16e#XJk) 16a 16cc#	.
+16r	(8.c#^L	.
+(16FF#LL	.	.
+16C#	.	.
+16BJJ)	16e#Jk) 16a 16cc#	.
+=	=	=
+*	*^	*
+16r	1r	1c#	[ f
+(16FF#LL	.	.	.
+16E	.	.	.
+16A	.	.	.
+16f#	.	.	.
+16g#>	.	.	.
+16g#	.	.	.
+16cc#JJ>)	.	.	.
+!	!LO:TX:a:t=rit.	!	!
+16r	.	.	.
+(16F#LL	.	.	.
+16c#	.	.	.
+16a>	.	.	.
+16ff#>	.	.	.
+16gg#	.	.	.
+16aa>	.	.	.
+16ccc#JJ)	.	.	.
+*	*v	*v	*
+=	=	=
+!	!LO:TX:a:B:t=Allegro grazioso	!
+16r	(8.an^L	.
+(16CnLL	.	.
+16cn	.	.
+16gnJJ)	16eeJk	.
+4r	16ggn^LL	.
+.	16cccn	.
+.	16ff#^	.
+.	16ggJJ 16ccc	.
+2r	16ee^LL	.
+.	16gg 16ccc	.
+.	16dd^	.
+.	16eeJJ 16gg	.
+.	16cc#^LL	.
+.	16ee 16gg	.
+.	16b^	.
+.	16eeJJ) 16gg	.
+=	=	=
+16r	(8.a#X^L	.
+(16F#LL	.	.
+16eJJ)	.	.
+16r	16cc#Jk 16ff#	.
+16r	8.b^L	.
+(16F#LL	.	.
+16f#JJ)	.	.
+16r	16ddJk 16ff#	.
+16r	8.g#^L	.
+(16F#LL	.	.
+16dJJ)	.	.
+16r	16bJk 16ff#	.
+16r	8.a#^L	.
+(16F#LL	.	.
+16eJJ)	.	.
+16r	16cc#Jk) 16ff#	.
+=	=	=
+16r	(8.f#^L	.
+(16BBLL	.	.
+16F#	.	.
+16dJJ)	16bJk 16dd 16ff#	.
+4r	16gn^LL	.
+.	16b 16dd 16ff#	.
+.	16a^	.
+.	16bJJ 16dd 16ff#	.
+16r	8.f#^L	.
+(16BBLL	.	.
+16F#	.	.
+16eJJ)	16a#XJk 16dd 16ff#	.
+16r	8.f#^L	.
+(16BBLL	.	.
+16F#	.	.
+16eJJ)	16a#Jk) 16dd 16ff#	.
+=	=	=
+16r	(8.f#^L	pp
+(16BBLL	.	.
+16F#	.	.
+16d#XJJ)	16bJk 16dd#X 16ff#	.
+4r	16g#X^LL	.
+.	16b 16dd# 16ff#	.
+.	16a#X^	.
+.	16bJJ) 16dd# 16ff#	.
+16r	(8.f#^L	.
+(16BBLL	.	.
+16F#	.	.
+16eJJ)	16a#Jk) 16dd#X 16ff#	.
+16r	(8.f#^L	.
+(16BBLL	.	.
+16F#	.	.
+16eJJ)	16a#Jk) 16dd# 16ff#	.
+=	=	=
+*	*^	*
+16r	1r	2f#^	.
+(16BBLL	.	.	.
+16F#	.	.	.
+16d#X	.	.	.
+16b	.	.	.
+16cc#	.	.	<
+16dd#X	.	.	.
+16ff#JJ>)	.	.	.
+16r	.	2f#^	.
+(16BBLL	.	.	.
+16G#X	.	.	.
+16d#	.	.	.
+16dd#	.	.	.
+16cc#	.	.	.
+!	!LO:TX:a:t=rit.	!	!
+16dd#>	.	.	.
+16ff#JJ)	.	.	[[
+=	=	=	=
+16r	1r	2ff#^	.
+(16BBLL	.	.	.
+16F#	.	.	.
+16dn	.	.	.
+16ddn	.	.	.
+16cc#	.	.	.
+16b	.	.	.
+16f#JJ)	.	.	.
+16r	.	2ff#^	.
+(16BBLL	.	.	.
+16F#	.	.	.
+16d>	.	.	.
+16dd>	.	.	.
+16cc#	.	.	.
+16b	.	.	.
+16gnJJ)	.	.	.
+*	*v	*v	*
+=	=	=
+!	!LO:TX:a:t=dolce	!
+!	!LO:TX:a:B:t=Allegro grazioo	!
+(16DDLL 16D	(8.ff#^L	.
+16G#X	.	.
+16B	.	.
+16f#JJ)	16g#XJk	.
+4r	16aLL	<
+.	16a#X	.
+.	16b	.
+.	16b#XJJ	.
+4r	16cc#LL	.
+.	16dd	.
+.	16dd#X	.
+.	16eeJJ	.
+(16C#LL	16aanLL	.
+16A	16ee	.
+16eJJ)	16cc#	.
+16r	16anJJ)	.
+=	=	=
+16r	(8.f##X^L	[
+(16AA#XLL	.	.
+16E	.	.
+16c#JJ)	16eeJk	.
+16r	8.g#^L	.
+(16BBLL	.	.
+16E	.	.
+16dJJ)	16eeJk	.
+16r	8.f##^L	.
+(16AA#LL	.	.
+16E)	.	.
+16c#JJ	16eeJk	.
+16r	8.g#^L	.
+(16BBLL	.	.
+16E	.	.
+16dJJ)	16ee#XJk)	.
+=	=	=
+!	!LO:TX:a:t=poco a poco	!
+!	!LO:TX:b:i:t=cresc.	!
+16r	(8.ff#^L	.
+(16DLL	.	.
+16G#)	.	.
+16BJJ	16g#Jk	.
+8f#	16aLL	.
+.	16a#X	.
+8r	16b	.
+.	16b#XJJ	.
+4r	16cc#LL	.
+.	16dd	.
+.	16dd#X	.
+.	16eeJJ	.
+16r	16aanLL	.
+(16C#LL	16ee	.
+16A)	16cc#	.
+16eJJ	16anJJ)	.
+*clefG2	*	*
+=	=	=
+16r	(8.ccc#^L	.
+!	!LO:TX:a:t=poco stretto	!
+(16ALL	.	.
+16d#X	.	.
+16f#JJ	16dd#XJk	.
+8cc#)	16eeLL	.
+.	16ee#X	<
+8r	16ff#	.
+.	16ff##XJJ	.
+4r	16gg#LL	.
+.	16aa	.
+.	16aa#X	>
+.	16bbJJ	.
+16r	16eeenLL	.
+(16G#LL	16bb	.
+16e	16gg#	.
+16bJJ)	16eenJJ)	.
+=	=	=
+16r	(8.fff#^L	] ] f
+(16dnLL	.	.
+16g#	.	.
+16bJJ	16gg#Jk	<
+8ff#)	16aaLL	.
+.	16aa#X	.
+8r	16bb	.
+.	16bb#XJJ	.
+4r	16ccc#LL	.
+.	16ddd	.
+.	16ddd#X	.
+.	16eeeJJ	.
+16r	16aaanLL	.
+(16c#LL	16eee	.
+16a	16ccc#	.
+16eeJJ)	16aanJJ)	.
+*clefF4	*	*
+=	=	=
+16r	(8.ee^L	[ fz
+!	!LO:TX:a:t=ffz	!
+(16ELL	.	.
+16c#	.	.
+16f#JJ)	16ccc#Jk	.
+4r	8.cc#^L	.
+.	16aaJk	.
+16r	8.a^L	.
+16ELL	.	.
+16cn	.	.
+16aJJ	16ff#Jk	.
+4r	8.f#^L	.
+.	16dd#XJk	.
+=	=	=
+16r	8.fn^L	.
+(16ELL	.	.
+16B	.	.
+16g#JJ)	16ddnJk	.
+4r	8.d^L	>
+.	16bJk)	.
+2r	2r	.
+=	=	=
+!	!LO:TX:b:i:t=dim.	!
+16r	(8.e^L	]
+(16EELL	.	.
+16C#	.	.
+16AJJ)	16cc#Jk)	.
+4r	(8.c#^L	.
+.	16aJk)	.
+16r	((8.A^L	.
+(16EELL	.	.
+16Cn	.	.
+16AJJ)	16f#Jk)	.
+*	*clefF4	*
+4r	(8.F#^L	.
+.	16d#XJk)	.
+=	=	=
+!	!LO:TX:a:t=rit.	!LO:DY:a
+16r	8.Fn^L	> p
+(16EELL	.	.
+16BB	.	.
+16G#JJ)	16dJk	.
+4r	8.D^L	.
+.	16BJk	.
+16r	8.C#^L	pp
+(16AAALL	.	.
+16EEJJ)	.	.
+16r	16AJk)	.
+4AAAA	4r	.
+==	==	==
+*-	*-	*-
+!!!system-decoration: {(s1,s2)}
+!!!RDF**kern: > = above
+!!!COM: Grieg, Edvard

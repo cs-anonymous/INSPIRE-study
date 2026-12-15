@@ -1,0 +1,230 @@
+!!!COM: Robert Schumann
+!!!OTL: Carnaval
+**kern	**kern	**dynam
+*part1	*part1	*part1
+*staff2	*staff1	*
+*I"Piano	*	*
+*I'Pno.	*	*
+*clefF4	*clefG2	*
+*k[b-e-a-d-]	*k[b-e-a-d-]	*
+*M6/4	*M6/4	*
+*	*MM152	*
+=1	=1	=1
+!	!LO:TX:a:t=[quarter]=152	!LO:DY:a
+8AA-L	2.r	mp
+8E-	.	.
+8A-	.	.
+8c>	.	.
+8e->	.	.
+8a-J>	.	.
+8ccL>	4rccc	.
+8a->	.	.
+!	!	!LO:DY:a
+8e->	4ee-	mf
+8c	.	.
+8A-	8rff	.
+8E-J	8ee-	.
+=!|:	=!|:	=!|:
+8GG-X^L	4.ee-	mf
+8E-	.	mp
+8G-X	.	.
+8B->	8ff	.
+8e->	4ee-	.
+8g-XJ>	.	.
+8b-L>	4raa	.
+8g->	.	.
+8e->	4ee-	.
+8B-	.	.
+8G-	4ff	.
+8E-J	.	.
+=	=	=
+8FF^L	4gg-X	mf
+8E-	.	mp
+8F	4ff	.
+8An	.	.
+8c>	4ee-	.
+8e-J>	.	.
+8fL>	4dd-	.
+8e->	.	.
+8c>	4ee-	.
+8A	.	.
+8F	4cc	.
+8E-J	.	.
+=	=	=
+8BB-L	2dd-	.
+8F	.	.
+8B-	.	.
+8d->	.	.
+8f>	4raa	.
+8b-J>	.	.
+8dd-L>	4raa	.
+8b->	.	.
+8f>	4ff	.
+8d-	.	.
+8B-	8r	.
+8FJ	8ff	.
+=	=	=
+8AA-L	4.ff	.
+8F	.	.
+8A-	.	.
+8c	8ggn	.
+8f>	4ff	.
+8a-J>	.	.
+8ccL>	4raa	.
+8a->	.	.
+8f>	4ff	.
+8c	.	.
+8A-	4gg	.
+8FJ	.	.
+=	=	=
+8FF^L	4aa-	mf
+8D-	.	mp
+8F	4gg	.
+8A-	.	.
+8d-	4ff	.
+8fJ	.	.
+8GG^L	4ee-	mf
+8BB-	.	mp
+.	8qgg/	.
+8E-	4ff	.
+8G	.	.
+8B-	4dd-	.
+8e-J	.	.
+=	=	=
+8AA-L	4cc	.
+8E-	.	.
+8A-	4r	.
+8c	.	.
+8e-	4r	.
+8a-J	.	.
+8ccL	4r	.
+8a-	.	.
+8e-	4ee-	.
+8c	.	.
+8A-	4cc	.
+8E-J	.	.
+=	=	=
+8GGL	2b-	mf
+8D-	.	mp
+8En	.	.
+8An	.	.
+8B-	[4an	.
+8d-J	.	.
+!	!LO:TX:a:i:t=ritard	!
+8enL	4a]	.
+8d-	.	.
+!	!	!LO:DY:a
+8B-	4b-	mp p
+8G	.	.
+8E	4cc	.
+8D-J	.	.
+=	=	=
+8GG-XL	[2.dd-	mp
+8D-	.	p
+8En	.	.
+8G-X	.	.
+8B-	.	.
+8enJ	.	.
+*MM132	*MM132	*
+!	!LO:TX:a:t=[quarter]=132	!
+8FFL	4dd-]	mp
+8D-	.	p
+8F	4ff	.
+8B-	.	.
+8d-	4dd-	.
+8fJ	.	.
+=	=	=
+*	*^	*
+!	!LO:TX:a:i:t=(rubato)	!	!
+8EEnL	8ccL	2.cc	.
+*MM80	*MM80	*	*
+!	!LO:TX:a:t=[quarter]=80	!	!LO:DY:a
+8C	8ddd-	.	p pp
+8En	8ccc	.	.
+*MM132	*MM132	*	*
+!	!LO:TX:a:t=[quarter]=132	!	!
+8G	8bbn	.	.
+8B-	8bb-X	.	.
+8cJ	8ggJ	.	.
+8enL	8eenL	4ryy	.
+8g	8cc	.	.
+8e-X	8ee-X	2ryy	.
+8d-	8dd-	.	.
+8c	8cc	.	.
+8B-J	8b-J	.	.
+*	*v	*v	*
+=	=	=
+*MM152	*MM152	*
+!	!LO:TX:a:t=[quarter]=152	!LO:DY:a
+8FFL	2.a-	mp mp
+8C	.	p
+8F	.	.
+8A-	.	.
+8c	.	.
+8fJ	.	.
+8a-L	4r	.
+8f	.	.
+!	!LO:TX:a:i:t=ritard	!
+8c	4g	mf mp
+8A-	.	.
+8F	4a-	.
+8CJ	.	.
+=	=	=
+8FF-XL	[2.an	mf
+8AAn	.	mp
+8D-	.	.
+8G	.	.
+8An	.	.
+8d-J	.	.
+8gnL	4a]	.
+8d-	.	.
+!	!LO:TX:a:i:t=riten.	!
+8A	4g#X	.
+8G	.	.
+8D-	4a	.
+8AAJ	.	.
+=	=	=
+8EE-L	2.b-	.
+8BB-	.	.
+8E-	.	.
+8A-X	.	.
+8B-	.	.
+8d-J	.	.
+8a-L	2ee-	.
+8g	.	.
+8e-	.	.
+8Bn	.	.
+8G	4bn	.
+8E-J	.	.
+=	=	=
+!	!LO:TX:a:i:t=a tempo	!LO:DY:a
+8AA-L	4cc	mp
+8E-	.	.
+8A-	2r	.
+8c>	.	.
+8e->	.	.
+8a-J>	.	.
+8ccL>	4rccc	.
+8a->	.	.
+!	!	!LO:DY:a
+8e->	4ee-	mf
+8c	.	.
+8A-	8r	.
+8E-J	8ee-	.
+=:|!	=:|!	=:|!
+*MM104	*MM104	*
+!	!LO:TX:a:t=[quarter]=104	!LO:DY:a
+8AA-L	4cc	p
+8E-	.	.
+!	!	!LO:DY:a
+8A-	4r	pp
+8c>	.	.
+8e->	4r	.
+[8a-J>	.	.
+4r	2.a-]	.
+2r	.	.
+==	==	==
+*-	*-	*-
+!!!system-decoration: {(s1,s2)}
+!!!RDF**kern: > = above
+!!!COM: Schumann, Robert

@@ -1,0 +1,14 @@
+services:
+  inspire-study:
+    build: .
+    container_name: inspire-study
+    ports:
+      - "${INSPIRE_STUDY_PORT:-8000}:8000"
+    environment:
+      INSPIRE_STUDY_DATA_DIR: /app/data
+    volumes:
+      - inspire-study-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  inspire-study-data:

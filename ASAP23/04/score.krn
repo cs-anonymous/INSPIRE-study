@@ -1,0 +1,391 @@
+!!!COM: Sebastian, Johann
+!!!OTL: Prélude No. 16 in G Minor
+**kern	**kern
+*part1	*part1
+*staff2	*staff1
+*I"Piano	*
+*clefF4	*clefG2
+*k[b-e-]	*k[b-e-]
+*M4/4	*M4/4
+*met(c)	*met(c)
+=1	=1
+*^	*
+!	!	!LO:TX:a:B:t=Largo
+4r	1GG	16.r
+.	.	32gKLL
+.	.	16.d
+.	.	32fJJk
+16.r	.	[4e-
+32B-KLL	.	.
+16.A	.	.
+32cJJk	.	.
+2F#X	.	16.e-LL]
+.	.	32e-K
+.	.	16.dm
+.	.	32cJJk
+.	.	16.aLL
+.	.	32cK
+.	.	16.B-M
+.	.	32AJJk
+=	=	=
+8B-L	1G	16.r
+.	.	32ddKLL
+8cJ	.	16.a
+.	.	32ccJJk
+16.dLL>	.	[4b-
+32fK>	.	.
+16.en>	.	.
+32gJJk>	.	.
+2c#X>	.	16.b-LL]
+.	.	32b-K
+.	.	16.am
+.	.	32gJJk
+.	.	16.eenLL
+.	.	32gK
+.	.	16.f#Xm
+.	.	32enJJk
+=	=	=
+8.dL>	[2.D	16.f#XLL
+.	.	32gJK
+.	.	[8aJ
+16cnJk	.	.
+4B-	.	16.aLL]
+.	.	32dK
+*	*	*^
+.	.	16.g	[8gyy
+.	.	32b-JJk	.
+4.A	.	[4cc	16.gLL]
+.	.	.	32gK
+.	.	.	16.f#
+.	.	.	32enJJk
+.	8.DL]	16.ccLL]	4f#
+.	.	32ddK	.
+[8d	.	16.a	.
+.	16E-XJk	.	.
+.	.	32ccJJk	.
+=	=	=	=
+8.dL]	4G	16.bnLL	4g
+.	.	32ccJK	.
+.	.	[8ddJ	.
+16BnJk	.	.	.
+8GL	4E-	16.ddLL]	8r
+.	.	32gK	.
+8e-J	.	16.cc	[8ccyy
+.	.	32ee-JJk	.
+8A-XL	4D	[4ff	16.ccLL]
+.	.	.	32ccK
+8FJ	.	.	16.b
+.	.	.	32anJJk
+[4G	8GL	16.ffLL]	4b
+.	.	32ggK	.
+.	8GGJ	16.dd	.
+.	.	32ffJJk	.
+=	=	=	=
+4G]	1C	4ee-	16.rdd
+.	.	.	32ccKLL
+.	.	.	16.g
+.	.	.	32b-XJJk
+16.r	.	4r	[4a-X
+32e-KLL	.	.	.
+16.d	.	.	.
+32fJJk	.	.	.
+2Bn	.	4r	16.a-LL]
+.	.	.	32a-K
+.	.	.	16.gm
+.	.	.	32fJJk
+.	.	[4ddyy	16.ddLL
+.	.	.	32fK
+.	.	.	16.e-M
+.	.	.	32dJJk
+*v	*v	*	*
+=	=	=
+*	*	*^
+[4c	16.rdd	8ddL]	8e-\L
+.	32ggKLL	.	.
+.	16.dd	8bnJ	8f\J
+.	32ffJJk	.	.
+16.cLL]	[4ee-	[4cc	8g\L
+32B-XK	.	.	.
+16.A	.	.	16.f#X\L
+32cJJk	.	.	32g\JJk
+*^	*	*	*
+2F#X	8ryy	16.ee-LL]	4cc_	8a\
+.	.	32ee-K	.	.
+.	4A	16.ddm	.	.
+.	.	32ccJJk	.	.
+*	*	*	*v	*v
+.	.	[4aa	16.ccLL]
+.	.	.	32ccK
+.	[8d	.	16.b-X
+.	.	.	32aJJk
+=	=	=	=
+8dL]	[2G	16.aaLL]	2b-
+.	.	32ggK	.
+[8gJ	.	16.dd	.
+.	.	32ffJJk	.
+16.gLL]	.	8ee-L	.
+32gK	.	.	.
+16.d	.	8ggJ	.
+32fJJk	.	.	.
+4en	16.GLL]	4cc#X	[2a
+.	32AK	.	.
+.	16.En	.	.
+.	32GJJk	.	.
+[4f	16.FLL	4dd	.
+.	32DK	.	.
+.	16.AA	.	.
+.	32CnJJk	.	.
+=	=	=	=
+8f]	4BB-	[2dd	16.aLL]
+.	.	.	32enK
+8r	.	.	16.f
+.	.	.	32dJJk
+16.r	4BBn	.	8.g#XmL
+32C#XKLL	.	.	.
+16.D	.	.	.
+.	.	.	16g#Jk
+32EnJJk	.	.	.
+8FL	2AA	16.ddLL]	8aL
+.	.	32ddK	.
+8GJ	.	16.een	[8b-XJ
+.	.	32ggnJJk	.
+8AL	.	16.cc#XLL	16.b-LL]
+.	.	32ddJK	32aK
+8C#J	.	[8eeJ	16.e
+.	.	.	32gnJJk
+=	=	=	=
+8DL	[2D	16.eeLL]	4f
+.	.	32ddK	.
+[8FJ	.	16.a	.
+.	.	32ccnJJk	.
+16.FLL]	.	[4b-	16.r
+32AK	.	.	32fKLL
+16.G	.	.	16.en
+32FJJk	.	.	32gJJk
+8EnL	2D]	16.b-LL]	2c#X
+.	.	32b-K	.
+8FJ	.	16.am	.
+.	.	32gJJk	.
+8GL	.	16.eenLL	.
+.	.	32gK	.
+8B-J	.	16.f#Xm	.
+.	.	32eJJk	.
+=	=	=	=
+8.AL	4Cn	16.f#XLL	4d
+.	.	32gJK	.
+.	.	[8aJ	.
+16F#XJk	.	.	.
+8DL	4BB-	16.aLL]	8rg
+.	.	32dK	.
+8B-J	.	16.g	[8gyy
+.	.	32b-JJk	.
+8E-L	4AA	[4cc	16.gLL]
+.	.	.	32gK
+8CJ	.	.	16.f#
+.	.	.	32enJJk
+[4D	8DL	16.ccLL]	4f#
+.	.	32ddK	.
+.	8DDJ	16.a	.
+.	.	32ccJJk	.
+=	=	=	=
+8D]	8GGL	[4b-	16.r
+.	.	.	32gKLL
+8ryy	16.BB-L	.	16.d
+.	32DJJk	.	32fnJJk
+[4G	2.ryy	16.b-LL]	8e-L
+.	.	32b-K	.
+.	.	16.ee-	8B-J
+.	.	32ggJJk	.
+16.GLL]	.	[2a-X	16.cLL
+32FK	.	.	32dK
+16.C	.	.	16.e-
+32E-JJk	.	.	32cJJk
+16.DLL	.	.	8.fWL
+32BB-K	.	.	.
+16.FF	.	.	.
+.	.	.	16fJk
+32AA-XJJk	.	.	.
+=	=	=	=
+8rBB	2GG	16.a-LL]	[4B-
+.	.	32dK	.
+8BB-L	.	16.f	.
+.	.	32a-XJJk	.
+8E-	.	8.gL	16.B-LL]
+.	.	.	32B-JK
+8GJ	.	.	[8e-J
+.	.	16gJk	.
+4C	4AAn	[4f	16.e-LL]
+.	.	.	32e-K
+.	.	.	16.d
+.	.	.	32cJJk
+[4G	4BBn	16.fLL]	[4d
+.	.	32fK	.
+.	.	16.g	.
+.	.	32dJJk	.
+=	=	=	=
+8G]	4C	[4e-	16.dLL]
+.	.	.	32BnK<
+8rBB	.	.	16.c<
+.	.	.	32GJJk<
+*	*	*v	*v
+16.E-LL	8r	16.e-LL]
+32GK	.	32ee-K
+16.C	[8Cyy	16.a
+32E-JJk	.	32ccJJk
+16.DLL	8.CL]	16.f#XLL
+32F#XJK	.	32dK
+[8AJ	.	16.f#
+.	16CJk	.
+.	.	32aJJk
+*	*	*^
+16.ALL]	[4BB-X	[4dd	16.r
+32F#K	.	.	32aKLL
+16.G	.	.	16.b-
+32AJJk	.	.	32f#JJk
+=	=	=	=
+[4B-	16.BB-LL]	4dd_	2g
+.	32BB-K	.	.
+.	16.C	.	.
+.	32DJJk	.	.
+16.B-LL]	[4E-	16.ddLL]	.
+32B-K	.	32ggK	.
+16.A	.	16.cc	.
+32B-JJk	.	32ee-JJk	.
+16.cLL	4E-]	16.aLL	16f
+.	.	.	16rg
+32AK	.	32fK	.
+16.F	.	16.a	8rg
+32AJJk	.	32ccJJk	.
+[4d	16.rF	[4ff	16.r
+.	32DKLL	.	32fKLL
+.	16.E-	.	16.g
+.	32FJJk	.	32aJJk
+=	=	=	=
+4d_	2G	16.ffLL]	[2b-
+.	.	32bb-K	.
+.	.	16.gg	.
+.	.	32ddJJk	.
+16.dLL]	.	8.eenmL	.
+32d-XK	.	.	.
+16.c	.	.	.
+.	.	16eeJk	.
+32B-JJk	.	.	.
+[4c	[2F	[4ff	16.b-LL]
+.	.	.	32b-K
+.	.	.	16.a-X
+.	.	.	32gJJk
+16.cLL]	.	16.ffLL]	4a-
+32cK	.	32ee-XK	.
+16.f	.	16.dd	.
+32e-JJk	.	32ffJJk	.
+=	=	=	=
+4d	16.FLL]	4bn	[2g
+.	32GK	.	.
+.	16.D	.	.
+.	32FJJk	.	.
+[4e-	16.E-LL	[4cc	.
+.	32CK	.	.
+.	16.GG	.	.
+.	32BB-XJJk	.	.
+8e-L]	2AA	16.ccLL]	8g]
+.	.	32ddK	.
+8GJ	.	16.ee-	8r
+.	.	32b-XJJk	.
+8F#XL	.	4cc	16.r
+.	.	.	32gKLL
+8AJ	.	.	16.f#X
+.	.	.	32aJJk
+=	=	=	=
+8AL	2BB-	16.ccLL	[4d
+.	.	32ccK	.
+16.GL	.	16.dd	.
+32F#XJJk	.	32aJJk	.
+[4G	.	[4b-	16.dLL]
+.	.	.	32f#XK
+.	.	.	16.g
+.	.	.	32dJJk
+8GL]	[2C	16.b-LL]	2e-
+.	.	32ee-K	.
+[8cJ	.	16.g	.
+.	.	32b-JJk	.
+16.cLL]	.	8a-XL	.
+32cK	.	.	.
+16.G	.	8ccJ	.
+32B-JJk	.	.	.
+=	=	=	=
+4A	16.CLL]	4f#X	[2d
+.	32DK	.	.
+.	16.AA	.	.
+.	32CJJk	.	.
+4B-	16.BB-LL	[4g	.
+.	32GGK	.	.
+.	16.DD	.	.
+.	32FFnJJk	.	.
+4rF	8EE-L	16.gLL]	4d]
+.	.	32f#K	.
+.	16.E-L	16.g	.
+.	32DJJk	[32b-JJk	.
+16.rF	8E-L	16.b-LL]	4c#X
+32F#XKLL	.	32b-K	.
+16.G	8EnJ	16.a	.
+32AJJk	.	32gJJk	.
+=	=	=	=
+[4B-	1D	8.f#XL	16.dLL
+.	.	.	32c#XJK
+.	.	.	[8dJ
+.	.	16f#Jk	.
+16.B-LL]	.	[4g	16.dLL]
+32B-K	.	.	32c#JK
+16.A	.	.	[8dJ
+32GJJk	.	.	.
+2A	.	16.gLL]	8dL]
+.	.	32b-K	.
+.	.	16.a	[8cnJ
+.	.	32ccJJk	.
+.	.	4f#	16.cLL]
+.	.	.	32e-K
+.	.	.	16.d
+.	.	.	[32cJJk
+=	=	=	=
+[4G	[1GG	8.gL	16.cLL]
+.	.	.	32AJK
+.	.	.	[8BnJ
+.	.	16fnJk	.
+8.GL]	.	8.e-L	16.BLL]
+.	.	.	32BJK
+.	.	.	[8cJ
+16F#XJk	.	16e-Jk	.
+8.GL	.	8d	16.cLL]
+.	.	.	32cJK
+.	.	16re	8BJ
+32FnLL	.	16g	.
+32E-JJJ	.	.	.
+16.DLL	.	8.ffL	16.rdd
+32GGJK	.	.	32ccKKL
+[8GJ	.	.	[8bnJ
+.	.	16ddJk	.
+=	=	=	=
+16.GLL]	1GG]	8.ee-L	16.bLL]
+32FK	.	.	32gJK
+16.E-	.	.	[8ccJ
+.	.	16ddJk	.
+32GJJk	.	.	.
+16.CLL	.	16.ee-LL	16.ccLL]
+64E-LL	.	32ccK	32ccJK
+64DJJJ	.	.	.
+8E-J	.	16.gg	[8ccJ
+.	.	32ff#XJJk	.
+2D;	.	2gg	16.ccLL]
+.	.	.	32ccK
+*	*	*	*^
+.	.	.	16.dd	[8dd;/yy
+.	.	.	32anJJk	.
+.	.	.	4bn	4dd/]
+*v	*v	*	*	*
+*	*v	*v	*v
+==	==
+*-	*-
+!!!system-decoration: {(s1,s2)}
+!!!RDF**kern: > = above
+!!!RDF**kern: < = below
+!!!COM: 1750), Johann Sebastian Bach(1685 -

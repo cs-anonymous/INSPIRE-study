@@ -1,0 +1,360 @@
+!!!COM: Domenico Scarlatti
+!!!OTL: Sonata K. 208
+**kern	**fing	**kern	**fing
+*part1	*part1	*part1	*part1
+*staff2	*staff2	*staff1	*staff1
+*I"Piano	*	*	*
+*I'Pno.	*	*	*
+*clefF4	*	*clefG2	*
+*k[f#c#g#]	*	*k[f#c#g#]	*
+*M4/4	*	*M4/4	*
+*met(c)	*	*met(c)	*
+=1	=1	=1	=1
+!	!	!LO:TX:a:B:t=Adagio e cantabile	!
+4A	1	4a	.
+4A	.	4cc#	2
+.	.	(8qqff#/	.
+4A	.	4.ee)	4
+4A	.	.	.
+.	.	16ddLL	.
+.	.	16cc#JJ	.
+=	=	=	=
+4D	5	8b	.
+.	.	4ff#	.
+4D	.	.	.
+.	.	(8qqee/	.
+.	.	4dd)	.
+4D	.	.	.
+.	.	(8qqcc#/	.
+.	.	4b)	.
+4D	.	.	.
+.	.	8a	.
+=	=	=	=
+4D 4B	4 1	8g#	1
+.	.	4ee	.
+4C# 4A	5 1	.	.
+.	.	8cc#	.
+4C# 4A	.	8g#L	1
+.	.	8a	4
+4C# 4A	.	8d#X	2
+.	.	8eJ	1
+=	=	=	=
+4D 4A	4 1	16f#LL	.
+.	.	16g#	.
+.	.	16a	.
+.	.	16g#JJ	.
+4D 4A	5 2	16bLL	1
+.	.	16cc#	.
+.	.	16dd	.
+.	.	16cc#JJ	1
+4E 4B	4 1	16aaLL	4
+.	.	16gg#	.
+.	.	16bb	.
+.	.	16aaJJ	.
+4E 4B	3 1	16gg#LL	.
+.	.	16ff#	.
+.	.	16ee	.
+.	.	16ddJJ	4
+=	=	=	=
+4AA	.	32cc#LLL	.
+.	.	32bJJ	.
+.	.	8.aJ	.
+4A	1	8r	.
+.	.	4cc#	.
+4A	4	.	.
+.	.	4dd#X	.
+4A 4e	.	.	.
+.	.	16eeLL	.
+.	.	16cc#JJ	.
+=	=	=	=
+4G# 4e	5 1	16a#XLL	2
+.	.	16bJJ	1
+.	.	4dd#X	4
+4G# 4e	3 1	.	.
+.	.	16eeLL	.
+.	.	16cc#JJ	.
+4F# 4A	4 2	16g#LL	2
+.	.	16anJJ	1
+.	.	4dd#	4
+4F# 4A	.	.	.
+.	.	16eeLL	.
+.	.	[16cc#JJ	.
+=	=	=	=
+4E 4A	5 2	16cc#LL]	.
+.	.	16aJJ	.
+.	.	4cc#	2
+4E 4A	.	.	.
+.	.	16aaLL	5
+.	.	16cc#JJ	1
+4D#X 4A 4B	.	16eeLL	4
+.	.	16dd#X	.
+.	.	16ff#	.
+.	.	16eeJJ	.
+4D# 4A 4B	.	16dd#LL	.
+.	.	16cc#	.
+.	.	16b	.
+.	.	16aJJ	4
+=	=	=	=
+4E 4B	.	32g#LLL	.
+.	.	32f#JJ	.
+.	.	8.eJ	.
+4E 4B	3 1	8r	.
+.	.	[8ee	.
+4Cn 4B	5 1	16eeLL]	.
+.	.	16ccnJJ	.
+.	.	4e	.
+4C 4A	4 1	.	.
+.	.	[8ee	.
+=	=	=	=
+4GGn 4Gn	.	16eeLL]	.
+.	.	16bJJ	.
+.	.	4e	.
+4GG 4G	.	.	.
+.	.	[8ee	.
+4AA 4E 4A	.	16eeLL]	.
+.	.	16ccnJJ	.
+.	.	4f#	.
+4AA 4E 4A	.	.	.
+.	.	[8ee	.
+=	=	=	=
+4AA#X 4E 4F#	.	16eeLL]	.
+.	.	16cc#JJ	.
+.	.	4f#	.
+4AA# 4E 4F#	.	.	.
+.	.	[8ee	5
+4BB 4F#	5 2	16eeLL]	.
+.	.	16dd#X	2
+.	.	16gg#	.
+.	.	[16ff#JJ	.
+4BB 4F# 4B	.	16ff#LL]	.
+.	.	16dd#	.
+.	.	16b	1
+.	.	[16aJJ	2
+=	=	=	=
+4E 4B	3 1	16aLL]	.
+.	.	16g#	.
+.	.	16ee	.
+.	.	[16dd#XJJ	.
+4AA 4A	.	16dd#LL]	.
+.	.	16cc#	.
+.	.	16b	.
+.	.	[16aJJ	.
+4BB 4B	.	16aLL]	.
+.	.	16g#	.
+.	.	16f#	.
+.	.	16eJJ	.
+4BB 4B	.	8.f#ML	.
+.	.	32eLL	.
+.	.	32f#JJJ	.
+=	=	=	=
+4C# 4B	5 1	16eLL	.
+.	.	16b	.
+.	.	16a	.
+.	.	[16g#JJ	.
+4C# 4A	5 2	16g#LL]	.
+.	.	16a	.
+.	.	16g#	.
+.	.	[16aJJ	1
+4D#X 4B	.	16aLL]	.
+.	.	16cc#	4
+.	.	16b	.
+.	.	[16a#XJJ	.
+4D# 4B	.	16a#LL]	.
+.	.	16b	.
+.	.	16a#	.
+.	.	16bJJ	1
+=	=	=	=
+4E 4B	3 1	16aaLL	.
+.	.	16gg#	.
+.	.	16ff#	.
+.	.	16eeJJ	.
+4AA 4A	.	16b#XLL	1
+.	.	16cc#	3
+.	.	16ee	.
+.	.	16eJJ	.
+4BB 4E 4B	.	4e 4g#	.
+4BB 4E 4A 4B	.	4d#Xm 4f#	.
+=	=	=	=
+1E	4	1e	.
+=:|!|:	=:|!|:	=:|!|:	=:|!|:
+4BB	.	4r	.
+4B	.	4b	.
+4Gn	.	4.bT	.
+4E	.	.	.
+.	.	16cc#LL	.
+.	.	16ddJJ	.
+=	=	=	=
+4D	.	8bL	.
+.	.	8.bb	.
+4D 4B	4 1	.	.
+.	.	16aaL	.
+.	.	16gg#	.
+.	.	[16ff#JJ	.
+4C# 4B	.	16ff#LL]	.
+.	.	16ee#X	1
+.	.	16gg#	4
+.	.	[16ddJJ	2
+4C# 4B	4 1	16ddLL]	.
+.	.	16cc#	1
+.	.	16cc#	3
+.	.	[16bJJ	.
+=	=	=	=
+4C# 4Gn	5 2	16bLL]	.
+.	.	16a#X	.
+.	.	16cc#	.
+.	.	16eeJJ	.
+4C# 4G	4 1	16ggnLL	.
+.	.	16gn	.
+.	.	16cc#	.
+.	.	16eeJJ	.
+4BB 4G	.	16ggLL	.
+.	.	16g	.
+.	.	16cc#	.
+.	.	16eeJJ	.
+4BB 4G	4 1	16ggLL	.
+.	.	16g	.
+.	.	16cc#	.
+.	.	16eeJJ	.
+=	=	=	=
+4AA 4Gn	.	16ggnLL	.
+.	.	16gn	.
+.	.	16cc#	.
+.	.	16eeJJ	.
+4AA 4G	.	16ggLL	.
+.	.	16ffn	4
+.	.	16ff	5
+.	.	16eeJJ	.
+4AA 4Fn 4A	.	16ddLL	.
+.	.	16fn	.
+.	.	16a	.
+.	.	16ddJJ	.
+4AA 4A	.	16ffLL	.
+.	.	16ee	4
+.	.	16ee	5
+.	.	16ddJJ	.
+=	=	=	=
+4BB 4G#	.	16ddLL	.
+.	.	16fn	.
+.	.	16b	.
+.	.	16ddJJ	.
+4BB 4G#	.	16ffnLL	.
+.	.	16ee	4
+.	.	16ee	5
+.	.	16ddJJ	.
+4C# 4Gn 4A	.	16gnLL	.
+.	.	16cc#	.
+.	.	16ee	.
+.	.	[16ggnJJ	.
+4C# 4G 4A	.	16ggLL]	.
+.	.	16ff	4
+.	.	16ff	3
+.	.	16eeJJ	.
+=	=	=	=
+4D 4A	4 1	16gg#LL	.
+.	.	16aa	.
+.	.	16ffn	.
+.	.	[16ddJJ	2
+4D 4A	5 1	16ddLL]	.
+.	.	16ccn	1
+.	.	16cc	2
+.	.	16bJJ	.
+4D#X 4A 4B	5 2 1	16gg#LL	.
+.	.	16aa	.
+.	.	16b	.
+.	.	[16ccJJ	.
+4D# 4A 4B	4 2 1	16ccLL]	.
+.	.	16dd#X	.
+.	.	16ee	.
+.	.	[16aJJ	1
+=	=	=	=
+4E 4B	3 1	16aLL]	.
+.	.	16f#	2
+.	.	16g#	.
+.	.	16aJJ	1
+4E 4B	.	16bLL	.
+.	.	16cc#	.
+.	.	16cc#	.
+.	.	[16ddJJ	.
+4AA 4A	.	16ddLL]	.
+.	.	16b	1
+.	.	16cc#	.
+.	.	16ddJJ	3
+4AA 4A	.	16ddLL	2
+.	.	16dd#X	.
+.	.	16dd#	.
+.	.	[16eeJJ	.
+=	=	=	=
+4D 4A	3 1	16eeLL]	.
+.	.	16cc#	2
+.	.	16dd	1
+.	.	16eeJJ	2
+4D 4A	4 1	16eeLL	1
+.	.	16ee#X	2
+.	.	16ee#	1
+.	.	16ff#JJ	.
+4D 4A	5 2	16dddLL	.
+.	.	16ccc#	.
+.	.	16bb	.
+.	.	16aaJJ	.
+4D 4d	.	16ff#LL	.
+.	.	16bb	.
+.	.	16gg#	.
+.	.	16ddJJ	.
+=	=	=	=
+4E 4A 4c#	5 2 1	16.aLL	.
+.	.	32bL	.
+!	!	!LO:N:vis=32	!
+.	.	16a	.
+!	!	!LO:N:vis=64	!
+.	.	32g#L	.
+!	!	!LO:N:vis=64	!
+.	.	32aJJJJ	.
+4E 4B	5 1	8.bML	.
+.	.	32aLL	.
+.	.	32g#JJJ	.
+4F# 4A	4 2	16aLL	.
+.	.	16ee	.
+.	.	16dd	.
+.	.	[16cc#JJ	.
+4F# 4A	.	16cc#LL]	.
+.	.	16dd	.
+.	.	16cc#	3
+.	.	[16ddJJ	1
+=	=	=	=
+4G# 4B	3 1	16ddLL]	.
+.	.	16ff#	.
+.	.	16ee	.
+.	.	[16dd#XJJ	.
+4G# 4B	.	16dd#LL]	.
+.	.	16ee	.
+.	.	16dd#	.
+.	.	[16eeJJ	1
+4A	2	16eeLL]	.
+.	.	16ddd	.
+.	.	16ccc#	.
+.	.	16aaJJ	.
+4D 4d	.	16ee#XLL	.
+.	.	16ff#	.
+.	.	16bb	.
+.	.	16aaJJ	.
+=	=	=	=
+4E 4A 4c#	.	16.aLL	.
+.	.	32bL	.
+!	!	!LO:TUP:xbr:num=6	!
+!	!	!LO:N:vis=48	!
+.	.	24a	.
+!	!	!LO:N:vis=48	!
+.	.	24g#	.
+!	!	!LO:N:vis=96	!
+.	.	48aL	.
+!	!	!LO:N:vis=96	!
+.	.	48bJJJJ	.
+4E 4B	3 1	8.bTL	.
+.	.	32aLL	.
+.	.	32bJJJ	.
+4AA	.	4a	.
+4r	.	4r	.
+=:|!	=:|!	=:|!	=:|!
+*-	*-	*-	*-
+!!!system-decoration: {(s1,s2)}
+!!!COM: Scarlatti, Domenico

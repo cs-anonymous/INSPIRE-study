@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ee">
+  <title>INSPIRE · 案例评分</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="case-study.css">
+</head>
+<body class="study-body">
+  <header class="topbar study-topbar">
+    <div class="brand"><span class="brand-mark">I</span><div><strong>INSPIRE</strong><span>案例评分 · Listening study</span></div></div>
+    <nav class="study-nav"><a href="test.html">完整对比</a><a href="case-study.html" aria-current="page">案例评分</a><a href="results.html">评估结果</a></nav>
+  </header>
+  <main class="study-main">
+    <p class="save-error page-save-error" id="start-error" role="alert" hidden></p>
+    <div class="rating-layout" id="rating-layout">
+      <section class="case-content">
+        <section class="case-score-panel">
+          <div class="case-panel-heading"><div><p class="study-kicker" id="score-corpus"></p><h2 id="score-title">案例评分</h2></div><div class="score-heading-tools"><span id="work-progress"></span><span id="score-measures"></span><a id="full-score-link" href="test.html" target="_blank" rel="noopener">完整乐谱 ↗</a></div></div>
+          <div class="case-score-stage" id="case-score-stage"><div class="case-score-placeholder">谱面加载中…</div></div>
+        </section>
+        <section class="recordings-panel">
+          <div class="recordings-heading"><h2>演奏试听与评分</h2><span>每段先听满 10 秒，再为两个维度各选 1–5 星</span></div>
+          <div class="recording-matrix" id="recording-list"></div>
+        </section>
+        <div class="case-navigation">
+          <button class="secondary-button" id="previous-work" type="button">← 上一个</button>
+          <button class="finish-button" id="finish-study" type="button">保存并结束评估</button>
+          <button class="primary-button" id="next-work" type="button">下一个 →</button>
+        </div>
+      </section>
+    </div>
+    <section class="study-done" id="done-view" hidden>
+      <p class="study-kicker">RESPONSE SAVED</p><h1>感谢参与</h1><p id="completion-copy"></p>
+      <div class="done-actions"><a class="primary-button" href="results.html">查看评分记录</a><a class="secondary-button" href="test.html">返回完整对比</a></div>
+    </section>
+  </main>
+  <script type="module" src="case-study.js"></script>
+</body>
+</html>

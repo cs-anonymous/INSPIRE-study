@@ -1,0 +1,495 @@
+!!!COM: Frederic Francois Chopin
+!!!OTL: 20. Etude in Db major
+**kern	**kern	**dynam
+*part1	*part1	*part1
+*staff2	*staff1	*
+*I"Piano	*	*
+*I'Pno.	*	*
+*clefF4	*clefG2	*
+*k[b-e-a-d-g-]	*k[b-e-a-d-g-]	*
+*M4/4	*M4/4	*
+*met(c)	*met(c)	*
+=1	=1	=1
+!	!LO:TUP:br	!
+!LO:TUP:br	!LO:TX:a:B:t=Vivace.	!LO:DY:a
+12AAA-'^L	(12g-^L 12ee-	???
+(12C 12A-	12a- 12ff	.
+12E-J 12c	12g-J 12ee-	.
+!LO:TUP:br	!LO:TUP:br	!
+12A-L 12e-	12a-L 12ff	.
+!	!	!LO:DY:a
+12E- 12c	12g- 12ee-	???
+12CJ) 12A-	12a-J 12ff	.
+*Xtuplet	*Xtuplet	*
+12DD-'L	12fL 12dd-	.
+(12C 12A-	12g- 12ee-	.
+12FJ 12d-	12gnJ 12een	.
+12D-L 12A-	12b-L 12gg-X	.
+12F 12d-	12a- 12ff	.
+12D-J) 12A-	12fJ) 12dd-	.
+=	=	=
+12AA-'L	(12a-L 12ff	.
+(12C 12A-	12g-X 12ee-X	.
+12E-J 12c	12a-J 12ff	.
+12A-L 12e-	12g-L 12ee-	.
+12E- 12c	12a- 12ff	.
+12CJ) 12A-	12g-J 12ee-	.
+12DD-'L	12fL 12dd-	.
+(12D- 12A-	12ee-	.
+12FJ 12d-	12gnJ 12een	.
+12D-L 12A-	12b-L 12gg-X	.
+12F 12d-	12a- 12ff	.
+12D-J) 12A-	12fJ) 12dd-	.
+=	=	=
+12EE-'L	(12gnL 12een	.
+12E- 12d-	12a- 12ff	.
+12B-J 12e-	12anJ 12ff#X	.
+12d-L 12gn	12b-L 12ggn	.
+12B- 12e-	12cc 12aa-X	.
+12E-J 12d-	12dd-J 12bb-	.
+12AA-'L	12ddnL 12bbn	.
+(12A- 12e-	12ee 12ccc	.
+12cJ) 12a-	12eenJ 12ccc	.
+12D-L	12ggnL 12eee-X	.
+(12F 12d-	12ffn 12ddd-X	.
+12A-J) 12f	12ccJ 12aa-	.
+=	=	=
+12E-'L	12ee-L 12ccc	.
+(12Gn 12e-	12dd- 12bb-	.
+12B-J 12gn	12ee-J 12ccc	.
+12d-L 12b-	12dd-L 12bb-	.
+12B- 12g	12ee- 12ccc	.
+12GJ 12e-	12dd-J 12bb-	.
+12cL 12a-	12ccL 12aa-	.
+12A- 12f	12dd- 12bb-	.
+12B-J 12g-X	12b-J 12gg-X	.
+12G-XL 12e-	12ccL 12aa-	.
+12A- 12f	12a- 12ff	.
+12FJ) 12f	12b-J) 12gg-	.
+=	=	=
+12AAA-'^L	(12g-^L 12ee-	.
+(12C 12A-	12a- 12ff	.
+12E-J 12c	12g-J 12ee-	.
+12A-L 12e-	12a-L 12ff	.
+12E- 12c	12g- 12ee-	.
+12CJ) 12A-	12a-J 12ff	.
+12DD-'L	12fL 12dd-	.
+(12C 12A-	12g- 12ee-	.
+12FJ 12d-	12gnJ 12een	.
+12D-L 12A-	12b-L 12gg-X	.
+12F 12d-	12a- 12ff	.
+12D-J) 12A-	12fJ) 12dd-	.
+=	=	=
+12AA-'L	(12a-L 12ff	.
+(12C 12A-	12g-X 12ee-X	.
+12E-J 12c	12a-J 12ff	.
+12A-L 12e-	12g-L 12ee-	.
+12E- 12c	12a- 12ff	.
+12CJ) 12A-	12g-J 12ee-	.
+12DD-'L	12fL 12dd-	.
+(12D- 12A-	12ee-	.
+12FJ 12d-	12gnJ 12een	.
+12D-L 12A-	12b-L 12gg-X	.
+12F 12d-	12a- 12ff	.
+12D-J) 12A-	12fJ) 12dd-	.
+=	=	=
+12GG-'L	(12g-L 12ee-X	.
+(12G- 12d-	12gn 12een	.
+12B-J 12e-	12a-J 12ff	<
+12d-L 12g-	12anL 12ff#X	.
+12B- 12e-	12b- 12ggn	.
+12G-J) 12d-	12bnJ 12gg#X	.
+12GG-'L	12ccL 12aan	.
+(12G- 12e-	12dd- 12bb-X	.
+12d-J 12g-	12ddnJ 12bbn	.
+*clefG2	*	*
+12e-L 12b-	12ee-XL 12ccc	.
+12d- 12g-	12een 12ccc#X	.
+12G-J) 12e-	12ffnJ 12dddn	.
+*clefF4	*	*
+=	=	=
+12AA-'L	12gg-XL 12eee-X	.
+*clefG2	*	*
+(12A- 12g-	12ddd- 12bbb-	[
+12e-J 12a-	12bbnJ 12gggn	.
+12g-L 12cc	12cccL 12aaa-	.
+12e- 12a-	12aan 12fff	.
+12A-J) 12g-	12bb-XJ 12ggg-X	.
+*clefF4	*	*
+12D-'L	12ggnL 12eeen	>
+*clefG2	*	*
+(12A- 12f	12aa-X 12fff	.
+12d-XJ 12a-	12ffJ 12dddn	.
+12fL 12dd-	12gg-XL 12eee-X	.
+12d- 12a-	12een 12ccc	.
+12A-J) 12f	12ffJ) 12ddd-X	.
+*clefF4	*	*
+=	=	=
+12BB-'L	(12dd-L 12bb-	]
+(12F 12d-	12gg- 12eee-	.
+12B-J 12f	12eenJ 12ccc	.
+12d-L 12b-	12ffL 12ddd-	.
+12B- 12f	12dd- 12bb-	.
+12FJ) 12d-	12ffJ 12ddd-	.
+12FF'L	12ee-XL 12ccc	.
+(12F 12c	12ff 12ddd-	.
+12AnJ 12f	12ee-J 12ccc	.
+12cL 12an	12dd-L 12bb-	.
+12A 12f	12cc 12aan	.
+12FJ) 12c	12ee-J 12ccc	.
+=	=	=
+12GG-'L	12dd-L 12bb-	.
+(12D- 12B-	12ee- 12ccc	.
+12G-J 12d-	12dd-J 12bb-	.
+12B-L 12g-	12ccL 12aa-X	.
+12G- 12d-	12b- 12gg-	.
+12D-J) 12B-	12dd-J 12bb-	.
+12DDn'L	12cc-XL 12aa-	.
+(12Dn 12A-X	12dd-X 12bb-	.
+12FJ 12c-X	12b-J 12ggn	.
+12A-L 12dn	12cc-L 12aa-	.
+12F 12c-	12a- 12ff	.
+12DJ) 12A-	12cc-J) 12aa-	.
+=	=	=
+12EE-'L	(12b-L 12gg-X	.
+(12E- 12B-	12ccn 12aa-	.
+12G-J) 12e-	12b-J 12gg-	.
+12AA-L	12a-L 12ff	.
+(12C 12A-	12g- 12ee-	.
+12E-J) 12c	12b-J) 12gg-	.
+12DD-'L	(12a-L 12ff	.
+(12D- 12A-	12b- 12gg-	.
+12FJ) 12d-	12a-J 12ff	.
+12BBB-'L	12g-L 12ee-	.
+(12BB- 12F	12f 12dd-	.
+12D-J) 12B-	12a-J) 12ff	.
+=	=	=
+12EE-'L	(12gnL 12ee-	.
+(12GGn 12E-	12a- 12ff	.
+12BB-J 12Gn	12gJ 12ee-	.
+12E-L 12B-	12fL 12dd-	.
+12BB- 12G	12d- 12b-	.
+12GGJ) 12E-	12e-J 12cc	.
+12AAA-'	12cL 12a-	.
+12r	12d- 12b-	.
+(12AA- 12A-	12cJ 12a-	.
+12CL 12E-	12d-L 12b-	.
+12AA- 12A-	12c 12a-	.
+12CJ 12E-	12d-J) 12b-	.
+=	=	=
+12AA-L 12Gn	(12d-L 12b-	<
+12D- 12E-	12e- 12cc	.
+12AA-J 12G	12d-J 12b-	.
+12D-L 12E-	12e-L 12cc	.
+12AA- 12G	12d- 12b-	.
+12D-J 12E-	12e-J 12cc	.
+12AA-L 12A-	12cL 12a-	.
+12C 12E-	12d- 12b-	.
+12AA-J 12A-	12dnJ 12bn	.
+12CL 12E-	12fL 12dd-X	[ >
+12AA- 12A-	12e- 12cc	.
+12CJ 12E-	12cJ) 12a-	.
+=	=	=
+12AA-L 12Gn	(12e-L 12cc	] <
+12D- 12E-	12d-X 12b-X	.
+12AA-J 12G	12e-J 12cc	.
+12D-L 12E-	12d-L 12b-	.
+12AA- 12G	12e- 12cc	.
+12D-J 12E-	12d-J 12b-	.
+12AA-L 12A-	12cL 12a-	.
+12C 12E-	12d- 12b-	.
+12AA-J 12A-	12dnJ 12bn	.
+12CL 12E-	12fL 12dd-X	[ >
+12AA- 12A-	12e- 12cc	.
+12CJ 12E-	12cJ) 12a-	.
+=	=	=
+12AA-L 12A-	(12g-XL 12ee-	] <
+12E- 12G-X	12a- 12ff-X	.
+12AA-J 12A-	12g-J 12ee-	.
+12E-L 12G-	12a-L 12ff-	.
+12AA- 12A-	12g- 12ee-	.
+12E-J 12G-	12a-J 12ff-	.
+12AA-L 12A-	12f-XL 12dd-	.
+12D- 12F-X	12fn 12ddn	.
+12AA-J 12A-	12g-J 12ee-	.
+12D-L 12F-	12b--XL 12gg-	[ >
+12AA- 12A-	12a- 12ff-X	.
+12D-J 12F-	12f-XJ) 12dd-X	.
+=	=	=
+12AA-L 12A-	(12a-L 12ff-X	] <
+12E- 12G-X	12g- 12ee-	.
+12AA-J 12A-	12a-J 12ff-	.
+12E-L 12G-	12g-L 12ee-	.
+12AA- 12A-	12a- 12ff-	.
+12E-J 12G-	12g-J 12ee-	.
+12AA-L 12A-	12f-XL 12dd-	.
+12D- 12F-X	12fn 12ddn	.
+12AA-J 12A-	12g-J 12ee-	.
+12D-L 12F-	12b--XL 12gg-	[ >
+12AA- 12A-	12a- 12ff-	.
+12D-J 12F-	12f-XJ) 12dd-X	.
+=	=	=
+12AA-L 12Gn	(12a-L 12ff-X	] <
+12D- 12E-	12gn 12ee-	.
+12AA-J 12G	12b-J 12ggn	.
+12D-L 12E-	12a-L 12ffn	.
+12AA- 12G	12cc 12aa-	.
+12D-J 12E-	12b-J 12gg	.
+12AA-L 12G	12dd-L 12bb-	.
+12D- 12E-	12cc 12aa-	.
+12AA-J 12G	12ee-J 12ccc	.
+12D-L 12E-	12dd-L 12bb-	.
+12AA- 12G	12ff 12ddd-	.
+12D-J 12E-	12ee-J 12ccc	.
+=	=	=
+*	*8va	*
+12AA-L 12Gn	12ggnL 12eee-	.
+12D- 12E-	12ff 12ddd-	.
+12AA-J 12G	12aa-J 12fff	.
+12D-L 12E-	12ggL 12eee-	.
+12AA- 12G	12bb- 12gggn	.
+12D-J 12E-	12aa-J 12fff	.
+12AA-L 12G	12cccL 12aaa-	.
+12D- 12E-	12bb- 12ggg	.
+12AA-J 12G	12ddd-J 12bbb-	.
+12D-L 12E-	12cccL 12aaa-	.
+12AA- 12G	12eee- 12cccc	.
+12D-J 12E-	12ddd-J 12bbb-	.
+*	*X8va	*
+=	=	=
+*	*8va	*
+12AA-) 12A-	12cccL 12aaa-	[ f
+12r	12ddd- 12bbb-	.
+*clefG2	*	*
+12g-X 12ee-	12bb-J 12ggg-X	.
+12a-L 12ff	12cccL 12aaa-	.
+12f 12dd-	12aa- 12fff	.
+12g-J 12ee-	12bb-J 12ggg-	.
+12e-L 12cc	12gg-L 12eee-	.
+12f 12dd-	12aa- 12fff	.
+12d-J 12b-	12ffJ 12ddd-	.
+12e-L 12cc	12gg-L 12eee-	.
+12c 12a-	12ee- 12ccc	.
+12d-J 12b-	12ffJ 12ddd-	.
+*	*X8va	*
+=	=	=
+12B-L 12g-	12dd-L 12bb-	>
+12c 12a-	12ee- 12ccc	.
+12A-J 12f	12ccJ 12aa-	.
+12B-L 12g-	12dd-L 12bb-	.
+12G- 12e-	12b- 12gg-	.
+12A-J 12f	12ccJ 12aa-	.
+*clefF4	*	*
+12FL 12d-	12a-L 12ff	.
+12G- 12e-	12b- 12gg-	.
+12E-J 12c	12g-J 12ee-	.
+12FL 12d-	12a-L 12ff	.
+12D- 12B-	12f 12dd-	.
+12FJ 12d-	12a-J) 12ff	.
+=	=	=
+12AA-'^L	(12g-L 12ee-	]
+(12C 12A-	12a- 12ff	.
+12E-J 12c	12g-J 12ee-	.
+12A-L 12e-	12a-L 12ff	.
+12E- 12c	12g- 12ee-	.
+12CJ) 12A-	12a-J 12ff	.
+12DD-'L	12fL 12dd-	.
+(12C 12A-	12g- 12ee-	.
+12FJ 12d-	12gnJ 12een	.
+12D-L 12A-	12b-L 12gg-X	.
+12F 12d-	12a- 12ff	.
+12D-J) 12A-	12fJ) 12dd-	.
+=	=	=
+12AA-'L	(12a-L 12ff	.
+(12C 12A-	12g-X 12ee-X	.
+12E-J 12c	12a-J 12ff	.
+12A-L 12e-	12g-L 12ee-	.
+12E- 12c	12a- 12ff	.
+12CJ) 12A-	12g-J 12ee-	.
+12DD-'L	12fL 12dd-	.
+(12D- 12A-	12ee-	.
+12FJ 12d-	12gnJ 12een	.
+12D-L 12A-	12b-L 12gg-X	.
+12F 12d-	12a- 12ff	.
+12D-J) 12A-	12fJ) 12dd-	.
+=	=	=
+12BB-'L	(12a-L 12ff	.
+(12F 12B-	12b- 12gg-	.
+12A-J 12dn	12a-J 12ff	.
+12B-L 12f	12b-L 12gg-	.
+12A- 12d	12a- 12ff	.
+12FJ) 12B-	12b-J 12gg-	.
+12E-'L	12g-L 12ee-X	.
+(12B-	12a- 12ff	.
+12G-J) 12e-	12b-J) 12gg-	.
+12D-X'L	(12cc-XL 12aa-	.
+(12d-X	12dd- 12bb-	.
+12A-J) 12f	12cc-J 12aa-	.
+=	=	=
+12G-'L	12b-L 12gg-	<
+(12d-	12cc-X 12aa-	.
+12B-J) 12g-	12dd-J) 12bb-	.
+12F'L	(12ee-L 12cccn	.
+*clefG2	*	*
+(12f	12ff 12ddd-	.
+12cJ) 12an	12ee-J 12ccc	.
+12B-'L	12dd-L 12bb-	.
+(12f	12ee- 12ccc	.
+12d-J) 12b-	12ffJ) 12ddd-	.
+12B--X'L	(12ggnL 12eee-	.
+(12e-	12aa- 12fff	.
+12d-J 12gn	12ggJ 12eee-	.
+=	=	=
+4e-) 4dd-	12aa-L 12fff	[ f
+.	12ggn 12eee-	.
+.	12aa-J 12fff	.
+4r	12ggL 12eee-	.
+.	12aa- 12fff	.
+.	12ggJ 12eee-	.
+4r	12aa-L 12fff	.
+.	12gg 12eee-	.
+.	12aa-J 12fff	.
+*clefF4	*	*
+(4BBB--X^ 4BB--X	12ggL 12eee-	.
+.	12aa- 12fff	.
+.	12ggJ 12eee-	.
+=	=	=
+4AAA-) 4AA-	12aa-L 12fff	.
+.	12gg-X 12eee-	.
+.	12aa-J 12fff	.
+*clefG2	*	*
+(12g-XL 12b-X	12gg-L 12eee-	.
+12c 12a-	12aa- 12fff	.
+12g-J 12b-	12gg-J 12eee-	.
+12cL 12a-	12aa-L 12fff	>
+12g- 12b-	12gg- 12eee-	.
+12cJ 12a-	12aa-J 12fff	.
+12g-L 12b-	12gg-L 12eee-	.
+12c 12a-	12aa- 12fff	.
+12e-J 12cc	[12gg-J [12eee-	.
+=	=	=
+8g-) 8ee-	12gg-L] 12eee-]	.
+.	12bb- 12ggg-	.
+8r	.	.
+.	12aa-J 12fff	.
+*clefF4	*	*
+(12AA-L	12gg-L 12eee-	.
+12C 12A-	12ff 12ddd-	.
+12E-J 12c	12dd-J 12bb-	.
+8G-) 8e-	12ccL 12aa-	.
+.	12ee- 12ccc	.
+8r	.	.
+.	12dd-J 12bb-	.
+4r	12ccL 12aa-	.
+.	12b- 12gg-	.
+.	12g-J 12ee-	.
+=	=	=
+12DD-'	12f) 12dd-	]
+*clefG2	*	*
+(12A-L 12f	12r	.
+12d-J 12a-	(12ff 12ddd-	.
+12fL 12dd-	12gg-L 12eee-	.
+12d- 12a-	12ff 12ddd-	.
+12A-J) 12f	12dd-J 12bb-	.
+*clefF4	*	*
+12D-	12ee-L 12ccc-X	.
+*clefG2	*	*
+(12A-L 12f	12ff 12ddd-	.
+12d-J 12a-	12ee-J 12ccc-	.
+12fL 12cc-X	12ffL 12ddd-	.
+12d- 12a-	12ee- 12ccc-	.
+12A-J) 12f	12ffJ 12ddd-	.
+*clefF4	*	*
+=	=	=
+12DD-L	12ee-L 12ccc-X	.
+(12F 12d-	12ff 12ddd-	.
+12A-J 12f	12ee-J 12ccc-	.
+12d-L 12a-	12ffL 12ddd-	.
+12A- 12f	12ee- 12ccc-	.
+12FJ) 12d-	12cc-XJ 12aa-	.
+12GG-L	12dd-L 12bb-	.
+(12G- 12d-	12b- 12gg-	.
+12B-J) 12g-	12dd-J 12bb-	.
+12AA-L	12ccnL 12aa-	.
+(12C 12A-	12g- 12ee-	.
+12E-J) 12c	12a-J 12ff	.
+=	=	=
+12DD-L	12fL 12dd-	p
+(12AA- 12F	12g- 12ee-	.
+12D-J 12A-	12fJ 12dd-	.
+12FL 12d-	12g-L 12ee-	.
+12D- 12A-	12f 12dd-	.
+12AA-J) 12F	12d-J 12b-	.
+12DD-L	12e-L 12cc-X	.
+(12AA- 12F	12f 12dd-	.
+12D-J 12A-	12e-J 12cc-	.
+12FL 12c-X	12fL 12dd-	.
+12D- 12A-	12e- 12cc-	.
+12AA-J) 12F	12fJ 12dd-	.
+=	=	=
+12DD-L	12e-L 12cc-X	.
+(12FF 12D-	12f 12dd-	.
+12AA-J 12F	12e-J 12cc-	.
+12D-L 12A-	12fL 12dd-	.
+12AA- 12F	12e- 12cc-	.
+12FFJ) 12D-	12c-XJ 12a-	.
+12GGG-L	12d-L 12b-	.
+(12D-	12B- 12g-	.
+12BB-J) 12G-	12d-J 12b-	.
+12AAA-L	12cnL 12a-	.
+(12GG-	12G- 12e-	.
+12EE-J) 12C	12A-J 12f	.
+=	=	=
+8DD- 8D-	(12FL) 12d-	<
+.	12F#X 12dn	.
+8r	.	.
+.	12GnJ 12e-	.
+4r	12G#XL 12en	.
+.	12An 12fn	.
+.	12A#XJ 12f#X	.
+(12AA-L 12A-	12BnL 12gn	.
+12E- 12G-X	12c 12a-X	.
+12AA-J 12A-	12c#XJ 12an	.
+12E-L 12G-	12dnL 12b-X	.
+12AA- 12A-	12d#X 12bn	.
+12E-J 12G-	12enJ 12ccn	.
+=	=	=
+12AA-L 12A-	12fL 12dd-X	.
+12E- 12G-	12f#X 12ddn	.
+12AA-J 12A-	12gnJ 12ee-X	.
+12E-L 12G-	12g#XL 12een	.
+12AA- 12A-	12an 12ffn	.
+12E-J 12G-	12a#XJ 12ff#X	.
+12AA-L 12A-	12bnL 12ggn	.
+12E- 12G-	12b#X 12aa-X	.
+12AA-J 12A-	12cc#XJ 12aan	.
+12E-L 12G-	12ddnL 12bb-X	.
+12AA- 12A-	12dd#X 12bbn	.
+12E-J 12G-	12eenJ 12cccn	.
+=	=	=
+*	*8va	*
+12AA-L 12A-	12ffL 12ddd-X	.
+12E- 12G-	12ff#X 12dddn	.
+12AA-J 12A-	12ggnJ 12eee-X	.
+12E-L 12G-	12gg#XL 12eeen	.
+12AA- 12A-	12aan 12fffn	.
+12E-J 12G-	12aa#XJ 12fff#X	.
+12AA-L 12A-	12bbnL 12gggn	.
+12E- 12G-	12bb#X 12aaa-X	.
+12AA-J 12A-	12ccc#XJ 12aaan	.
+12E-L 12G-	12dddnL 12bbb-X	.
+12AA- 12A-	12ddd#X 12bbbn	.
+12E-J 12G-	12eeenJ 12ccccn	.
+=	=	=
+8D-') 8F	8fff') 8dddd-X	[ sf
+*	*X8va	*
+8r	8r	.
+4A- 4c 4g-	(4a- 4ee- 4aa-	.
+4D- 4A- 4d-	4f 4a- 4dd- 4ff	ff
+4GG- 4D- 4G-	4B- 4d- 4g- 4b-	.
+=	=	=
+1DD-;: 1AA-: 1F:	1d-;) 1a- 1dd-	.
+==	==	==
+*-	*-	*-
+!!!system-decoration: {(s1,s2)}
+!!!COM: Chopin, Frederic Francois

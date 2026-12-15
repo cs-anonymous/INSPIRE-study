@@ -1,0 +1,307 @@
+!!!COM: Sergei Rachmaninoff
+!!!OTL: Fragments (1917)
+**kern	**kern	**fing	**dynam
+*part1	*part1	*part1	*part1
+*staff2	*staff1	*staff1	*
+*I"Piano	*	*	*
+*I'Pno.	*	*	*
+*clefF4	*clefG2	*	*
+*k[b-e-a-d-]	*k[b-e-a-d-]	*	*
+*M3/4	*M3/4	*	*
+=1	=1	=1	=1
+!	!LO:TX:a:B:t=Andante semplice	!	!
+4A- 4c	4e- 4cc	.	p <
+2F~ 2A-	2dn~ 2cc	.	.
+=	=	=	=
+*	*^	*	*
+(8A-L 8c	(8ccL	(8e-L	.	[ >
+8FJ) 8A-	16b-L	8dnJ)	.	.
+.	16ccJJ)	.	.	.
+2C 2G	2cc	2e-	.	]
+=	=	=	=	=
+(4A- 4c	(4cc	(4e-	.	.
+2E-) 2B-	2ee-)	4.a-	.	.
+.	.	8g-X)	.	.
+=	=	=	=	=
+*^	*	*	*	*
+(8cL	(8A-L	(8ccL	(8f#XL	.	.
+8A-J)	16FnL	16b-L	8dnJ)	.	>
+.	16F#XJJ)	16ccJJ)	.	.	.
+*	*	*v	*v	*	*
+4.G	2C	4.e-~ 4.cc	.	.
+8Fn	.	8d 8g	.	] <
+=	=	=	=	=
+4.F	2.AA-	4.dn~ 4.b-	.	[ mf
+(16E-LL	.	(16cLL 16a-	.	.
+16FJJ	.	16dJJ 16b-	.	.
+8GL)	.	8e-L) 8cc	.	.
+(16E-L	.	(16cL 16a-	.	.
+16FJJ	.	16dJJ 16g	.	.
+=	=	=	=	=
+4.F)	2.AA-	4.dn) 4.b-	.	.
+(16E-LL	.	(16cLL 16a-	.	.
+16FJJ	.	16dJJ 16b-	.	.
+8GL)	.	8e-L) 8cc	.	.
+(16E-L	.	(16cL 16a-	.	.
+16FJJ	.	16dJJ 16g	.	.
+=	=	=	=	=
+4F~	2.AA-	4dn~ 4b-	.	mf
+4E-)	.	4c) 4a-	.	.
+*	*	*^	*	*
+(8DnL	.	(8fL	4B-	.	.
+8D-XJ)	.	8e-J)	.	.	.
+=	=	=	=	=	=
+(4.C	2.FF	(4e-~	2A-	.	<
+.	.	4.dn	.	.	.
+[8BBn	.	.	.	.	.
+8BBL]	.	.	.	.	.
+*	*	*v	*v	*	*
+8BB-XJ)	.	8d-X~)	.	[ >
+*v	*v	*	*	*
+=	=	=	=
+*	*^	*	*
+8AAA-~L 8AA-	(16B-~LL 16d-	8E-L	.	] p
+.	16A-J) 16c	.	.	.
+[8AAA-~J [8AA-	[8A-~J [8c	[8E-J	.	.
+*	*v	*v	*	*
+4AAA-] 4AA-]	4E-] 4A-] 4c]	.	.
+!	!LO:TUP:r=4	!	!
+4r	24r	.	.
+.	(24e-LL	.	.
+.	24g	.	<
+.	24a-	.	.
+.	24bn	.	.
+.	24ccJJ	.	.
+=	=	=	=
+!	!LO:TUP:r=4	!	!
+!	!LO:TX:a:B:t=Più mosso	!	!
+16r	24ee-LL	3	[ mp
+.	24ff	4	.
+(16FFLL	.	.	.
+.	24ddn	1	.
+16C	24ee-	3	<
+.	24ee-	2	.
+16A-JJ	.	.	.
+.	24ffJJ	3	.
+!	!LO:TUP:r=4	!	!
+16CLL	24ee-LL	2	.
+.	24ff	3	.
+16A-	.	.	.
+.	24dd	1	.
+16dn	24ee-	3	.
+.	24ee-	2	.
+16A-JJ	.	.	.
+.	24ffJJ	3	.
+!	!LO:TUP:r=4	!	!
+16e-LL	24ee-LL	.	.
+.	24ff	.	.
+16bnJJ)	.	.	.
+.	24dd	.	[
+8r	24ee-	.	.
+.	24ee-	.	.
+.	24ffJJ)	.	.
+=	=	=	=
+*	*^	*	*
+*	*	*Xtuplet	*	*
+!	!	!LO:TUP:r=4	!	!
+8r	8rff	(24ee-LL	.	.
+.	.	24ff	.	>
+.	.	24ddn	.	.
+(8CC'L	8gg'	24ee-	.	.
+.	.	24dd	.	.
+.	.	24ffJJ	.	.
+!	!	!LO:TUP:r=4	!	!
+8G'	8rff	24ee-LL	.	.
+.	.	24ff	.	.
+.	.	24dd	.	.
+8g'J	8ccc'	24ff	.	.
+.	.	24dd	.	.
+.	.	24ffJJ	.	.
+!	!	!LO:TUP:r=4	!	!
+4c')	8rff	24ddLL	.	.
+.	.	24ee-	.	.
+.	.	24cc	.	]
+.	8gg'	24dd	.	.
+.	.	24cc	.	.
+.	.	24ee-JJ)	.	.
+*	*v	*v	*	*
+=	=	=	=
+!	!LO:TUP:r=4	!	!
+16r	(24ddnLL	2	.
+.	24ee-	3	.
+(16EE-LL	.	.	.
+.	24cc	1	.
+16BB-	24dd	3	<
+.	24dd	2	.
+16G-XJJ	.	.	.
+.	24ee-JJ	.	.
+!	!LO:TUP:r=4	!	!
+16BB-LL	24dd-XLL	2	.
+.	24ee-	4	.
+16G-	.	.	.
+.	24cc	1	.
+16c	24dd-	3	.
+.	24dd-	2	.
+16G-JJ	.	.	.
+.	24ee-JJ	3	.
+!	!LO:TUP:r=4	!	!
+16d-LL	24dd-LL	.	.
+.	24ee-	.	.
+16anJJ)	.	.	.
+.	24cc	.	[
+8r	24dd-	.	.
+.	24dd-	.	.
+.	24ee-JJ)	.	.
+=	=	=	=
+*	*^	*	*
+!	!	!LO:TUP:r=4	!	!
+8r	8rff	(24dd-LL	.	.
+.	.	24ee-	.	.
+.	.	24cc	.	>
+(8BBB-'L	8ff'	24dd-	.	.
+.	.	24cc	.	.
+.	.	24ee-JJ	.	.
+!	!	!LO:TUP:r=4	!	!
+8F'	8rff	24dd-LL	.	.
+.	.	24ee-	.	.
+.	.	24cc	.	.
+8f'J	8bb-'	24ee-	.	.
+.	.	24cc	.	.
+.	.	24ee-JJ	.	.
+!	!	!LO:TUP:r=4	!	!
+4B-')	8rff	24ccLL	.	.
+.	.	24dd-	.	.
+.	.	24b-	.	.
+.	8ff'	24cc	.	]
+.	.	24b-	.	.
+.	.	24dd-JJ)	.	.
+=	=	=	=	=
+!	!LO:TUP:r=4	!	!	!
+(16FF#XLL	(24cc#XLL	4an~	.	mf
+.	24dd#X	.	.	.
+16D#X	.	.	.	.
+.	24b#X	.	.	.
+16G#X	24cc#	.	.	.
+.	24cc#	.	.	.
+(16AnJJ	.	.	.	.
+.	24dd#JJ	.	.	.
+*^	*	*	*	*
+!	!	!LO:TUP:r=4	!	!	!
+!	!	!LO:TX:a:Bi:t=rit.	!	!	!
+2Bn)	2A)	24cc#LL	(4en 4g#X	.	.
+.	.	24dd#	.	.	.
+.	.	24b#	.	.	.
+.	.	24cc#	.	.	.
+.	.	24cc#	.	.	.
+.	.	24dd#JJ)	.	.	.
+.	.	(16qqcc#/LL	.	.	>
+!	!	!LO:TX:a:t=< >	!	!	!
+.	.	16qqdd#/JJ	.	.	.
+.	.	4cc#T)	4d#X) 4f#X	.	.
+*v	*v	*	*	*	*
+*	*v	*v	*	*
+=	=	=	=
+*M2/4	*M2/4	*	*
+!	!LO:TX:a:i:t=a tempo	!	!
+(16CCC#XLL 16CC#X	8G#X 8c#X 8en	.	] p
+16GG#X	.	.	.
+16F#X	(8ccc#XL	.	.
+16dnJJ	.	.	.
+(16qqan/LL	(16qqddn/LL 16qqff#X	.	.
+16qqbn/JJ	16qqgg#X/JJ	.	.
+16anyLL)	8ddny) 8ff#y	.	.
+16c#X	.	.	.
+16En	[8g#XJ) [8cc#X [8een	.	.
+16GG#JJ)	.	.	.
+=	=	=	=
+*	*^	*	*
+16r	4ccc	8g#] 8cc#] 8ee]	.	.
+(16CC#XLL	.	.	.	.
+!	!LO:TX:b:i:t=dim.	!	!	!
+16GG#X	.	8ccnL	.	.
+16F#XJJ)	.	.	.	.
+.	.	(16qqdn'/LL 16qqf#X	.	.
+.	.	16qqg#X/JJ	.	.
+16r	4rdd	8dny) 8f#y	.	.
+(16G#XLL	.	.	.	.
+16C#X	.	[8c#XJ [8en	.	.
+16GG#JJ)	.	.	.	.
+=	=	=	=	=
+*M4/4	*M4/4	*	*	*
+16r	4cc#X~	2c#] 2e]	.	.
+(N(16CC#XLL	.	.	.	.
+16GG#X	.	.	.	.
+16F#XJJ)	.	.	.	.
+*^	*	*	*	*
+(2A-~	20AnLL	4r	.	.	.
+.	20c#X>	.	.	.	.
+.	20en>	.	.	.	.
+.	20cc>	.	.	.	.
+.	20g#XJJ>	.	.	.	.
+*	*	*v	*v	*	*
+!	!	!LO:TX:a:i:t=rit.	!	!
+.	2ryy	8gg#XN)	.	.
+.	.	8re	.	.
+4B-X~)	.	4re	.	.
+*v	*v	*	*	*
+=	=	=	=
+*M3/4	*M3/4	*	*
+!	!LO:TX:a:B:t=Come prima	!	!
+4A-X 4cn	4e-X 4ccn	.	p <
+2F~ 2A-	2dn~ 2cc	.	.
+=	=	=	=
+*	*^	*	*
+(8A-L 8c	(8ccL	(8e-L	.	[ >
+8FJ) 8A-	16b-L	8dnJ)	.	.
+.	16ccJJ)	.	.	.
+2C 2G	2cc	2e-	.	]
+=	=	=	=	=
+(4A- 4c	(4cc	(4e-	.	<
+2E-) 2B-	2ee-)	4.a-~	.	.
+.	.	8g-X)	.	[
+=	=	=	=	=
+*^	*	*	*	*
+(8cL	(8A-L	(8ccL	(8f#XL	.	.
+8A-J)	16FnL	16b-L	8dnJ)	.	>
+.	16F#XJJ)	16ccJJ)	.	.	.
+*	*	*v	*v	*	*
+4.G	2C	4.e-~ 4.cc	.	p
+8Fn	.	(8d 8g	.	]
+=	=	=	=	=
+4.F~	2.AA-	4.dn~) 4.b-	.	.
+(16E-LL	.	(16cLL 16a-	.	.
+16FJJ	.	16dJJ 16b-	.	.
+8GL)	.	8e-L) 8cc	.	.
+(16E-L	.	(16cL 16a-	.	.
+16FJJ	.	16dJJ 16g	.	.
+=	=	=	=	=
+4.F~)	2.AA-	4.dn~) 4.b-	.	.
+(16E-LL	.	(16cLL 16a-	.	.
+16FJJ	.	16dJJ 16b-	.	.
+8GL)	.	8e-L) 8cc	.	.
+(16E-L	.	(16cL 16a-	.	.
+16FJJ	.	16dJJ 16g	.	.
+=	=	=	=	=
+4F~	2.AA-	4dn~ 4b-	.	.
+4E-)	.	4c) 4a-	.	.
+*	*	*^	*	*
+(8DnL	.	(8fL	4B-	.	.
+8D-XJ)	.	8e-J)	.	.	.
+*v	*v	*	*	*	*
+=	=	=	=	=
+4FF 4C	(4e-	4A-	.	<
+2EEn 2BBn	4.dn~	2G 2Bn	.	.
+.	8d-X)	.	.	[ >
+=	=	=	=	=
+8AAA-L 8AA-	(16B-XLL 16d-	8E-XL	.	] pp
+.	16A-J) 16c	.	.	.
+[8AAA-~J [8AA-	[8A-~J [8c	[8E-J	.	.
+*	*v	*v	*	*
+2AAA-;] 2AA-]	2E-;] 2A-] 2c]	.	.
+==	==	==	==
+*-	*-	*-	*-
+!!!system-decoration: {(s1,s2)}
+!!!YEM: by IMSLP - Public Domain
+!!!RDF**kern: > = above
+!!!RDF**kern: N = linked
+!!!COM: Rachmaninoff, Sergei

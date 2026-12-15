@@ -1,0 +1,1522 @@
+**kern	**kern	**dynam
+*part1	*part1	*part1
+*staff2	*staff1	*
+*I"Midi_1	*	*
+*clefF4	*clefG2	*
+*k[b-]	*k[b-]	*
+*F:	*F:	*
+*M2/4	*M2/4	*
+=1	=1	=1
+16A	16r	.
+=	=	=
+24B-LL	8r	.
+24E	.	.
+N(24c#XJJ	.	.
+4AAA' 4AA	24eLLN)	.
+.	24G	.
+.	(24AJJ	.
+!	!LO:TUP:r=8:xbr	!
+.	24B-LL)	.
+.	24F	.
+.	(24d	.
+!	!LO:TUP:r=8:xbr	!
+[8DD [8D	24f)	.
+.	24A	.
+.	24B#XJJ	.
+=	=	=
+*^	*	*
+8DD] 8D]	2ryy	24c#X^LL	<
+.	.	24G	.
+.	.	(24eJJ	.
+4EE' 4E	.	24gLL)	.
+.	.	24B-Xi	.
+.	.	(24dJJ	.
+.	.	24e-X^LL)	.
+.	.	24A	.
+.	.	(24aJJ	.
+[8FF#X' [8F#X	.	24ccniLL)	.
+.	.	24cn	.
+.	.	(24dJJ	.
+=	=	=	=
+8FF#] 8F#]	2ryy	24e-X^LL)	.
+.	.	24B-	.
+.	.	(24gJJ	.
+4GG 4G	.	24b-LL)	.
+.	.	24d	.
+.	.	(24enJJ	.
+!	!	!LO:TX:a:t=R. Schumann\nOp.16\n(1839)	!
+.	.	24f^LL)	.
+.	.	24Bn	.
+.	.	(24bnJJ	.
+[8GG#X' [8G#X	.	24dd^LL)	.
+.	.	24f	.
+.	.	24gniJJ	.
+*v	*v	*	*
+=	=	=
+8GG#] 8G#]	24g#X^LL	[ <
+.	24d	.
+.	(24ddJJ	.
+4.AA 4.A	24ffLL)	.
+.	24f	[
+.	24g#JJ	.
+.	24aLL	.
+.	24e	.
+.	(24cc#XJJ	.
+.	24eeLL)	.
+.	24gn	.
+.	(24aJJ	f
+=	=	=
+8r	24b-Xi^LL)	.
+.	24e	.
+.	(24cc#XJJ	.
+4AA' 4C#X 4A	24ee^LL)	.
+.	24g	.
+.	24aJJ	.
+.	24b-^LL	<
+.	24f	.
+.	(24ddJJ	.
+[8D' [8F [8d	24ff^LL)	.
+.	24a	.
+.	(24b#XJJ	.
+=	=	=
+8D] 8F] 8d]	24cc#XLL)	.
+.	24g	.
+.	(24eeJJ	.
+4E^ 4G 4c#X	24ggLL)	.
+.	24b-Xi	.
+.	(24ddJJ	.
+.	24ee-X^LL)	.
+.	24a	.
+.	(24aaJJ	.
+[8F#X [8A [8cn [8d	24cccni^LL)	.
+.	24ccn	.
+.	[24ddJJ	.
+=	=	=
+8F#] 8A] 8c] 8d]	24ee-X^LL	[ <
+.	24b-	.
+.	(24ggJJ	.
+*clefG2	*	*
+4G' 4B- 4e-X 4g	24bb-LL)	.
+.	24dd]	.
+.	(24eenJJ	.
+.	24ffni^LL)	.
+.	24bn	.
+.	(24dddJJ	.
+8G#X' 8Bn 8d 8f	24fff^LL)	.
+.	24ff	.
+.	(24bbnJJ	.
+=	=	=
+8r	24ccc#X^LL)	.
+.	24ee	.
+.	(24eeeJJ	.
+8A 8c#X 8a	24aaa^LL)	f
+.	24aa	.
+.	(24dddJJ	.
+8d 8f 8a 8dd	8dddd)	[ sf f
+16r	16r	.
+=:|!	=:|!	=:|!
+8r	24ccc#X^LL	<
+.	24ee	.
+.	24eeeJJ	.
+8A 8c#X 8a	24aaa^LL	f
+.	24aa	.
+.	24dddJJ	.
+8d 8f 8a 8dd	8dddd	[ sf f
+=!|:	=!|:	=!|:
+*^	*	*
+8r	8ryy	24r	.
+.	.	24ffLL	ff
+.	.	(24aaJJ	.
+=	=	=	=
+8r	8r	24bb-LL)	.
+.	.	24ff	.
+.	.	(24dddJJ	.
+8aL	4d	24fffLL)	<
+.	.	24ff	.
+.	.	(24aaJJ	.
+8b-	.	24bb-LL)	[ sf sf
+.	.	24ee	>
+.	.	(24gg#XJJ	.
+8aJ	8cni	24aaLL)	]
+.	.	24ff	.
+.	.	(24aaJJ	.
+=	=	=	=
+8r	8r	24bb-LL)	.
+.	.	24ff	.
+.	.	(24dddJJ	.
+8aL	4d	24fffLL)	<
+.	.	24ff	.
+.	.	(24aaJJ	.
+8b-	.	24bb-LL)	[ sf
+.	.	24ee	>
+.	.	(24gg#XJJ	.
+[8aJ	8c	24aaLL)	]
+.	.	24ee	.
+.	.	(24aaJJ	.
+=	=	=	=
+8a]	4B-Xi	24dddLL)	.
+.	.	24dd	.
+.	.	24ggniJJ	.
+4g^	.	24aaLL	sf
+.	.	24dd	.
+.	.	24ggJJ	.
+.	4A	24cccLL	.
+.	.	24cc	.
+.	.	24ffJJ	.
+[8f^	.	24ggLL	sf
+.	.	24cc	.
+.	.	24ffJJ	.
+=	=	=	=
+8f]	4G	24bb-LL	.
+.	.	24b-	.
+.	.	24eeJJ	.
+4e^	.	24ffLL	sf
+.	.	24b-	.
+.	.	24eeJJ	.
+.	4F	24aaLL	.
+.	.	24a	.
+.	.	24ddJJ	.
+8d^	.	24eeLL	sf
+.	.	24a	.
+.	.	(24ddJJ	.
+=	=	=	=
+8r	2ryy	24ee-XLL)	.
+.	.	24b-	.
+.	.	(24ggJJ	.
+8GL 8B- 8e-X	.	24bb-LL)	<
+.	.	24b-	.
+.	.	(24ddJJ	.
+8A-X 8B- 8d 8g	.	24ggLL)	[ sf sf
+.	.	24b-	>
+.	.	(24ddJJ	.
+8GJ 8B- 8e-	.	24ee-LL)	.
+.	.	24b-	]
+.	.	(24ddJJ	.
+=	=	=	=
+8r	2ryy	24ee-XLL)	.
+.	.	24b-	.
+.	.	(24ggJJ	.
+8GL 8B- 8e-X	.	24bb-LL)	<
+.	.	24b-	.
+.	.	(24ddJJ	.
+8A-X 8B- 8d 8g	.	24ggLL)	[ sf sf
+.	.	24b-	>
+.	.	(24ddJJ	.
+8GJ 8B- 8e-	.	24ee-LL)	]
+.	.	24cc-X	.
+.	.	24ee-JJ	.
+*v	*v	*	*
+=	=	=
+8G-X' 8g-X	24gg-XLL	sf
+.	24g-X	.
+.	24cc-XJJ	.
+*clefF4	*	*
+4E-X	24ee-XLL	sf
+.	24e-X	.
+.	24g-JJ	.
+.	24cc-XiLL	>
+.	24d-X	.
+.	24gnJJ	.
+(8En	24b-LL	.
+.	24c^	.
+.	24e-XiJJ	.
+=	=	=
+8F#XL	24aniLL	]
+.	24B-	<
+.	24dniJJ	.
+8G	24gniLL	.
+.	24Bn	.
+.	24dJJ	.
+8G#X	24fniLL	.
+.	24A	.
+.	24c#XJJ	.
+8AJ)	24eLL	.
+.	24Gni	[
+.	(24AJJ	.
+=	=	=
+8r	24B-XiLL)	f
+.	24E	.
+.	(24c#XJJ	.
+4AAA' 4AA	24eLL)	.
+.	24G	.
+.	(24AJJ	.
+.	24B-LL)	.
+.	24F	.
+.	(24dJJ	.
+[8DD' [8D	24fLL)	.
+.	24A	.
+.	24B#XJJ	.
+=	=	=
+*^	*	*
+*	*^	*	*
+8DD] 8D]	2ryy	2ryy	24c#XLL	.
+.	.	.	24G	<
+.	.	.	(24eJJ	.
+4EE 4E	.	.	24gLL)	.
+.	.	.	24B-Xi	.
+.	.	.	(24dJJ	.
+.	.	.	24e-XLL)	.
+.	.	.	24A	.
+.	.	.	(24aJJ	.
+[8FF#X [8F#X	.	.	24ccniLL)	.
+.	.	.	24cn	.
+.	.	.	(24dJJ	.
+=	=	=	=	=
+8FF#] 8F#]	2ryy	2ryy	24e-XLL)	.
+.	.	.	24B-	.
+.	.	.	(24gJJ	.
+4GG 4G	.	.	24b-LL)	.
+.	.	.	24d	.
+.	.	.	(24enJJ	.
+.	.	.	24fniLL)	.
+.	.	.	24Bn	.
+.	.	.	(24bnJJ	.
+[8GG#X [8G#X	.	.	24ddLL)	.
+.	.	.	24f	.
+.	.	.	(24gniJJ	.
+=	=	=	=	=
+8GG#] 8G#]	8ryy	8ryy	24g#XLL)	.
+.	.	.	24d	.
+.	.	.	(24ddJJ	.
+4.A	4AA	4.A\	24ffLL)	.
+.	.	.	24f	.
+.	.	.	(24g#JJ	.
+.	.	.	24aLL)	.
+.	.	.	24e	.
+.	.	.	(24cc#XJJ	.
+.	8c#X	.	24eeLL)	[
+.	.	.	24gn	.
+.	.	.	[24aJJ	.
+*	*v	*v	*	*
+=	=	=	=
+.	8qAA\	.	ff
+8AL	4A^	24b-^LL	.
+.	.	24e	.
+.	.	(24cc#XJJ	.
+8c#XJ	.	24ee^LL)	.
+.	.	24g	.
+.	.	(24aJJ]	.
+.	8qD\	.	.
+8dL	4d^	24b-^LL)	.
+.	.	24f	.
+.	.	(24ddJJ	.
+8fJ	.	24ff^LL)	.
+.	.	24a	.
+.	.	(24b#XJJ	.
+=	=	=	=
+.	8qE\	.	.
+8eL	4e^	24cc#X^LL)	.
+.	.	24g	.
+.	.	(24eeJJ	.
+8gJ	.	24gg^LL)	.
+.	.	24b-Xi	.
+.	.	(24ddJJ	.
+.	8qF#X\	.	.
+8f#XL	4f#y^	24ee-X^LL)	.
+.	.	24a	.
+.	.	(24aaJJ	.
+8aJ	.	24cccni^LL)	.
+.	.	24ccn	.
+.	.	(24ddJJ	.
+=	=	=	=
+.	8qG\	.	.
+8gL	4g^	24ee-X^LL)	.
+.	.	24b-	.
+.	.	(24ggJJ	.
+8b-J	.	24bb-^LL)	.
+.	.	24dd	.
+.	.	(24eenJJ	.
+.	8qG#X\	.	.
+8g#XL	4g#y^	24ff^LL)	.
+.	.	24bn	.
+.	.	(24dddJJ	.
+8bnJ	.	24fff^LL)	.
+.	.	24ff	.
+.	.	[24bbnJJ	.
+*v	*v	*	*
+=	=	=
+8AL 8a	24ccc#X^LL	.
+.	24ee	.
+.	(24eeeJJ	.
+8eJ 8g 8a 8cc#X	24aaa^LL)	f
+.	24aa	.
+.	(24dddJJ	.
+8d 8f 8a 8dd	8dddd)	sf f
+=:|!	=:|!	=:|!
+*k[b-e-]	*k[b-e-]	*
+*B-:	*B-:	*
+!	!LO:TX:a:i:t=Pedal	!
+8r	16r	.
+.	(16gg	.
+=!|:	=!|:	=!|:
+2ryy	24ffLL)	p
+.	24b-	.
+.	24ddJJ	.
+.	24fLL	.
+.	24B-	.
+.	(24ee-JJ	.
+.	24ddLL)	.
+.	24f	.
+.	24b-JJ	.
+.	24dLL	.
+.	24B-	.
+.	(24ddJJ	.
+=	=	=
+2ryy	24ccLL)	<
+.	24f	.
+.	24g-XJJ	.
+.	24e-LL	.
+.	24B-	.
+.	(24ddJJ	.
+.	24ee-LL)	.
+.	24f	.
+.	24g-JJ	[
+.	24e-LL	.
+.	24B-	.
+.	[24ddJJ	.
+=	=	=
+2ryy	24ccLL	<
+.	24f	.
+.	24g-XJJ	.
+.	24e-LL	.
+.	24B-	.
+.	(24ddJJ]	.
+.	24ee-LL)	.
+.	24f	.
+.	24e-JJ	.
+.	24cLL	[
+.	24B-	.
+.	(24aJJ	.
+=	=	=
+!	!LO:TUP:r=9...	!
+576...ryy	24b-LL)	.
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24fJJ	.
+.	24ryy	.
+24r	.	.
+*	*Xtuplet	*
+!	!LO:N:vis=24..	!
+.	12r	.
+!LO:TUP:r=8	!	!
+24d	.	.
+24B-LL	.	.
+*	*tuplet	*
+!	!LO:TUP:r=8	!
+.	(24cc	.
+24AJJ	.	.
+.	24ddLL)	.
+!LO:TUP:r=8	!	!
+12.ryy	.	.
+.	24fJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24d	.	.
+24B-LL	.	.
+!	!LO:TUP:r=16	!
+.	48cc	.
+24GJJ	.	.
+.	48r	.
+.	48ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+.	64...r	.
+48r	.	.
+256ryy	.	.
+768ryy	.	.
+=	=	=
+384ryy	24b-LL	.
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24fJJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+24r	.	.
+!LO:TUP:r=8	!	!
+24d	.	.
+24B-	.	.
+!	!LO:TUP:r=8	!
+.	24cc	.
+24F	.	.
+.	24ddLL	.
+!LO:TUP:r=8	!	!
+12.ryy	.	.
+.	24gJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24c	.	.
+24B-LL	.	.
+!	!LO:TUP:r=16	!
+.	[48b-	.
+24EnJJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24aLL	.
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24fJJ	<
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+24r	.	.
+!LO:TUP:r=8	!	!
+24c	.	.
+24A	.	.
+!	!LO:TUP:r=8	!
+.	(24b-]	.
+24F	.	.
+.	24ccLL)	.
+!LO:TUP:r=8	!	!
+12.ryy	.	.
+.	24fJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24c	.	.
+24G#XLL	.	.
+!	!LO:TUP:r=16	!
+.	(48bn	.
+24DJJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	[
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24ccLL)	.
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24fJJ	>
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+24r	.	.
+!LO:TUP:r=8	!	!
+24c	.	.
+24A	.	.
+!	!LO:TUP:r=8	!
+.	(24cc#X	.
+24C	.	.
+.	24ddLL)	.
+!LO:TUP:r=8	!	!
+12.ryy	.	.
+.	24enJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24B-	.	.
+24GLL	.	.
+!	!LO:TUP:r=16	!
+.	(48a	.
+24CniJJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24b-LL)	.
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24cJJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+24r	.	.
+!LO:TUP:r=8	!	!
+24B-	.	.
+24En	.	.
+!	!LO:TUP:r=8	!
+.	(24en	.
+24C	.	.
+.	24fLL)	.
+!LO:TUP:r=8	!	!
+12.ryy	.	.
+.	24cJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	]
+!LO:TUP:r=8	!	!
+24A	.	.
+24CLL	.	.
+!	!LO:TUP:r=16	!
+.	[48gg	.
+24FFJJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48r	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=:|!|:	=:|!|:	=:|!|:
+384ryy	24ffLL	.
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24a-XJJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+.	24cc	.
+24r	.	.
+.	24fLL	.
+!LO:TUP:r=4	!	!
+6.ryy	.	.
+.	24dJJ	.
+.	(24ee-	.
+.	24ddLL)	.
+.	24gJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24d	.	.
+24BnLL	.	.
+!	!LO:TUP:r=16	!
+.	(48bn	.
+24FJJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24ccLL)	.
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24gJJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+.	24a-X^	.
+24r	.	.
+.	24e-LL	.
+!LO:TUP:r=4	!	!
+6.ryy	.	.
+.	24cJJ	.
+.	(24dd	.
+.	24ee-LL)	.
+.	24gJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24c	.	.
+24GLL	.	.
+!	!LO:TUP:r=16	!
+.	(48cc	<
+24CJJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24aa-XLL)	.
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24a-XJJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+!	!LO:TUP:r=8	!
+.	12.ryy	[
+24r	.	.
+!LO:TUP:r=8	!	!
+24c	.	.
+24F	.	.
+!	!LO:TUP:r=8	!
+.	24aa-	.
+24D	.	.
+.	24ggLL]	.
+!LO:TUP:r=8	!	!
+12.ryy	.	.
+.	24gJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24Bn	.	.
+24DLL	.	.
+!	!LO:TUP:r=16	!
+.	[48gg	.
+24GGJJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24ee-LL	>
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24gJJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+24r	.	.
+!LO:TUP:r=8	!	!
+24c	.	.
+24E-	.	.
+!	!LO:TUP:r=8	!
+.	(24ee-	.
+24C	.	.
+.	24ccLL)	.
+!LO:TUP:r=8	!	!
+12.ryy	.	.
+.	24gJJ	]
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24c	.	.
+24GLL	.	.
+!	!LO:TUP:r=16	!
+.	(48ff	.
+24E-JJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24ee-LL)	.
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24g-XJJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+.	24b-	.
+24r	.	.
+.	24e-LL	.
+!LO:TUP:r=4	!	!
+6.ryy	.	.
+.	24cJJ	.
+.	(24dd-X	.
+.	24ccLL)	.
+.	24fJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24c	.	.
+24AniLL	.	.
+!	!LO:TUP:r=16	!
+.	(48a	.
+24E-JJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24b-LL)	.
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24fJJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+.	24g-X	.
+24r	.	.
+.	24d-XLL	.
+!LO:TUP:r=4	!	!
+6.ryy	.	.
+.	24B-JJ	.
+.	(24cc	.
+.	24dd-XLL)	.
+.	24fJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24B-	.	.
+24FLL	.	.
+!	!LO:TUP:r=16	!
+.	[48b-	.
+24D-XJJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24gg-XLL	<
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24g-XJJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+!	!LO:TUP:r=8	!
+.	12.ryy	[
+24r	.	.
+!LO:TUP:r=8	!	!
+24e-	.	.
+24B-	.	.
+!	!LO:TUP:r=8	!
+.	(24gg-	<
+24E-	.	.
+.	24aaniLL)	.
+!LO:TUP:r=8	!	!
+12.ryy	.	.
+.	24aniJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	[
+!LO:TUP:r=8	!	!
+24f#X	.	.
+24e-LL	.	.
+!	!LO:TUP:r=16	!
+.	(48aa	.
+24F#XJJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24bb-LL)	<
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24b-JJ]	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+!	!LO:TUP:r=8	!
+.	12.ryy	[
+24r	.	.
+!LO:TUP:r=8	!	!
+24gni	.	.
+24e-	.	.
+!	!LO:TUP:r=8	!
+.	(24ggnXi]	.
+24G	.	.
+.	24ffLL)	.
+!LO:TUP:r=8	!	!
+12.ryy	.	.
+.	24ccJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24f	.	.
+24e-LL	.	.
+!	!LO:TUP:r=16	!
+.	(48gg	.
+24AJJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	24ffLL)	.
+2ryy	24b-JJ	.
+.	24r	.
+.	24dd	.
+.	24fLL	.
+.	24B-JJ	.
+!	!LO:TUP:r=8	!
+.	(24ee-	.
+!	!LO:TUP:r=12	!
+.	24ddLL)	.
+.	24f	.
+!	!LO:TUP:r=8:xbr	!
+.	24b-JJ	.
+!	!LO:TUP:r=12	!
+.	24dLL	.
+.	24B-	.
+!	!LO:TUP:r=16	!
+.	[48ddJJ	.
+.	48r	.
+256ryy	256ryy	.
+=	=	=
+!LO:N:vis=48..	!	!
+24ryy	24ccLL	.
+2ryy	24fJJ	.
+.	24r	.
+.	24g-X	.
+.	24e-LL	.
+.	24B-JJ	.
+!	!LO:TUP:r=8	!
+.	(24dd]	.
+!	!LO:TUP:r=12	!
+.	24ee-LL)	.
+.	24f	.
+!	!LO:TUP:r=8:xbr	!
+.	24g-JJ	.
+!	!LO:TUP:r=12	!
+.	24e-LL	.
+.	24B-	.
+!	!LO:TUP:r=16	!
+.	(48ddJJ	.
+.	48r	.
+256ryy	256ryy	.
+=	=	=
+!LO:N:vis=48..	!	!
+24ryy	24ccLL)	.
+2ryy	24fJJ	.
+.	24r	.
+.	24g-X	.
+.	24e-LL	<
+.	24B-JJ	.
+!	!LO:TUP:r=8	!
+.	(24dd	.
+!	!LO:TUP:r=12	!
+.	24ee-LL)	.
+.	24f	[
+!	!LO:TUP:r=8:xbr	!
+.	24e-JJ	.
+!	!LO:TUP:r=12	!
+.	24cLL	.
+.	24B-	.
+!	!LO:TUP:r=16	!
+.	(48aJJ	.
+.	48r	.
+256ryy	256ryy	.
+=	=	=
+384ryy	24b-LL)	.
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24fJJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+24r	.	.
+!LO:TUP:r=8	!	!
+24d	.	.
+24B-	.	.
+!	!LO:TUP:r=8	!
+.	(24cc	.
+24A	.	.
+.	24ddLL)	.
+!LO:TUP:r=8	!	!
+12.ryy	.	.
+.	24fJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24d	.	.
+24B-LL	.	.
+!	!LO:TUP:r=16	!
+.	[48b-	.
+24A-XJJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24ee-LL	.
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24e-JJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+24r	.	.
+!LO:TUP:r=8	!	!
+24g	.	.
+24B-	.	.
+!	!LO:TUP:r=8	!
+.	24ee-	.
+24G	.	.
+.	24bnLL	.
+!LO:TUP:r=8	!	!
+12.ryy	.	.
+.	24a-XJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24d	.	.
+24A-XLL	.	.
+!	!LO:TUP:r=16	!
+.	(48b	<
+24FJJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24ccLL)	.
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24cJJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+!	!LO:TUP:r=8	!
+.	12.ryy	[
+24r	.	.
+!LO:TUP:r=8	!	!
+(24e-^	.	.
+24G	.	.
+!	!LO:TUP:r=8	!
+.	(24cc	.
+24E-)	.	.
+.	24f#XLL)	.
+!LO:TUP:r=8	!	!
+12.ryy	.	.
+.	24dJJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24Ani	.	.
+24DLL	.	.
+!	!LO:TUP:r=16	!
+.	(48f#	<
+24CJJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24gLL)	.
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24GJJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+12ryy	.	.
+.	24r	.
+!	!LO:TUP:r=8	!
+.	12.ryy	[
+24r	.	.
+!LO:TUP:r=8	!	!
+(24B-^	.	.
+24D)	.	.
+!	!LO:TUP:r=8	!
+.	(24g	.
+24BB-	.	.
+.	24g-XLL)	.
+!LO:TUP:r=8	!	!
+12.ryy	.	.
+.	24B-JJ	.
+!	!LO:TUP:r=8	!
+.	12.ryy	.
+!LO:TUP:r=8	!	!
+24G-X	.	.
+24BB-LL	.	.
+!	!LO:TUP:r=16	!
+.	[48g-	.
+24EE-JJ	.	.
+.	48r	.
+!	!LO:N:vis=32...	!
+.	64.ryy	.
+!LO:TUP:r=16	!	!
+48ryy	.	.
+48r	32r	.
+128ryy	.	.
+384ryy	.	.
+=	=	=
+384ryy	24fLL	>
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24AJJ	.
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+*^	*	*
+12ryy	48...ryy	.	.
+.	2ryy	24r	.
+!	!	!LO:TUP:r=8	!
+.	.	12.ryy	.
+24r	.	.	.
+!LO:TUP:r=8	!	!	!
+(24F	.	.	.
+24AA)	.	.	.
+!	!	!LO:TUP:r=8	!
+.	.	24f	.
+24FF	.	.	.
+.	.	24dLL	.
+!LO:TUP:r=8	!	!	!
+12.ryy	.	.	.
+.	.	24B-JJ	.
+!	!	!LO:TUP:r=8	!
+.	.	12.ryy	.
+!LO:TUP:r=8	!	!	!
+24D	.	.	.
+24FFLL	.	.	.
+!	!	!LO:TUP:r=16	!
+.	.	48ggni	]
+24BBB-JJ	.	.	.
+.	.	48r	.
+!	!	!LO:N:vis=32...	!
+.	.	64.ryy	.
+!LO:TUP:r=16	!	!	!
+48ryy	.	.	.
+48r	.	32r	.
+.	96ryy	.	.
+128ryy	.	.	.
+384ryy	384ryy	.	.
+*v	*v	*	*
+=:|!	=:|!	=:|!
+384ryy	24fLL	.
+*Xtuplet	*	*
+!LO:N:vis=48..	!	!
+24ryy	.	.
+.	24AJJ	>
+*tuplet	*	*
+!LO:TUP:r=8	!	!
+*^	*	*
+12ryy	48...ryy	.	.
+.	2ryy	24r	.
+!	!	!LO:TUP:r=8	!
+.	.	12.ryy	.
+24r	.	.	.
+!LO:TUP:r=8	!	!	!
+24F	.	.	.
+24AA	.	.	.
+!	!	!LO:TUP:r=8	!
+.	.	(24f	.
+24FF	.	.	.
+.	.	24dLL)	.
+!LO:TUP:r=8	!	!	!
+12.ryy	.	.	.
+.	.	24B-JJ	.
+!	!	!LO:TUP:r=8	!
+.	.	12.ryy	.
+!LO:TUP:r=8	!	!	!
+24D	.	.	.
+!LO:TUP:r=12	!	!	!
+24FFLL	.	.	.
+!	!	!LO:TUP:r=16	!
+.	.	48ryy	]
+24BBB-	.	.	.
+.	.	48r	.
+!	!	!LO:N:vis=32...	!
+.	.	64.ryy	.
+!LO:TUP:r=16	!	!	!
+(48AJJ	.	.	p
+48r	.	32r	.
+.	96ryy	.	.
+128ryy	.	.	.
+384ryy	384ryy	.	.
+*v	*v	*	*
+=||	=||	=||
+*k[b-]	*k[b-]	*
+*F:	*F:	*
+!	!LO:TUP:r=8	!
+24B-^LL)	12.ryy	.
+*^	*	*
+24EJJ	48ryy	.	.
+.	8r	.	.
+24r	.	.	.
+!	!	!LO:TUP:r=8	!
+24c#X	.	24e^LL	.
+48r	.	24G	.
+4AAA' 4AA	8ryy	.	.
+.	.	(24AJJ	.
+.	.	24B-^LL)	.
+.	.	24F	.
+.	4ryy	.	.
+.	.	(24dJJ	.
+.	.	24f^LL)	.
+.	.	24A	.
+[8DD' [8D	.	.	.
+.	.	24B#XJJ	.
+.	.	16ryy	.
+*v	*v	*	*
+=	=	=
+8DD] 8D]	24c#X^LL	<
+.	24G	.
+.	(24eJJ	.
+4EE' 4E	24gLL)	.
+.	24B-Xi	.
+.	(24dJJ	.
+.	24e-XLL)	.
+.	24A	.
+.	(24aJJ	.
+[8FF#X' [8F#X	24ccniLL)	.
+.	24cn	.
+.	(24dJJ	.
+=	=	=
+8FF#] 8F#]	24e-X^LL)	.
+.	24B-	.
+.	(24gJJ	.
+4GG 4G	24b-LL])	.
+.	24d	.
+.	(24enJJ	.
+.	24f^LL)	.
+.	24Bn	.
+.	(24bnJJ	.
+[8GG#X' [8G#X	24dd^LL)	.
+.	24f	.
+.	(24gniJJ	.
+=	=	=
+8GG#] 8G#]	24g#X^LL)	.
+.	24d	.
+.	(24ddJJ	.
+4.AA 4.A	24ffLL)	[
+.	24f	.
+.	24g#JJ	.
+.	24aLL	.
+.	24e	.
+.	(24cc#XJJ	.
+.	24eeLL)	.
+.	24gn	.
+.	24aJJ	f
+=	=	=
+8r	24b-Xi^LL	.
+.	24e	.
+.	(24cc#XJJ	.
+4AA' 4C#X 4A	24ee^LL)	.
+.	24g	.
+.	(24aJJ	.
+.	24b-^LL)	<
+.	24f	.
+.	(24ddJJ	.
+[8D' [8F [8d	24ff^LL)	.
+.	24a	.
+.	(24b#XJJ	.
+=	=	=
+8D] 8F] 8d]	24cc#XLL)	.
+.	24g	.
+.	(24eeJJ	.
+4E^ 4G 4c#X	24ggLL)	.
+.	24b-Xi	.
+.	(24ddJJ	.
+.	24ee-X^LL)	.
+.	24a	.
+.	(24aaJJ	.
+[8F#X' [8A [8cn [8d	24cccni^LL)	.
+.	24ccn	.
+.	(24ddJJ	.
+=	=	=
+8F#] 8A] 8c] 8d]	24ee-X^LL)	.
+.	24b-	.
+.	(24ggJJ	.
+*clefG2	*	*
+4G' 4B- 4e-X 4g	24bb-LL)	.
+.	24dd	.
+.	(24eenJJ	.
+.	24ffni^LL)	.
+.	24bn	.
+.	(24dddJJ	.
+8G#X' 8Bn 8d 8f	24fff^LL)	.
+.	24ff	.
+.	24bbJJ_	.
+=	=	=
+*^	*	*
+8r	4ryy	24ccc#X^LL	[ <
+.	.	24ee	.
+.	.	24eeeJJ	.
+8A 8c#X 8a	.	24aaa^LL	f
+.	.	24aa	.
+.	.	24dddJJ	.
+8d 8f 8a 8dd	8ryy	8dddd	[ sf f
+=||	=||	=||	=||
+8r	8ryy	24r	.
+.	.	24ffLL	ff
+.	.	(24aaJJ	.
+=	=	=	=
+8r	8r	24bb-LL)	.
+.	.	24ff	.
+.	.	(24dddJJ	.
+8aL	4d	24fffLL)	<
+.	.	24ff	.
+.	.	(24aaJJ	.
+8b-	.	24bb-LL)	[ sf sf
+.	.	24ee	>
+.	.	(24gg#XJJ	.
+8aJ	8cni	24aaLL)	]
+.	.	24ff	.
+.	.	(24aaJJ	.
+=	=	=	=
+8r	8r	24bb-LL)	.
+.	.	24ff	.
+.	.	(24dddJJ	.
+8aL	4d	24fffLL)	<
+.	.	24ff	.
+.	.	(24aaJJ	.
+8b-	.	24bb-LL)	[ sf
+.	.	24ee	>
+.	.	(24gg#XJJ	.
+[8aJ	8c	24aaLL)	]
+.	.	24ee	.
+.	.	[24aaJJ	.
+=	=	=	=
+8a]	4B-Xi	24dddLL	.
+.	.	24dd	.
+.	.	24ggniJJ	.
+4g^	.	24aaLL]	.
+.	.	24dd	sf
+.	.	24ggJJ	.
+.	4A	24cccLL	.
+.	.	24cc	.
+.	.	24ffJJ	.
+[8f^	.	24ggLL	sf
+.	.	24cc	.
+.	.	24ffJJ	.
+=	=	=	=
+8f]	4G	24bb-LL	.
+.	.	24b-	.
+.	.	24eeJJ	.
+4e^	.	24ffLL	sf
+.	.	24b-	.
+.	.	24eeJJ	.
+.	4F	24aaLL	.
+.	.	24a	.
+.	.	24ddJJ	.
+8d^	.	24eeLL	sf
+.	.	24a	.
+.	.	(24ddJJ	.
+=	=	=	=
+8r	2ryy	24ee-XLL)	.
+.	.	24b-	.
+.	.	(24ggJJ	.
+8GL 8B- 8e-X	.	24bb-LL)	<
+.	.	24b-	.
+.	.	(24ddJJ	.
+8A-X 8B- 8d 8g	.	24ggLL)	[ sf sf
+.	.	24b-	>
+.	.	(24ddJJ	.
+8GJ 8B- 8e-	.	24ee-LL)	.
+.	.	24b-	]
+.	.	[24ddJJ	.
+*v	*v	*	*
+=	=	=
+8r	24ee-XLL	.
+.	24b-	.
+.	(24ggJJ	.
+8GL 8B- 8e-X	24bb-LL)	<
+.	24b-	.
+.	(24ddJJ]	.
+8A-X 8B- 8d 8g	24ggLL)	[ sf sf
+.	24b-	>
+.	(24ddJJ	.
+8GJ 8B- 8e-	24ee-LL)	]
+.	24cc-X	.
+.	24ee-JJ	.
+=	=	=
+8G-X' 8g-X	24gg-XLL	sf
+.	24g-]	.
+.	24cc-XJJ	.
+*clefF4	*	*
+4E-X	24ee-XLL	sf
+.	24e-X	.
+.	24g-XJJ	.
+.	24cc-XiLL	>
+.	24d-X	.
+.	24gnJJ	.
+(8En	24b-LL	.
+.	24c^	.
+.	24e-XiJJ	.
+=	=	=
+8F#XL	24aniLL	]
+.	24B-	<
+.	24dniJJ	.
+8G	24gniLL	.
+.	24Bn	.
+.	24dJJ	.
+8G#X	24fniLL	.
+.	24A	.
+.	24c#XJJ	.
+8AJ)	24eLL	.
+.	24Gni	[
+.	24AJJ	.
+=	=	=
+8r	24B-XiLL	f
+.	24E	.
+.	(24c#XJJ	.
+4AAA' 4AA	24eLL)	.
+.	24G	.
+.	(24AJJ	.
+.	24B-LL)	.
+.	24F	.
+.	(24dJJ	.
+[8DD' [8D	24fLL)	.
+.	24A	.
+.	(24B#XJJ	.
+=	=	=
+8DD] 8D]	24c#XLL)	.
+.	24G	<
+.	(24eJJ	.
+4EE 4E	24gLL)	.
+.	24B-Xi	.
+.	(24dJJ	.
+.	24e-XLL)	.
+.	24A	.
+.	(24aJJ	.
+[8FF#X [8F#X	24ccniLL)	.
+.	24cn	.
+.	(24dJJ	.
+=	=	=
+8FF#] 8F#]	24e-XLL)	.
+.	24B-	.
+.	(24gJJ	.
+4GG 4G	24b-LL)	.
+.	24d	.
+.	(24enJJ	.
+.	24fniLL)	.
+.	24Bn	.
+.	(24bnJJ	.
+[8GG#X [8G#X	24ddLL)	.
+.	24f	.
+.	24gniJJ	.
+=	=	=
+*^	*	*
+*	*^	*	*
+8GG#] 8G#]	8ryy	8ryy	24g#XLL	[ <
+.	.	.	24d	.
+.	.	.	(24ddJJ	.
+4.A	4AA	4.A\	24ffLL)	.
+.	.	.	24f	.
+.	.	.	(24g#JJ	.
+.	.	.	24aLL)	.
+.	.	.	24e	.
+.	.	.	(24cc#XJJ	.
+.	8c#X	.	24eeLL)	.
+.	.	.	24gn	[
+.	.	.	(24aJJ	.
+=	=	=	=	=
+.	8qAA\	.	.	ff
+8AL	4A^	2ryy	24b-^LL)	.
+.	.	.	24e	.
+.	.	.	(24cc#XJJ	.
+8c#XJ	.	.	24ee^LL)	.
+.	.	.	24g	.
+.	.	.	(24aJJ	.
+.	8qD\	.	.	.
+8dL	4d^	.	24b-^LL)	.
+.	.	.	24f	.
+.	.	.	(24ddJJ	.
+8fJ	.	.	24ff^LL)	.
+.	.	.	24a	.
+.	.	.	[24b#XJJ	.
+*	*v	*v	*	*
+=	=	=	=
+.	8qE\	.	.
+8eL	4e^	24cc#X^LL	.
+.	.	24g	<
+.	.	(24eeJJ	.
+8gJ	.	24gg^LL)	.
+.	.	24b-Xi	.
+.	.	(24ddJJ	.
+.	8qF#X\	.	.
+8f#XL	4f#y^	24ee-X^LL)	.
+.	.	24a	.
+.	.	(24aaJJ	.
+8aJ	.	24cccni^LL)	.
+.	.	24ccnX]	.
+.	.	(24ddJJ	.
+=	=	=	=
+.	8qG\	.	.
+8gL	4g^	24ee-X^LL)	.
+.	.	24b-	.
+.	.	(24ggJJ	.
+8b-J	.	24bb-^LL)	.
+.	.	24dd	.
+.	.	(24eenJJ	.
+.	8qG#X\	.	.
+8g#XL	4g#y^	24ff^LL)	.
+.	.	24bn	.
+.	.	(24dddJJ	.
+8bnJ	.	24fff^LL)	.
+.	.	24ff	.
+.	.	(24bbJJ]	.
+=	=	=	=
+8AL 8a	4ryy	24ccc#X^LL)	.
+.	.	24ee	.
+.	.	(24eeeJJ	.
+8eJ 8g 8a 8cc#X	.	24aaa^LL)	f
+.	.	24aa	.
+.	.	(24dddJJ	.
+8d; 8f 8a 8dd	8ryy	8dddd;)	[ sf f
+*v	*v	*	*
+==	==	==
+*-	*-	*-
+!!!system-decoration: {(s1,s2)}
+!!!RDF**kern: N = linked
+!!!RDF**kern: i = editorial accidental

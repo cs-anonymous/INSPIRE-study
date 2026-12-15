@@ -1,0 +1,544 @@
+{
+  "methods": [
+    "Human",
+    "ScorePerformer",
+    "VirtuosoNet",
+    "PianoTransformer",
+    "PianoFlow",
+    "INSPIRE"
+  ],
+  "works": [
+    {
+      "id": "PC50-01",
+      "corpus": "PC50",
+      "rank": 1,
+      "title": "Chopin · Fantaisie-Impromptu",
+      "excerpt": "开头段",
+      "humanSeconds": [
+        4,
+        26
+      ],
+      "measureStart": null,
+      "measureEndExclusive": null,
+      "scorePath": "PC50/01/score.krn",
+      "scoreStartBeat": 8.22145,
+      "scoreEndBeat": 63.544024,
+      "clips": {
+        "Human": {
+          "id": "dd812b3d4a97",
+          "audio": "case-study/clips/PC50-01/dd812b3d4a97.mp3",
+          "start": 4.0,
+          "duration": 22.0,
+          "scoreStartBeat": 8.22145,
+          "scoreEndBeat": 63.544024
+        },
+        "ScorePerformer": {
+          "id": "76d4c3aa6058",
+          "audio": "case-study/clips/PC50-01/76d4c3aa6058.mp3",
+          "start": 5.31491,
+          "duration": 21.72974,
+          "scoreStartBeat": 8.22145,
+          "scoreEndBeat": 63.544024
+        },
+        "VirtuosoNet": {
+          "id": "1239340b3d1a",
+          "audio": "case-study/clips/PC50-01/1239340b3d1a.mp3",
+          "start": 4.142103,
+          "duration": 23.00749,
+          "scoreStartBeat": 8.22145,
+          "scoreEndBeat": 63.544024
+        },
+        "PianoTransformer": {
+          "id": "28ee431b7fe6",
+          "audio": "case-study/clips/PC50-01/28ee431b7fe6.mp3",
+          "start": 4.195788,
+          "duration": 22.389555,
+          "scoreStartBeat": 8.22145,
+          "scoreEndBeat": 63.544024
+        },
+        "PianoFlow": {
+          "id": "dbc0e07dbb56",
+          "audio": "case-study/clips/PC50-01/dbc0e07dbb56.mp3",
+          "start": 4.50324,
+          "duration": 22.618182,
+          "scoreStartBeat": 8.22145,
+          "scoreEndBeat": 63.544024
+        },
+        "INSPIRE": {
+          "id": "61c6cc2b86f8",
+          "audio": "case-study/clips/PC50-01/61c6cc2b86f8.mp3",
+          "start": 3.131675,
+          "duration": 19.591135,
+          "scoreStartBeat": 8.22145,
+          "scoreEndBeat": 63.544024
+        }
+      }
+    },
+    {
+      "id": "PC50-02",
+      "corpus": "PC50",
+      "rank": 2,
+      "title": "Liszt · Liebesträume No. 3",
+      "excerpt": "Human 1:47–2:11 段",
+      "humanSeconds": [
+        107,
+        131
+      ],
+      "measureStart": null,
+      "measureEndExclusive": null,
+      "scorePath": "PC50/02/score.krn",
+      "scoreStartBeat": 251.495188,
+      "scoreEndBeat": 337.055557,
+      "clips": {
+        "Human": {
+          "id": "38fdaf1c7255",
+          "audio": "case-study/clips/PC50-02/38fdaf1c7255.mp3",
+          "start": 107.0,
+          "duration": 24.0,
+          "scoreStartBeat": 251.495188,
+          "scoreEndBeat": 337.055557
+        },
+        "ScorePerformer": {
+          "id": "cc5016dcf8f4",
+          "audio": "case-study/clips/PC50-02/cc5016dcf8f4.mp3",
+          "start": 94.362738,
+          "duration": 30.752733,
+          "scoreStartBeat": 251.495188,
+          "scoreEndBeat": 337.055557
+        },
+        "VirtuosoNet": {
+          "id": "0d5b7200cc7a",
+          "audio": "case-study/clips/PC50-02/0d5b7200cc7a.mp3",
+          "start": 135.301058,
+          "duration": 37.443387,
+          "scoreStartBeat": 251.495188,
+          "scoreEndBeat": 337.055557
+        },
+        "PianoTransformer": {
+          "id": "adcbae463e01",
+          "audio": "case-study/clips/PC50-02/adcbae463e01.mp3",
+          "start": 77.152411,
+          "duration": 33.721684,
+          "scoreStartBeat": 251.495188,
+          "scoreEndBeat": 337.055557
+        },
+        "PianoFlow": {
+          "id": "2043f8ecb499",
+          "audio": "case-study/clips/PC50-02/2043f8ecb499.mp3",
+          "start": 173.868301,
+          "duration": 62.493621,
+          "scoreStartBeat": 251.495188,
+          "scoreEndBeat": 337.055557
+        },
+        "INSPIRE": {
+          "id": "7e5177940fb3",
+          "audio": "case-study/clips/PC50-02/7e5177940fb3.mp3",
+          "start": 100.933339,
+          "duration": 32.663994,
+          "scoreStartBeat": 251.495188,
+          "scoreEndBeat": 337.055557
+        }
+      }
+    },
+    {
+      "id": "PC50-14-var6-var7",
+      "corpus": "PC50",
+      "rank": 14,
+      "title": "Mozart · Twelve Variations in C, K. 265",
+      "excerpt": "Variation 6 + Variation 7 开始",
+      "humanSeconds": [
+        134.065,
+        165.915
+      ],
+      "measureStart": 147,
+      "measureEndExclusive": 183,
+      "scorePath": "PC50/14/score.krn",
+      "scoreStartBeat": 292,
+      "scoreEndBeat": 364,
+      "clips": {
+        "Human": {
+          "id": "bf4607e99d06",
+          "audio": "case-study/clips/PC50-14-var6-var7/bf4607e99d06.mp3",
+          "start": 134.064583,
+          "duration": 31.85,
+          "scoreStartBeat": 292.0,
+          "scoreEndBeat": 364.0
+        },
+        "ScorePerformer": {
+          "id": "e710f0944953",
+          "audio": "case-study/clips/PC50-14-var6-var7/e710f0944953.mp3",
+          "start": 127.329,
+          "duration": 30.345,
+          "scoreStartBeat": 292.0,
+          "scoreEndBeat": 364.0
+        },
+        "VirtuosoNet": {
+          "id": "8c0618327b3e",
+          "audio": "case-study/clips/PC50-14-var6-var7/8c0618327b3e.mp3",
+          "start": 82.090909,
+          "duration": 17.449242,
+          "scoreStartBeat": 292.0,
+          "scoreEndBeat": 364.0
+        },
+        "PianoTransformer": {
+          "id": "825c3a8f9b38",
+          "audio": "case-study/clips/PC50-14-var6-var7/825c3a8f9b38.mp3",
+          "start": 130.967933,
+          "duration": 34.414946,
+          "scoreStartBeat": 292.0,
+          "scoreEndBeat": 364.0
+        },
+        "PianoFlow": {
+          "id": "992777eddcf3",
+          "audio": "case-study/clips/PC50-14-var6-var7/992777eddcf3.mp3",
+          "start": 126.545312,
+          "duration": 33.110938,
+          "scoreStartBeat": 292.0,
+          "scoreEndBeat": 364.0
+        },
+        "INSPIRE": {
+          "id": "bd7b25af4469",
+          "audio": "case-study/clips/PC50-14-var6-var7/bd7b25af4469.mp3",
+          "start": 142.841,
+          "duration": 35.312,
+          "scoreStartBeat": 292.0,
+          "scoreEndBeat": 364.0
+        }
+      }
+    },
+    {
+      "id": "PC50-24",
+      "corpus": "PC50",
+      "rank": 24,
+      "title": "Rimsky-Korsakov · Flight of the Bumblebee",
+      "excerpt": "第 15–49 小节段",
+      "scoreBeats": [
+        28,
+        100
+      ],
+      "measures": [
+        15,
+        50
+      ],
+      "measureStart": 15,
+      "measureEndExclusive": 50,
+      "scorePath": "PC50/24/score.krn",
+      "scoreStartBeat": 28,
+      "scoreEndBeat": 100,
+      "clips": {
+        "Human": {
+          "id": "2c1e9d83c2c7",
+          "audio": "case-study/clips/PC50-24/2c1e9d83c2c7.mp3",
+          "start": 7.886979,
+          "duration": 24.021354,
+          "scoreStartBeat": 28.0,
+          "scoreEndBeat": 100.0
+        },
+        "ScorePerformer": {
+          "id": "3f3e4314c411",
+          "audio": "case-study/clips/PC50-24/3f3e4314c411.mp3",
+          "start": 9.324455,
+          "duration": 21.901444,
+          "scoreStartBeat": 28.0,
+          "scoreEndBeat": 100.0
+        },
+        "VirtuosoNet": {
+          "id": "5ef756272dc1",
+          "audio": "case-study/clips/PC50-24/5ef756272dc1.mp3",
+          "start": 9.554545,
+          "duration": 23.784091,
+          "scoreStartBeat": 28.0,
+          "scoreEndBeat": 100.0
+        },
+        "PianoTransformer": {
+          "id": "76abe39ffa32",
+          "audio": "case-study/clips/PC50-24/76abe39ffa32.mp3",
+          "start": 9.167956,
+          "duration": 22.905696,
+          "scoreStartBeat": 28.0,
+          "scoreEndBeat": 100.0
+        },
+        "PianoFlow": {
+          "id": "eeb029370701",
+          "audio": "case-study/clips/PC50-24/eeb029370701.mp3",
+          "start": 16.402604,
+          "duration": 39.284896,
+          "scoreStartBeat": 28.0,
+          "scoreEndBeat": 100.0
+        },
+        "INSPIRE": {
+          "id": "37892ff93a72",
+          "audio": "case-study/clips/PC50-24/37892ff93a72.mp3",
+          "start": 7.778,
+          "duration": 20.672,
+          "scoreStartBeat": 28.0,
+          "scoreEndBeat": 100.0
+        }
+      }
+    },
+    {
+      "id": "PC50-50",
+      "corpus": "PC50",
+      "rank": 50,
+      "title": "Lyadov · Prelude in F major",
+      "excerpt": "第 8–15 小节段",
+      "scoreBeats": [
+        19,
+        46
+      ],
+      "measures": [
+        8,
+        16
+      ],
+      "measureStart": 8,
+      "measureEndExclusive": 16,
+      "scorePath": "PC50/50/score.krn",
+      "scoreStartBeat": 19,
+      "scoreEndBeat": 46,
+      "clips": {
+        "Human": {
+          "id": "73b20928b052",
+          "audio": "case-study/clips/PC50-50/73b20928b052.mp3",
+          "start": 24.259896,
+          "duration": 24.100521,
+          "scoreStartBeat": 19.0,
+          "scoreEndBeat": 46.0
+        },
+        "ScorePerformer": {
+          "id": "4ab434dc21e5",
+          "audio": "case-study/clips/PC50-50/4ab434dc21e5.mp3",
+          "start": 19.480945,
+          "duration": 24.268463,
+          "scoreStartBeat": 19.0,
+          "scoreEndBeat": 46.0
+        },
+        "VirtuosoNet": {
+          "id": "d85d6d27b580",
+          "audio": "case-study/clips/PC50-50/d85d6d27b580.mp3",
+          "start": 9.653409,
+          "duration": 12.921591,
+          "scoreStartBeat": 19.0,
+          "scoreEndBeat": 46.0
+        },
+        "PianoTransformer": {
+          "id": "4f7d93a13317",
+          "audio": "case-study/clips/PC50-50/4f7d93a13317.mp3",
+          "start": 20.152903,
+          "duration": 29.999903,
+          "scoreStartBeat": 19.0,
+          "scoreEndBeat": 46.0
+        },
+        "PianoFlow": {
+          "id": "7b8c6b0f4f53",
+          "audio": "case-study/clips/PC50-50/7b8c6b0f4f53.mp3",
+          "start": 19.473958,
+          "duration": 27.233334,
+          "scoreStartBeat": 19.0,
+          "scoreEndBeat": 46.0
+        },
+        "INSPIRE": {
+          "id": "e2bcc8f17fad",
+          "audio": "case-study/clips/PC50-50/e2bcc8f17fad.mp3",
+          "start": 18.01,
+          "duration": 29.14,
+          "scoreStartBeat": 19.0,
+          "scoreEndBeat": 46.0
+        }
+      }
+    },
+    {
+      "id": "ASAP23-02",
+      "corpus": "ASAP23",
+      "rank": 2,
+      "title": "Johann Sebastian Bach · Fugue, BWV 864",
+      "excerpt": "第 31–38 小节段",
+      "measureStart": 31,
+      "measureEndExclusive": 39,
+      "scorePath": "ASAP23/02/score.krn",
+      "scoreStartBeat": 135,
+      "scoreEndBeat": 175.5,
+      "clips": {
+        "Human": {
+          "id": "53c48d1d73a3",
+          "audio": "case-study/clips/ASAP23-02/53c48d1d73a3.mp3",
+          "start": 77.113541,
+          "duration": 23.889584,
+          "scoreStartBeat": 135.0,
+          "scoreEndBeat": 175.5
+        },
+        "ScorePerformer": {
+          "id": "ce9ebf0f4876",
+          "audio": "case-study/clips/ASAP23-02/ce9ebf0f4876.mp3",
+          "start": 61.017243,
+          "duration": 16.989958,
+          "scoreStartBeat": 135.0,
+          "scoreEndBeat": 175.5
+        },
+        "VirtuosoNet": {
+          "id": "97483eb56f44",
+          "audio": "case-study/clips/ASAP23-02/97483eb56f44.mp3",
+          "start": 38.853409,
+          "duration": 10.026136,
+          "scoreStartBeat": 135.0,
+          "scoreEndBeat": 175.5
+        },
+        "PianoTransformer": {
+          "id": "89bc0f22b961",
+          "audio": "case-study/clips/ASAP23-02/89bc0f22b961.mp3",
+          "start": 100.104163,
+          "duration": 30.390695,
+          "scoreStartBeat": 135.0,
+          "scoreEndBeat": 175.5
+        },
+        "PianoFlow": {
+          "id": "7a3c9bd32128",
+          "audio": "case-study/clips/ASAP23-02/7a3c9bd32128.mp3",
+          "start": 53.256771,
+          "duration": 16.721354,
+          "scoreStartBeat": 135.0,
+          "scoreEndBeat": 175.5
+        },
+        "INSPIRE": {
+          "id": "8af1f8e01e33",
+          "audio": "case-study/clips/ASAP23-02/8af1f8e01e33.mp3",
+          "start": 67.695,
+          "duration": 19.839,
+          "scoreStartBeat": 135.0,
+          "scoreEndBeat": 175.5
+        }
+      }
+    },
+    {
+      "id": "ASAP23-06",
+      "corpus": "ASAP23",
+      "rank": 6,
+      "title": "Beethoven · Piano Sonata No. 2, movement I",
+      "excerpt": "第 69–91 小节段",
+      "scoreBeats": [
+        134.5,
+        182.5
+      ],
+      "measures": [
+        69,
+        92
+      ],
+      "measureStart": 69,
+      "measureEndExclusive": 92,
+      "scorePath": "ASAP23/06/score.krn",
+      "scoreStartBeat": 134.5,
+      "scoreEndBeat": 182.5,
+      "clips": {
+        "Human": {
+          "id": "851806d18555",
+          "audio": "case-study/clips/ASAP23-06/851806d18555.mp3",
+          "start": 64.704796,
+          "duration": 24.002381,
+          "scoreStartBeat": 134.5,
+          "scoreEndBeat": 182.5
+        },
+        "ScorePerformer": {
+          "id": "5f1cc8d47fb4",
+          "audio": "case-study/clips/ASAP23-06/5f1cc8d47fb4.mp3",
+          "start": 61.034,
+          "duration": 20.9475,
+          "scoreStartBeat": 134.5,
+          "scoreEndBeat": 182.5
+        },
+        "VirtuosoNet": {
+          "id": "a617632a9958",
+          "audio": "case-study/clips/ASAP23-06/a617632a9958.mp3",
+          "start": 55.537878,
+          "duration": 19.040531,
+          "scoreStartBeat": 134.5,
+          "scoreEndBeat": 182.5
+        },
+        "PianoTransformer": {
+          "id": "490b30dad414",
+          "audio": "case-study/clips/ASAP23-06/490b30dad414.mp3",
+          "start": 62.052748,
+          "duration": 23.536842,
+          "scoreStartBeat": 134.5,
+          "scoreEndBeat": 182.5
+        },
+        "PianoFlow": {
+          "id": "fd5665e48fa9",
+          "audio": "case-study/clips/ASAP23-06/fd5665e48fa9.mp3",
+          "start": 88.20625,
+          "duration": 30.619792,
+          "scoreStartBeat": 134.5,
+          "scoreEndBeat": 182.5
+        },
+        "INSPIRE": {
+          "id": "5080d4826e60",
+          "audio": "case-study/clips/ASAP23-06/5080d4826e60.mp3",
+          "start": 60.342,
+          "duration": 22.236,
+          "scoreStartBeat": 134.5,
+          "scoreEndBeat": 182.5
+        }
+      }
+    },
+    {
+      "id": "ASAP23-22",
+      "corpus": "ASAP23",
+      "rank": 22,
+      "title": "Maurice Ravel · Miroirs, No. 3, Une barque sur l’océan",
+      "excerpt": "第 29–38 小节段",
+      "measureStart": 29,
+      "measureEndExclusive": 39,
+      "scorePath": "ASAP23/22/score.krn",
+      "scoreStartBeat": 59,
+      "scoreEndBeat": 93.525,
+      "clips": {
+        "Human": {
+          "id": "d183857288f1",
+          "audio": "case-study/clips/ASAP23-22/d183857288f1.mp3",
+          "start": 80.58352,
+          "duration": 28.148644,
+          "scoreStartBeat": 59.0,
+          "scoreEndBeat": 93.525
+        },
+        "ScorePerformer": {
+          "id": "295df04a7f8a",
+          "audio": "case-study/clips/ASAP23-22/295df04a7f8a.mp3",
+          "start": 52.562762,
+          "duration": 26.064733,
+          "scoreStartBeat": 59.0,
+          "scoreEndBeat": 93.525
+        },
+        "VirtuosoNet": {
+          "id": "7df720829c14",
+          "audio": "case-study/clips/ASAP23-22/7df720829c14.mp3",
+          "start": 18.836364,
+          "duration": 10.654166,
+          "scoreStartBeat": 59.0,
+          "scoreEndBeat": 93.525
+        },
+        "PianoTransformer": {
+          "id": "545159c88b94",
+          "audio": "case-study/clips/ASAP23-22/545159c88b94.mp3",
+          "start": 82.856002,
+          "duration": 36.832005,
+          "scoreStartBeat": 59.0,
+          "scoreEndBeat": 93.525
+        },
+        "PianoFlow": {
+          "id": "f759778bcf3e",
+          "audio": "case-study/clips/ASAP23-22/f759778bcf3e.mp3",
+          "start": 78.255208,
+          "duration": 34.601024,
+          "scoreStartBeat": 59.0,
+          "scoreEndBeat": 93.525
+        },
+        "INSPIRE": {
+          "id": "7860e6afc6db",
+          "audio": "case-study/clips/ASAP23-22/7860e6afc6db.mp3",
+          "start": 99.117,
+          "duration": 53.627464,
+          "scoreStartBeat": 59.0,
+          "scoreEndBeat": 93.525
+        }
+      }
+    }
+  ]
+}
