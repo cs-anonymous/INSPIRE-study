@@ -1,0 +1,64 @@
+{
+  "works": [
+    {
+      "id": "chopin_scherzo_no2",
+      "title": "Chopin · Scherzo No. 2, Op. 31",
+      "audio": [
+        {
+          "label": "Audio A",
+          "path": "case-study/listening-examples/chopin_scherzo_no2/score.mp3",
+          "rhythmRating": 2,
+          "expressionRating": 2,
+          "reason": "力度和速度变化少，节奏规整，听感较机械。"
+        },
+        {
+          "label": "Audio B",
+          "path": "case-study/listening-examples/chopin_scherzo_no2/human-expression.mp3",
+          "rhythmRating": 3,
+          "expressionRating": 5,
+          "reason": "力度层次和乐句呼吸鲜明，节奏弹性也较大。"
+        },
+        {
+          "label": "Audio C",
+          "path": "case-study/listening-examples/chopin_scherzo_no2/human-rhythm.mp3",
+          "rhythmRating": 4,
+          "expressionRating": 3,
+          "reason": "音符间隔较稳定，同时保留适度的力度与乐句变化。"
+        }
+      ],
+      "scorePath": "case-study/listening-examples/chopin_scherzo_no2/score.krn",
+      "scoreStartBeat": 0.0,
+      "scoreEndBeat": 196.5
+    },
+    {
+      "id": "glinka_the_lark",
+      "title": "Glinka · The Lark",
+      "audio": [
+        {
+          "label": "Audio A",
+          "path": "case-study/listening-examples/glinka_the_lark/score.mp3",
+          "rhythmRating": 2,
+          "expressionRating": 2,
+          "reason": "力度和速度较为恒定，旋律线条的起伏感较弱。"
+        },
+        {
+          "label": "Audio B",
+          "path": "case-study/listening-examples/glinka_the_lark/human-expression.mp3",
+          "rhythmRating": 3,
+          "expressionRating": 5,
+          "reason": "rubato、踏板与力度塑造出明显的旋律呼吸感。"
+        },
+        {
+          "label": "Audio C",
+          "path": "case-study/listening-examples/glinka_the_lark/human-rhythm.mp3",
+          "rhythmRating": 4,
+          "expressionRating": 3,
+          "reason": "节奏脉冲较稳，仍有一定的旋律塑形和动态变化。"
+        }
+      ],
+      "scorePath": "case-study/listening-examples/glinka_the_lark/score.krn",
+      "scoreStartBeat": 0.0,
+      "scoreEndBeat": 68.0
+    }
+  ]
+}

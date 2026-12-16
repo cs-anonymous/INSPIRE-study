@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f3ee">
+  <link rel="icon" href="assets/inspire-mark.svg?v=2" sizes="any">
   <title>INSPIRE · 案例评分</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,20 +14,62 @@
 </head>
 <body class="study-body">
   <header class="topbar study-topbar">
-    <div class="brand"><span class="brand-mark">I</span><div><strong>INSPIRE</strong><span>案例评分 · Listening study</span></div></div>
-    <nav class="study-nav"><a href="test.html">完整对比</a><a href="case-study.html" aria-current="page">案例评分</a><a href="results.html">评估结果</a></nav>
+    <div class="study-header-left">
+      <div class="brand"><img class="brand-mark" src="assets/inspire-mark.svg?v=2" alt=""><strong>INSPIRE</strong></div>
+      <nav class="study-nav"><a href="test.html">完整对比</a><a href="case-study.html" aria-current="page">案例评分</a><a href="results.html">评估结果</a></nav>
+    </div>
   </header>
   <main class="study-main">
     <p class="save-error page-save-error" id="start-error" role="alert" hidden></p>
-    <div class="rating-layout" id="rating-layout">
+    <section class="study-intro" id="study-intro">
+      <p class="study-kicker">INSPIRE LISTENING STUDY</p>
+      <h1>演奏听感评价</h1>
+      <p>本实验共有 8 道正式评价题，每题对应一首作品的一个谱面片段。每题下方有 6 段匿名演奏音频。请先浏览该题谱面，再依次试听六段音频，并为每段分别评节奏自然度和表现力，各选 1–5 星。请完成当前题的全部 12 项评分后点击“下一题”，系统届时才会提交本题的六段评分。</p>
+      <p>每段音频约 20–40 秒，整个实验预计约 25 分钟。</p>
+      <p>音频标签是随机顺序的匿名编号。请依据个人听感评分，没有标准答案；问卷使用随机参与编号，不收集姓名。前七题点击“下一题”时提交当前题，第八题点击“保存并结束评估”时提交最后一题。</p>
+      <div class="rating-definitions">
+        <p><strong>节奏自然度</strong>：音符和乐句的快慢变化是否连贯、自然，是否有合适的速度弹性。</p>
+        <p><strong>表现力</strong>：力度、乐句呼吸、时值和踏板变化是否能塑造音乐情绪与层次。</p>
+        <p><strong>星级范围</strong>：1 星表示很不自然或缺少表现变化，3 星表示整体可以但仍有明显不足，5 星表示自然流畅且富有表现力。</p>
+      </div>
+      <label class="experience-field" for="piano-experience">你是否熟悉钢琴演奏？
+        <select id="piano-experience" required>
+          <option value="" selected disabled>请选择</option>
+          <option value="substantial">熟悉，弹奏或系统学习过钢琴</option>
+          <option value="some">有一些接触，但不熟悉</option>
+          <option value="none">不熟悉，没有或很少接触</option>
+        </select>
+      </label>
+      <p class="save-error" id="intro-error" role="alert" hidden>请选择一项后继续。</p>
+      <div class="examples-footer"><button class="primary-button" id="begin-examples" type="button">开始试听示例</button></div>
+    </section>
+    <section class="rating-layout example-layout" id="listening-examples" hidden>
+      <section class="case-content example-content">
+        <section class="case-score-panel">
+          <div class="case-panel-heading"><div><p class="study-kicker">评分示例</p><h2 id="example-title">Chopin · Scherzo No. 2, Op. 31</h2></div><div class="score-heading-tools"><span id="example-progress"></span></div></div>
+          <div class="case-score-stage example-score-stage" id="example-score-stage"><div class="case-score-placeholder">谱面加载中…</div></div>
+        </section>
+        <section class="recordings-panel">
+          <div class="recordings-heading"><h2>演奏试听与评分示例</h2><span>先听音频，再参考示范评分</span></div>
+          <div class="recording-matrix example-matrix" id="examples-list"></div>
+        </section>
+        <div class="case-navigation">
+          <button class="secondary-button" id="previous-example" type="button">← 上一个示例</button>
+          <button class="primary-button" id="begin-formal" type="button">进入正式评价 →</button>
+          <button class="primary-button" id="next-example" type="button">下一个示例 →</button>
+        </div>
+      </section>
+    </section>
+    <div class="rating-layout" id="rating-layout" hidden>
       <section class="case-content">
         <section class="case-score-panel">
           <div class="case-panel-heading"><div><p class="study-kicker" id="score-corpus"></p><h2 id="score-title">案例评分</h2></div><div class="score-heading-tools"><span id="work-progress"></span><span id="score-measures"></span><a id="full-score-link" href="test.html" target="_blank" rel="noopener">完整乐谱 ↗</a></div></div>
           <div class="case-score-stage" id="case-score-stage"><div class="case-score-placeholder">谱面加载中…</div></div>
         </section>
         <section class="recordings-panel">
-          <div class="recordings-heading"><h2>演奏试听与评分</h2><span>每段先听满 10 秒，再为两个维度各选 1–5 星</span></div>
+          <div class="recordings-heading"><h2>演奏试听与评分</h2><span>试听后，为两个维度各选 1–5 星</span></div>
           <div class="recording-matrix" id="recording-list"></div>
+          <p class="save-error question-error" id="question-error" role="alert" hidden></p>
         </section>
         <div class="case-navigation">
           <button class="secondary-button" id="previous-work" type="button">← 上一个</button>

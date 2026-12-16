@@ -1,7 +1,5 @@
-import createVerovioModule from './vendor/verovio/verovio-module-hum.mjs'
-import { VerovioToolkit } from './vendor/verovio/verovio.mjs'
-import { matchRenderedScoreNotes } from './scoreNoteAlignment.js'
-import { performanceTimeline } from './performanceTimeline.js'
+import { ScoreViewer } from './scoreViewer.js'
+
 
 const METHODS = ['Human', 'Score MIDI', 'ScorePerformer', 'DExter', 'VirtuosoNet', 'PianoTransformer', 'PianoFlow', 'INSPIRE']
 const METHOD_INFO = {
@@ -15,8 +13,8 @@ const METHOD_INFO = {
   INSPIRE: { zh: '本文提出的自回归模型，将 MusicXML 中的多类乐谱表达信息在同点打包后输入模型。它联合预测节奏、力度、时值和踏板，生成与当前乐谱对应的完整演奏。', en: 'Our autoregressive model packs multiple MusicXML expression cues at each score position. It jointly predicts timing, dynamics, duration, and pedal for the selected score.' },
 }
 const I18N = {
-  zh: { brandSubtitle: '乐谱驱动的表现力演奏', methodCount: '8 种方法', trackHeading: '曲目列表', composerWork: '作曲家 / 曲目', duration: '时长', performanceMetrics: '演奏指标', metricDirection: '相关性 ↑ · 误差 ↓', listeningComparison: '演奏试听对比', fullComparison: '全曲对比', works: '首曲目', chooseWork: '请选择曲目', selectWork: '请选择曲目', scoreFollows: '乐谱会跟随所选演奏同步显示。', ready: '准备播放', playing: '播放中', paused: '已暂停', metricHelpTitle: '指标与数据说明', metricHelpButton: '指标说明', metricHelpClose: '关闭', metricFormulaTitle: '计算公式', metricFormula: '<b>Pearson r</b> = Σ((xᵢ − x̄)(yᵢ − ȳ)) / √(Σ(xᵢ − x̄)² · Σ(yᵢ − ȳ)²)。beat tempo r 和 beat velocity r 分别在拍级 tempo、拍级 velocity 序列上计算。<br><b>MAE</b> = (1 / N) Σ |ŷᵢ − yᵢ|。IOI MAE 和 Duration MAE 以毫秒报告，Velocity MAE 使用 MIDI velocity 单位，Pedal MAE 使用踏板控制值单位。每首曲目先对每个生成结果与 human reference 计算指标，再对曲目取平均。方差为 0 或有效配对不足时，Pearson 记为缺失值。', leakageTitle: '结果解释', leakageBody: '<b>PianoFlow</b> 在部分曲目上异常优秀、在另一些曲目上明显较差，这种强烈的曲目间波动提示其结果可能受到训练数据泄露或作品重叠的影响。网页中的现象本身不能单独证明泄露，因此相关结果应谨慎解释。其他外部方法也可能存在不同程度的训练集重叠，当前页面不把它们视为已完成泄露审计。<br><br><b>INSPIRE</b> 完全没有使用 PC50 或 ASAP23 进行训练。这里的两套数据对 INSPIRE 都是未见谱面，因此结果反映未知谱面上的演奏生成与泛化能力。INSPIRE 在曲目之间表现更均衡，没有出现同样明显的极端失效曲目。' },
-  en: { brandSubtitle: 'Score driven expressive performance', methodCount: '8 methods', trackHeading: 'Works', composerWork: 'COMPOSER / WORK', duration: 'DURATION', performanceMetrics: 'Performance metrics', metricDirection: 'Correlation ↑ · Error ↓', listeningComparison: 'Listening comparison', fullComparison: 'Full score comparison', works: 'works', chooseWork: 'Choose a work', selectWork: 'Choose a work', scoreFollows: 'The score follows the selected performance.', ready: 'Ready to play', playing: 'Playing', paused: 'Paused', metricHelpTitle: 'Metrics and data notes', metricHelpButton: 'Metric notes', metricHelpClose: 'Close', metricFormulaTitle: 'Formulas', metricFormula: '<b>Pearson r</b> = Σ((xᵢ − x̄)(yᵢ − ȳ)) / √(Σ(xᵢ − x̄)² · Σ(yᵢ − ȳ)²). Beat tempo r and beat velocity r are computed on the beat level tempo and velocity sequences. <br><b>MAE</b> = (1 / N) Σ |ŷᵢ − yᵢ|. IOI MAE and Duration MAE are reported in milliseconds, Velocity MAE uses MIDI velocity units, and Pedal MAE uses controller value units. Each generated result is compared with the human reference first, then scores are averaged across works. Pearson is missing when either sequence has zero variance or too few valid pairs.', leakageTitle: 'Interpreting the results', leakageBody: '<b>PianoFlow</b> is exceptionally strong on some pieces and substantially weaker on others. This sharp variation across works is consistent with a possible effect from training data leakage or work overlap, although the pattern alone cannot prove leakage. Other external methods may also have different degrees of training overlap, and this page does not treat them as fully audited for leakage.<br><br><b>INSPIRE</b> was trained without PC50 or ASAP23. Both datasets are unseen scores for INSPIRE, so these results measure generation and generalization on unknown scores. INSPIRE is more balanced across works and does not show the same kind of extreme failures.' },
+  zh: { methodCount: '8 种方法', trackHeading: '曲目列表', composerWork: '作曲家 / 曲目', duration: '时长', performanceMetrics: '演奏指标', metricDirection: '相关性 ↑ · 误差 ↓', listeningComparison: '演奏试听对比', fullComparison: '全曲对比', works: '首曲目', chooseWork: '请选择曲目', selectWork: '请选择曲目', scoreFollows: '乐谱会跟随所选演奏同步显示。', ready: '准备播放', playing: '播放中', paused: '已暂停', metricHelpTitle: '指标与数据说明', metricHelpButton: '指标说明', metricHelpClose: '关闭', metricFormulaTitle: '计算公式', metricFormula: '<b>Pearson r</b> = Σ((xᵢ − x̄)(yᵢ − ȳ)) / √(Σ(xᵢ − x̄)² · Σ(yᵢ − ȳ)²)。beat tempo r 和 beat velocity r 分别在拍级 tempo、拍级 velocity 序列上计算。<br><b>MAE</b> = (1 / N) Σ |ŷᵢ − yᵢ|。IOI MAE 和 Duration MAE 以毫秒报告，Velocity MAE 使用 MIDI velocity 单位，Pedal MAE 使用踏板控制值单位。每首曲目先对每个生成结果与 human reference 计算指标，再对曲目取平均。方差为 0 或有效配对不足时，Pearson 记为缺失值。', leakageTitle: '结果解释', leakageBody: '<b>PianoFlow</b> 在部分曲目上异常优秀、在另一些曲目上明显较差，这种强烈的曲目间波动提示其结果可能受到训练数据泄露或作品重叠的影响。网页中的现象本身不能单独证明泄露，因此相关结果应谨慎解释。其他外部方法也可能存在不同程度的训练集重叠，当前页面不把它们视为已完成泄露审计。<br><br><b>INSPIRE</b> 完全没有使用 PC50 或 ASAP23 进行训练。这里的两套数据对 INSPIRE 都是未见谱面，因此结果反映未知谱面上的演奏生成与泛化能力。INSPIRE 在曲目之间表现更均衡，没有出现同样明显的极端失效曲目。' },
+  en: { methodCount: '8 methods', trackHeading: 'Works', composerWork: 'COMPOSER / WORK', duration: 'DURATION', performanceMetrics: 'Performance metrics', metricDirection: 'Correlation ↑ · Error ↓', listeningComparison: 'Listening comparison', fullComparison: 'Full score comparison', works: 'works', chooseWork: 'Choose a work', selectWork: 'Choose a work', scoreFollows: 'The score follows the selected performance.', ready: 'Ready to play', playing: 'Playing', paused: 'Paused', metricHelpTitle: 'Metrics and data notes', metricHelpButton: 'Metric notes', metricHelpClose: 'Close', metricFormulaTitle: 'Formulas', metricFormula: '<b>Pearson r</b> = Σ((xᵢ − x̄)(yᵢ − ȳ)) / √(Σ(xᵢ − x̄)² · Σ(yᵢ − ȳ)²). Beat tempo r and beat velocity r are computed on the beat level tempo and velocity sequences. <br><b>MAE</b> = (1 / N) Σ |ŷᵢ − yᵢ|. IOI MAE and Duration MAE are reported in milliseconds, Velocity MAE uses MIDI velocity units, and Pedal MAE uses controller value units. Each generated result is compared with the human reference first, then scores are averaged across works. Pearson is missing when either sequence has zero variance or too few valid pairs.', leakageTitle: 'Interpreting the results', leakageBody: '<b>PianoFlow</b> is exceptionally strong on some pieces and substantially weaker on others. This sharp variation across works is consistent with a possible effect from training data leakage or work overlap, although the pattern alone cannot prove leakage. Other external methods may also have different degrees of training overlap, and this page does not treat them as fully audited for leakage.<br><br><b>INSPIRE</b> was trained without PC50 or ASAP23. Both datasets are unseen scores for INSPIRE, so these results measure generation and generalization on unknown scores. INSPIRE is more balanced across works and does not show the same kind of extreme failures.' },
 }
 const COLORS = ['#3155D9', '#E4572E', '#009E73', '#C2185B', '#7B2CBF', '#0077B6', '#D99800', '#008577']
 const FIELDS = [
@@ -49,22 +47,13 @@ const metricHelp = {
   close: document.getElementById('metric-help-close'),
 }
 
-let toolkit
-let kernEvents = []
-let renderedScoreNotes = []
-let renderedScoreMillisecondsById = new Map()
-let scoreMatch = null
-let audio = new Audio()
+const scoreViewer = new ScoreViewer(el.scoreStage)
+const audio = new Audio()
 let audioUrl = null
 let playerAbort = null
-let scoreWorkKey = null
 let highlightedId = ''
 let toastTimer
 let scorePageObserver
-let lastFollowSystem = null
-let lastCursorSeconds = null
-let lastCursorMilliseconds = null
-let lastFollowSystemOrder = -1
 
 function toast(message) {
   el.toast.textContent = message
@@ -332,14 +321,9 @@ function stopPlayback() {
   state.activeMethod = null
   state.loading = false
   state.alignment = null
-  lastCursorSeconds = null
-  lastCursorMilliseconds = null
-  lastFollowSystem = null
-  lastFollowSystemOrder = -1
   updatePlayerStatus()
   renderMethodRows()
-  clearScoreHighlight()
-  scorePageObserver?.disconnect()
+  scoreViewer.resetPlayback()
 }
 
 function updatePlayerStatus() {
@@ -394,16 +378,10 @@ async function toggleMethod(method) {
   try {
     const result = await loadMidiAlignment(state.work.midiFiles[method], state.work.alignmentFiles[method], request.signal)
     request.signal.throwIfAborted()
-    scoreMatch ??= matchRenderedScoreNotes(
-      result.alignment.scoreNotes,
-      renderedScoreNotes.map(note => [note.qstamp, note.pitch, note.milliseconds, note.id]),
-    )
-    state.alignment = performanceTimeline(
-      result.alignment,
-      kernEvents,
-      renderedScoreNotes.map(note => [note.qstamp, note.pitch, note.milliseconds, note.id]),
-      scoreMatch,
-    )
+    const timeline = await scoreViewer.timeline(result.alignment)
+    request.signal.throwIfAborted()
+    if (!timeline) throw new Error('The score is unavailable.')
+    state.alignment = timeline
     audioUrl = state.work.audio[method]
     audio.src = audioUrl
     await audio.play()
@@ -511,65 +489,9 @@ function parseMidi(buffer) {
   return { notes, duration: Math.max(timeAt(finalTick), ...notes.map(note => note.end), 0) }
 }
 
-function cursorAt(seconds) {
-  if (!kernEvents.length || !state.alignment) return
-  const position = state.alignment.atPerformanceTime(seconds)
-  if (!position) return
-  if (lastCursorMilliseconds !== null && position.milliseconds < lastCursorMilliseconds) {
-    return
-  }
-  const ids = new Set((position.ids ?? []).filter(id => {
-    const milliseconds = renderedScoreMillisecondsById.get(id)
-    return milliseconds === undefined || lastCursorMilliseconds === null || milliseconds >= lastCursorMilliseconds
-  }))
-  if (lastCursorSeconds !== null && seconds >= lastCursorSeconds) {
-    for (const note of state.alignment.notes) {
-      if (note.start > lastCursorSeconds && note.start <= seconds && note.id
-        && (lastCursorMilliseconds === null || note.milliseconds >= lastCursorMilliseconds)) ids.add(note.id)
-    }
-  }
-  lastCursorSeconds = seconds
-  lastCursorMilliseconds = position.milliseconds
-  updateScoreCursor(ids, position.milliseconds)
-}
-
-function updateScoreCursor(ids, milliseconds) {
-  const next = new Set(ids)
-  const old = el.scoreStage.querySelectorAll('.active-note')
-  old.forEach(note => { if (!next.has(note.id)) note.classList.remove('active-note') })
-  let target = null
-  for (const id of next) {
-    const note = el.scoreStage.querySelector(`#${CSS.escape(id)}`)
-    if (!note) continue
-    note.classList.add('active-note')
-    if (!target) target = note
-  }
-  if (!target) {
-    const last = renderedScoreNotes.reduce((best, note) => Math.abs(note.milliseconds - milliseconds) < Math.abs(best.milliseconds - milliseconds) ? note : best, renderedScoreNotes[0])
-    if (last) target = el.scoreStage.querySelector(`#${CSS.escape(last.id)}`)
-  }
-  if (!target) return
-  const system = target.closest('.system') ?? target.closest('.measure')
-  if (!system) return
-  const systems = [...el.scoreStage.querySelectorAll('.system')]
-  const systemOrder = systems.indexOf(system)
-  if (systemOrder <= lastFollowSystemOrder) return
-  lastFollowSystemOrder = systemOrder
-  lastFollowSystem = system
-  const systemBounds = system.getBoundingClientRect()
-  const stageBounds = el.scoreStage.getBoundingClientRect()
-  const targetTop = systemBounds.top - stageBounds.top + el.scoreStage.scrollTop
-    + systemBounds.height / 2 - el.scoreStage.clientHeight / 2
-  el.scoreStage.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' })
-}
-
-function clearScoreHighlight() {
-  el.scoreStage.querySelectorAll('.active-note').forEach(note => note.classList.remove('active-note'))
-}
-
 function audioTick() {
   if (!state.activeMethod || audio.paused) return
-  cursorAt(audio.currentTime)
+  if (state.alignment && !audio.seeking) scoreViewer.highlight(state.alignment, audio.currentTime)
   const slider = el.methodList.querySelector(`[data-method="${CSS.escape(state.activeMethod)}"] .method-progress`)
   const time = el.methodList.querySelector(`[data-method="${CSS.escape(state.activeMethod)}"] .midi-time`)
   if (slider) slider.value = String(audio.currentTime)
@@ -579,68 +501,23 @@ function audioTick() {
 }
 
 async function loadKern(work) {
-  scoreWorkKey = `${work.corpus}/${work.rank}`
-  scoreMatch = null
-  state.alignment = null
-  kernEvents = []
-  renderedScoreNotes = []
-  renderedScoreMillisecondsById = new Map()
-  lastFollowSystem = null
-  lastFollowSystemOrder = -1
-  lastCursorMilliseconds = null
-  clearScoreHighlight()
+  scorePageObserver?.disconnect()
   el.scoreHeading.textContent = displayTitle(work)
   el.kernDownload.href = work.scorePath
   el.kernDownload.download = `${work.work.split('/').at(-1).replace(/\.mid$/, '')}.krn`
   el.scoreStage.innerHTML = '<div class="loading">Engraving score…</div>'
   el.scorePage.textContent = 'Rendering'
   try {
-    const response = await fetch(work.scorePath)
-    if (!response.ok) throw new Error('Kern score could not be loaded.')
-    const kern = await response.text()
-    if (!toolkit) {
-      const module = await createVerovioModule()
-      toolkit = new VerovioToolkit(module)
-    }
-    if (scoreWorkKey !== `${work.corpus}/${work.rank}`) return
-    const pageWidth = Math.max(700, Math.floor(el.scoreStage.clientWidth / .42))
-    toolkit.setOptions({ breaks: 'auto', pageWidth, pageHeight: 60000, scale: 42, adjustPageHeight: true, justifyVertically: false, header: 'none', footer: 'none', spacingStaff: 12, spacingBraceGroup: 12, spacingSystem: 8, pageMarginTop: 100, pageMarginBottom: 100 })
-    if (!toolkit.loadData(kern)) throw new Error('Verovio could not engrave this Kern score.')
-    const map = toolkit.renderToTimemap({ includeMeasures: true })
-    kernEvents = map
-    for (const event of map) {
-      for (const id of event.on ?? []) {
-        let values = {}
-        try { values = toolkit.getMIDIValuesForElement(id) ?? {} } catch {}
-        let notationId = id
-        try { notationId = toolkit.getNotatedIdForElement(id) || id } catch {}
-        const note = { id: notationId, pitch: Number(values.pitch), qstamp: Number(event.qstamp), milliseconds: Number(event.tstamp) }
-        if (Number.isFinite(note.pitch) && Number.isFinite(note.qstamp) && Number.isFinite(note.milliseconds)) renderedScoreNotes.push(note)
-      }
-    }
-    renderedScoreMillisecondsById = new Map(renderedScoreNotes.map(note => [note.id, note.milliseconds]))
-    const pages = toolkit.getPageCount()
-    const wrapper = document.createElement('div')
-    wrapper.className = 'score-pages'
-    el.scoreStage.replaceChildren(wrapper)
-    for (let page = 1; page <= pages; page++) {
-      if (scoreWorkKey !== `${work.corpus}/${work.rank}`) return
-      const holder = document.createElement('div')
-      holder.className = 'score-page-svg'
-      holder.dataset.page = String(page)
-      holder.innerHTML = toolkit.renderToSVG(page)
-      wrapper.append(holder)
-      if (page % 2 === 0) await new Promise(requestAnimationFrame)
-    }
+    const pages = await scoreViewer.render(work.scorePath)
+    if (!pages || state.work !== work) return
     el.scorePage.textContent = pages > 1 ? `${pages} ${state.language === 'zh' ? '行' : 'systems'}` : ''
     scorePageObserver = new IntersectionObserver(entries => {
       const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0]
       if (visible) el.scorePage.textContent = `${visible.target.dataset.page} / ${pages}`
     }, { root: el.scoreStage, threshold: [.2, .5, .8] })
-    wrapper.querySelectorAll('.score-page-svg').forEach(page => scorePageObserver.observe(page))
-    const firstMeasure = el.scoreStage.querySelector('.measure')
-    if (firstMeasure) firstMeasure.classList.add('active-measure')
+    el.scoreStage.querySelectorAll('.score-page-svg').forEach(page => scorePageObserver.observe(page))
   } catch (error) {
+    if (state.work !== work) return
     el.scoreStage.innerHTML = `<div class="score-empty"><strong>Score unavailable</strong><span>${escapeHTML(error.message)}</span></div>`
     toast(error.message || 'Kern rendering failed.')
   }
@@ -652,7 +529,6 @@ function escapeHTML(value) {
 
 async function selectWork(work) {
   stopPlayback()
-  scoreMatch = null
   state.work = work
   state.alignment = null
   state.corpus = work?.corpus ?? state.corpus
@@ -660,13 +536,13 @@ async function selectWork(work) {
   updatePlayerStatus()
   if (work) await loadKern(work)
   else {
-    scoreWorkKey = null
+    scoreViewer.cancel()
+    scorePageObserver?.disconnect()
     el.scoreHeading.textContent = languageText('selectWork')
     el.kernDownload.href = '#'
     el.kernDownload.removeAttribute('download')
     el.scorePage.textContent = '—'
     emptyScoreMessage()
-    renderedScoreNotes = []
   }
 }
 
@@ -675,8 +551,8 @@ function changeCorpus(corpus) {
   stopPlayback()
   state.corpus = corpus
   state.work = null
-  scoreWorkKey = null
-  scoreMatch = null
+  scoreViewer.cancel()
+  scorePageObserver?.disconnect()
   document.querySelectorAll('.dataset-button').forEach(button => button.classList.toggle('active', button.dataset.dataset === corpus))
   renderAll()
   updatePlayerStatus()
@@ -715,12 +591,10 @@ function init() {
   audio.addEventListener('play', () => { updatePlayerStatus(); renderMethodRows(); requestAnimationFrame(audioTick) })
   audio.addEventListener('durationchange', () => { if (state.work) renderMethodRows() })
   audio.addEventListener('pause', () => { updatePlayerStatus(); if (state.activeMethod) renderMethodRows() })
-  audio.addEventListener('ended', () => { state.activeMethod = null; state.alignment = null; updatePlayerStatus(); renderMethodRows(); clearScoreHighlight() })
-  audio.addEventListener('seeking', () => {
-    lastCursorSeconds = null
-    lastCursorMilliseconds = null
-    lastFollowSystem = null
-    lastFollowSystemOrder = -1
+  audio.addEventListener('ended', () => { state.activeMethod = null; state.alignment = null; updatePlayerStatus(); renderMethodRows(); scoreViewer.resetPlayback() })
+  audio.addEventListener('seeked', () => {
+    scoreViewer.resetPlayback()
+    if (state.alignment) scoreViewer.highlight(state.alignment, audio.currentTime)
   })
   document.addEventListener('keydown', event => {
     if (event.code !== 'Space' || event.target.matches('input,select,textarea,button,a')) return

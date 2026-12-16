@@ -1,0 +1,489 @@
+!!!COM: Music21
+!!!OTL: score.musicxml
+**kern	**kern	**dynam
+*part1	*part1	*part1
+*staff2	*staff1	*
+*I"Piano	*	*
+*I'Pno	*	*
+*clefF4	*clefG2	*
+*k[b-e-a-d-g-]	*k[b-e-a-d-g-]	*
+*M3/4	*M3/4	*
+=1	=1	=1
+*^	*^	*
+*	*^	*	*	*
+!	!	!	!LO:TX:a:Bi:t=con anima	!	!
+2.ryy	8D-	8D-\L	([2.ff	[2.cc-X	.
+.	8ryy	8A-\	.	.	.
+.	2ryy	8d-\	.	.	.
+.	.	8f\	.	.	.
+.	.	8d-\	.	.	.
+.	.	8A-\J	.	.	.
+=	=	=	=	=	=
+2.ryy	8D-	8D-\L	4ff]	2.cc-]	.
+.	8ryy	8c-X\	.	.	.
+.	2ryy	8d-\	4.ee-	.	.
+.	.	8f\	.	.	.
+.	.	8d-\	.	.	.
+.	.	8c-\J	8dd-	.	.
+=	=	=	=	=	=
+2.ryy	8G-	8G-\L	2.dd-	2.cc-X	.
+.	8ryy	8c-X\	.	.	.
+.	2ryy	8d-\	.	.	.
+.	.	8g-\	.	.	.
+.	.	8d-\	.	.	.
+.	.	8c-\J	.	.	.
+=	=	=	=	=	=
+2.ryy	8D-	8D-\L	[2.gg-	2.b-	.
+.	8ryy	8B-\	.	.	.
+.	2ryy	8d-\	.	.	.
+.	.	8g-\	.	.	.
+.	.	8d-\	.	.	.
+.	.	8B-\J	.	.	.
+=	=	=	=	=	=
+2.ryy	8A-	8A-\L	2gg-]	[2.cc-X	.
+.	8ryy	8c-X\	.	.	.
+.	2ryy	8d-\	.	.	.
+.	.	8a-\	.	.	.
+.	.	8d-\	4ff	.	.
+.	.	8c-\J	.	.	.
+=	=	=	=	=	=
+2.ryy	8D-	8D-\L	4ff	2.cc-]	.
+.	8ryy	8c-X\	.	.	.
+.	2ryy	8d-\	4ee-	.	.
+.	.	8f\	.	.	.
+.	.	8d-\	4dd-	.	.
+.	.	8c-\J	.	.	.
+=	=	=	=	=	=
+2.ryy	8G-	8G-\L	2.bb-	2.b- 2.dd-	.
+.	8ryy	8B-\	.	.	.
+.	2ryy	8d-\	.	.	.
+.	.	8g-\	.	.	.
+.	.	8d-\	.	.	.
+.	.	8B-\J	.	.	.
+=	=	=	=	=	=
+2.ryy	8F-X	8F-y\L	2bb-	2.a- 2.dd-	.
+.	8ryy	8B-\	.	.	.
+.	2ryy	8d-\	.	.	.
+.	.	8a-\	.	.	.
+.	.	8d-\	4bb-	.	.
+.	.	8B-\J	.	.	.
+=	=	=	=	=	=
+.	.	.	.	16qgn\	.
+2.ryy	8E-	8E-\L	2bb-	[2.dd-	.
+.	8ryy	8B-\	.	.	.
+.	2ryy	8d-\	.	.	.
+.	.	8gn\	.	.	.
+.	.	8d-\	[4ee-	.	.
+.	.	8B-\J	.	.	.
+=	=	=	=	=	=
+*Xtuplet	*	*	*	*	*
+4ryy	8Gn	8G\L	4ee-]	2.dd-]	.
+.	8ryy	8d-\	.	.	.
+40%3ryy	2ryy	8e-\	4.ffm	.	.
+20.ryy	.	.	.	.	.
+.	.	8b-\	.	.	.
+40%3ff>yy	.	.	.	.	.
+40%3gg>yy	.	.	.	.	.
+.	.	8e-\	.	.	.
+40%3ffJ>yy	.	.	.	.	.
+8ryy	.	8d-\J	8ee-	.	.
+=	=	=	=	=	=
+2.ryy	8A-	8A-\L	2.ee-	2.dd-	.
+.	8ryy	8d-\	.	.	.
+.	2ryy	8e-\	.	.	.
+.	.	8a-\	.	.	.
+.	.	8e-\	.	.	.
+.	.	8d-\J	.	.	.
+=	=	=	=	=	=
+2.ryy	8E-	8E-\L	[2.aa-^	2.cc	.
+.	8ryy	8c\	.	.	.
+.	2ryy	8e-\	.	.	.
+.	.	8a-\	.	.	.
+.	.	8e-\	.	.	.
+.	.	8c\J	.	.	.
+=	=	=	=	=	=
+2.ryy	8B-	8B-\L	4aa-]	[2.dd-	.
+.	8ryy	8d-\	.	.	.
+.	2ryy	8e-\	4ggn	.	.
+.	.	8b-\	.	.	.
+.	.	8e-\	4ff	.	.
+.	.	8d-\J	.	.	.
+=	=	=	=	=	=
+2.ryy	8E-	8E-\L	4ggn	2.dd-]	.
+.	8ryy	8d-\	.	.	.
+.	2ryy	8e-\	4.ff	.	.
+.	.	8gn\	.	.	.
+.	.	8e-\	.	.	.
+.	.	8d-\J	8ee-	.	.
+=	=	=	=	=	=
+2.ryy	8A-	8A-\L	2.ccc	[2.cc	.
+.	8ryy	8c\	.	.	.
+.	2ryy	8e-\	.	.	.
+.	.	8a-\	.	.	.
+.	.	8e-\	.	.	.
+.	.	8c\J	.	.	.
+=	=	=	=	=	=
+2.ryy	2.Gn~	8G\Lyy	2ccc	2.cc]	.
+.	.	8A-\	.	.	.
+.	.	8c\	.	.	.
+.	.	8e-\	.	.	.
+.	.	8c\	4ccc	.	.
+.	.	8A-\J	.	.	.
+*	*	*	*v	*v	*
+=	=	=	=	=
+*	*	*^	*	*
+2.ryy	2.ryy	2.G-~/	8G-X\Lyy	[2.ccc	f
+.	.	.	8A-\	.	.
+.	.	.	8c\	.	.
+.	.	.	8e-\	.	.
+.	.	.	8c\	.	.
+.	.	.	8A-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	2.G-/	8G-\Lyy	4ccc]	.
+.	.	.	8A-\	.	.
+.	.	.	8c\	4.bb-	.
+.	.	.	8e-\	.	.
+.	.	.	8c\	.	.
+.	.	.	8A-\J	8aa-	.
+=	=	=	=	=	=
+2.ryy	2.ryy	2.F/	8F\Lyy	2.aa-	.
+.	.	.	8A-\	.	.
+.	.	.	8d-\	.	.
+.	.	.	8f\	.	.
+.	.	.	8d-\	.	.
+.	.	.	8A-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8F/	8F\L	2.ddd-	.
+.	.	8ryy	8A-\	.	.
+.	.	2ryy	8d-\	.	.
+.	.	.	8a-\	.	.
+.	.	.	8d-\	.	.
+.	.	.	8A-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8E-/	8E-\L	2ddd-	.
+.	.	8ryy	8A-\	.	.
+.	.	2ryy	8c\	.	.
+.	.	.	8g-\	.	.
+.	.	.	8c\	4ccc	.
+.	.	.	8A-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8E-/	8E-\L	4ccc	.
+.	.	8ryy	8A-\	.	.
+.	.	2ryy	8c\	4.bb-	.
+.	.	.	8g-\	.	.
+.	.	.	8c\	.	.
+.	.	.	8A-\J	8aa-	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8Dn/	8D\L	2.fff	.
+.	.	8ryy	8A-\	.	.
+.	.	2ryy	8c-X\	.	.
+.	.	.	8f\	.	.
+.	.	.	8c-\	.	.
+.	.	.	8A-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8Dn/	8D\L	2fff	.
+.	.	8ryy	8A-\	.	.
+.	.	2ryy	8B-\	.	.
+.	.	.	8f\	.	.
+.	.	.	8B-\	4fff	.
+.	.	.	8A-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8E-/	8E-\L	2.fff	>
+.	.	8ryy	8G-\	.	.
+.	.	2ryy	8B-\	.	.
+.	.	.	8e-\	.	.
+.	.	.	8B-\	.	.
+.	.	.	8G-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8GG-/	8GG-\L	4eee-	.
+.	.	8ryy	8G-\	.	.
+.	.	2ryy	8B-\	4ddd-	.
+.	.	.	8e-\	.	.
+.	.	.	8B-\	4bb-	.
+.	.	.	8G-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8AA-/	8AA-\L	2.ccc	.
+.	.	8ryy	8F\	.	.
+.	.	2ryy	8A-\	.	.
+.	.	.	8d-\	.	.
+.	.	.	8A-\	.	.
+.	.	.	8F\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8AA-/	8AA-\L	4bb-	.
+.	.	8ryy	8F\	.	.
+.	.	2ryy	8A-\	4aa-	.
+.	.	.	8d-\	.	.
+.	.	.	8A-\	4ff	.
+.	.	.	8F\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8AA-/	8AA-\L	4bb-	.
+.	.	8ryy	8G-\	.	.
+.	.	2ryy	8A-\	4aa-	.
+.	.	.	8c\	.	.
+.	.	.	8A-\	4gg-	.
+.	.	.	8G-\J	.	.
+*	*	*v	*v	*	*
+=	=	=	=	=
+*	*	*	*^	*
+*	*	*	*	*Xtuplet	*
+2.ryy	8AA-	8AA-\L	4gg-M	12ryy	.
+.	.	.	.	12aa-Lyy	.
+.	8ryy	8G-\	.	.	.
+.	.	.	.	12gg-Jyy	.
+.	2ryy	8A-\	4.ff	2ryy	.
+.	.	8c\	.	.	.
+.	.	8A-\	.	.	.
+.	.	8G-\J	8een	.	]
+*	*	*	*v	*v	*
+=	=	=	=	=
+*	*	*^	*	*
+2.ryy	2.ryy	8D-/	8D-\L	2.een	p
+.	.	8ryy	8A-\	.	.
+.	.	2ryy	8d-\	.	.
+.	.	.	8f\	.	.
+.	.	.	8d-\	.	.
+.	.	.	8B-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8A-/	8A-\L	2ff)	.
+.	.	8ryy	8d-\	.	.
+.	.	2ryy	8f\	.	.
+.	.	.	8a-\	.	.
+.	.	.	8f\	([4aa-^	.
+.	.	.	8d-\J	.	.
+*	*	*v	*v	*	*
+=	=	=	=	=
+*	*	*	*^	*
+2.ryy	2.G-	8G-\Lyy	2.aa-]	2a-	.
+.	.	8A-\	.	.	.
+.	.	8c\	.	.	.
+.	.	8e-\	.	.	.
+.	.	8c\	.	[4cc	.
+.	.	8A-\J	.	.	.
+=	=	=	=	=	=
+2.ryy	2.G-	8G-\Lyy	4ryy	4cc] 4ccc	>
+.	.	8A-\	.	.	.
+.	.	8c\	4.b- 4.bb-	2ryy	.
+.	.	8e-\	.	.	.
+.	.	8c\	.	.	.
+.	.	8A-\J	8a- 8aa-	.	]
+*	*	*	*v	*v	*
+=	=	=	=	=
+*	*	*^	*	*
+2.ryy	2.ryy	2.F/	8F\Lyy	2.a- [2.aa-	.
+.	.	.	8A-\	.	.
+.	.	.	8d-\	.	.
+.	.	.	8f\	.	.
+.	.	.	8d-\	.	.
+.	.	.	8A-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8F/	8F\L	2.dd- 2.aa-] 2.ddd-	.
+.	.	8ryy	8A-\	.	.
+.	.	2ryy	8d-\	.	.
+.	.	.	8a-\	.	.
+.	.	.	8d-\	.	.
+.	.	.	8A-\J	.	.
+*	*	*v	*v	*	*
+=	=	=	=	=
+*	*	*	*^	*
+2.ryy	8E-	8E-\L	2dd- 2ddd-	[2.aa-	.
+.	8ryy	8A-\	.	.	.
+.	2ryy	8c\	.	.	.
+.	.	8g-\	.	.	.
+.	.	8c\	4cc 4ccc	.	.
+.	.	8A-\J	.	.	.
+=	=	=	=	=	=
+2.ryy	8E-	8E-\L	4.cc 4.ccc	4.aa-]	.
+.	8ryy	8A-\	.	.	.
+.	2ryy	8c\	.	.	.
+.	.	8g-\	8b- 8bb-	4.ryy	.
+.	.	8c\	4a- 4aa-	.	.
+.	.	8A-\J	.	.	.
+*	*	*	*v	*v	*
+=	=	=	=	=
+*	*	*^	*	*
+2.ryy	2.ryy	8Dn/	8D\L	2.ff 2.aa- 2.fff	.
+.	.	8ryy	8A-\	.	.
+.	.	2ryy	8c-X\	.	.
+.	.	.	8f\	.	.
+.	.	.	8c-\	.	.
+.	.	.	8A-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8Dn/	8D\L	2ff 2aa- 2fff	<
+.	.	8ryy	8A-\	.	.
+.	.	2ryy	8B-\	.	.
+.	.	.	8f\	.	.
+.	.	.	8B-\	4ff 4aa- 4fff	[
+.	.	.	8A-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8E-/	8E-\L	2.ff 2.aa- 2.fff	>
+.	.	8ryy	8G-\	.	.
+.	.	2ryy	8B-\	.	.
+.	.	.	8e-\	.	.
+.	.	.	8B-\	.	.
+.	.	.	8G-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8GG-/	8GG-\L	4ee- 4gg- 4eee-	.
+.	.	8ryy	8G-\	.	.
+.	.	2ryy	8B-\	4.dd- 4.gg- 4.ddd-	.
+.	.	.	8e-\	.	.
+.	.	.	8B-\	.	.
+.	.	.	8G-\J	8b- 8gg- 8bb-	]
+=	=	=	=	=	=
+2.ryy	2.ryy	8AA-/	8AA-\L	2.cc 2.aa- 2.ccc	<
+.	.	8ryy	8F\	.	.
+.	.	2ryy	8A-\	.	.
+.	.	.	8d-\	.	.
+.	.	.	8A-\	.	.
+.	.	.	8F\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8AA-/	8AA-\L	4b- 4gg- 4bb-	.
+.	.	8ryy	8F\	.	.
+.	.	2ryy	8A-\	4a- 4ff 4aa-	.
+.	.	.	8d-\	.	.
+.	.	.	8A-\	4b- 4ff 4bb-	[
+.	.	.	8F\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8AA-/	8AA-\L	2cc-X 2ff 2ccc-X	.
+.	.	8ryy	8F\	.	.
+.	.	2ryy	8A-\	.	.
+.	.	.	8dn\	.	.
+.	.	.	8A-\	4b- 4ff 4bb-	.
+.	.	.	8F\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8AA-/	8AA-\L	[2.cc-X [2.ff [2.ccc-X	.
+.	.	8ryy	8F\	.	.
+.	.	2ryy	8A-\	.	.
+.	.	.	8dn\	.	.
+.	.	.	8A-\	.	.
+.	.	.	8F\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8AA-/	8AA-\L	2cc-] 2ff] 2ccc-]	.
+.	.	8ryy	8F\	.	.
+.	.	2ryy	8A-\	.	.
+.	.	.	8dn\	.	.
+.	.	.	8A-\	4b- 4ff 4bb-	.
+.	.	.	8F\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8AA-/	8AA-\L	4cc-X 4ff 4ccc-X	.
+.	.	8ryy	8F\	.	.
+.	.	2ryy	8A-\	4b- 4ff 4bb-	.
+.	.	.	8dn\	.	.
+.	.	.	8A-\	4cc- 4ff 4ccc-	.
+.	.	.	8F\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8AA-/	8AA-\L	2cc-X 2gg- 2ccc-X	.
+.	.	8ryy	8E-\	.	.
+.	.	2ryy	8G-\	.	.
+.	.	.	8e-\	.	.
+.	.	.	8G-\	4b-) 4gg- 4bb-	.
+.	.	.	8E-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8AA-/	8AA-\L	([2.bb- [2.ggg- [2.bbb-	>
+.	.	8ryy	8E-\	.	.
+.	.	2ryy	8G-\	.	.
+.	.	.	8e-\	.	.
+.	.	.	8G-\	.	.
+.	.	.	8E-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8AA-/	8AA-\L	4.bb-] 4.ggg-] 4.bbb-]	.
+.	.	8ryy	8E-\	.	.
+.	.	2ryy	8G-\	.	.
+.	.	.	8c\	8cc 8gg- 8ccc	.
+.	.	.	8G-\	4cc 4gg- 4ccc	]
+.	.	.	8E-\J	.	.
+=	=	=	=	=	=
+2.ryy	2.ryy	8AA-/	8AA-\L	4.cc 4.gg- 4.ccc	.
+.	.	8ryy	8E-\	.	.
+.	.	2ryy	8G-\	.	.
+.	.	.	8c\	8ff 8aa- 8fff	.
+.	.	.	8G-\	4ee- 4gg- 4eee-	.
+.	.	.	8E-\J	.	.
+*	*	*v	*v	*	*
+=	=	=	=	=
+2.ryy	2.ryy	4DD-'/	4dd-') 4ff 4ddd-	ff
+.	.	4r	4r	.
+.	.	8AA-/L	4r	.
+.	.	8F/J	.	.
+=	=	=	=	=
+2.ryy	2.ryy	4d-^\	(8fL	.
+.	.	.	8dd-J	.
+.	.	4r	8aa-L	.
+.	.	.	8ffJ	.
+.	.	4r	8ddd-L	.
+.	.	.	8bbb-J	.
+=	=	=	=	=
+2.ryy	2.ryy	4AAA-'/	4ccc) 4aaa-	.
+.	.	4r	4r	.
+.	.	8AA-/L	4r	.
+.	.	8E-/J	.	.
+=	=	=	=	=
+2.ryy	2.ryy	4c^\	(8g-L	.
+.	.	.	8ccJ	.
+.	.	4r	8aa-L	.
+.	.	.	8gg-J	.
+.	.	4r	8cccL	.
+.	.	.	8aaa-J	.
+=	=	=	=	=
+2.ryy	2.ryy	4DD-'/	4ddd-) 4fff	.
+.	.	4r	4r	.
+.	.	8AA-/L	4r	.
+.	.	8F/J	.	.
+=	=	=	=	=
+2.ryy	2.ryy	4d-^\	(8fL	.
+.	.	.	8dd-J	.
+.	.	4r	8aa-L	.
+.	.	.	8ffJ	.
+.	.	4r	8ddd-L	.
+.	.	.	8bbb-J	.
+=	=	=	=	=
+2.ryy	2.ryy	4AAA-'/	4ccc) 4aaa-	.
+.	.	4r	4r	.
+.	.	8AA-/L	4r	.
+.	.	8E-/J	.	.
+=	=	=	=	=
+2.ryy	2.ryy	4c^\	(8g-L	.
+.	.	.	8ccJ	.
+.	.	4r	8aa-L	.
+.	.	.	8gg-J	.
+.	.	4r	8cccL	.
+.	.	.	8aaa-J	.
+=	=	=	=	=
+2.ryy	2.ryy	4DDD-'/	4ddd-) 4fff	.
+.	.	4r	4r	.
+.	.	8AA-/L	4r	.
+.	.	8F/J	.	.
+=	=	=	=	=
+2.ryy	2.ryy	4d-^\	N(8fL	.
+.	.	.	8dd-J	.
+.	.	4r	8aa-L	.
+.	.	.	8ffJ	.
+.	.	4r	8ddd-L	.
+.	.	.	8aaa-J	.
+=	=	=	=	=
+2.ryy	2.ryy	2.r	8ddd-L	.
+.	.	.	8ffJ	.
+.	.	.	8aa-L	.
+.	.	.	8dd-J	.
+.	.	.	8fL	.
+.	.	.	8a-J	.
+=	=	=	=	=
+*	*	*	*^	*
+2.ryy	2.ryy	2.rEE	8d-L	8r<yy	.
+.	.	.	2ryy	8F<	.
+.	.	.	.	8A-L<	.
+.	.	.	.	8D-J<	.
+.	.	.	.	8FFL<	.
+.	.	.	8ryy	8D-J<	.
+*	*	*	*v	*v	*
+=	=	=	=	=
+2.ryy	2.ryy	4DDD-'/N) 4DD-	2.r	.
+.	.	4r	.	.
+.	.	4r	.	.
+*v	*v	*v	*	*
+=	=	=
+*-	*-	*-
+!!!system-decoration: {(s1,s2)}
+!!!RDF**kern: > = above
+!!!RDF**kern: < = below
+!!!RDF**kern: N = linked
+!!!COM: Music21

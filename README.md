@@ -36,7 +36,7 @@ Score MIDI 作为默认的乐谱参考显示，不进入音频评分。DExter �
 | 节奏自然度 | 速度或节奏明显生硬、不自然 | 有些自然，也能听到明显不连贯处 | 速度变化自然，节奏处理可信 |
 | 表现力 | 力度和乐句处理平淡或不合适 | 有一定表现变化，但不够连贯或明确 | 力度、乐句和发音处理清楚且有说服力 |
 
-本轮不另设整体自然度或偏好排序，以减少每条音频的判断数量。**音频开始播放后的前 10 秒禁止提交评分**。满 10 秒后评分按钮才可用，听众可以立即提交，也可以继续听或重播。每道题记录首播时长、总播放时长、是否听完、重播次数和打开至提交的作答时长。首播时长表示从第一次播放到首次暂停或提交的累计秒数；总播放时长包含重播。暂停期间不计入播放时长。页面提示“至少聆听 10 秒后可评分”，并在门槛前禁用提交按钮。
+本轮不另设整体自然度或偏好排序，以减少每条音频的判断数量。听众可以在试听后直接评分，也可以继续听或重播。每道题记录首播时长、总播放时长、是否听完、重播次数和打开至提交的作答时长。首播时长表示从第一次播放到首次暂停或提交的累计秒数；总播放时长包含重播。暂停期间不计入播放时长。
 
 ## 盲听呈现与顺序
 
@@ -48,7 +48,7 @@ Score MIDI 作为默认的乐谱参考显示，不进入音频评分。DExter �
 
 计划招募 30–40 位听众，记录其钢琴学习年限、总体音乐训练经历和自评熟悉程度。参与者覆盖不同音乐背景，不要求达到专业演奏水平。正式招募前可用少量参与者检查评分说明、音量和任务时长。
 
-8 首曲目、8 个片段 × 6 条评分音频共 48 道评分题。选段主要以 Human 的 20–40 秒乐句为准，允许根据乐句完整性调整。对应的其他方法通过对齐映射到同一谱面范围，少数片段会明显更长或更短。听众实际播放满 10 秒即可提交，不需要听完整段。若每题平均听 10–15 秒并用 5–10 秒评分，正式作答预计约 12–20 分钟；加上说明和短暂休息，整场目标约 20–30 分钟。实际完整作答时长以页面记录为准，不用估算值代替。
+8 首曲目、8 个片段 × 6 条评分音频共 48 道评分题。选段主要以 Human 的 20–40 秒乐句为准，允许根据乐句完整性调整。对应的其他方法通过对齐映射到同一谱面范围，少数片段会明显更长或更短。听众可以试听后直接提交，不要求听完整段。实际完整作答时长以页面记录为准，不用估算值代替。
 
 每位参与者记录整场问卷的开始时间、完成时间、总用时，以及离开和返回页面的时间。每道题记录题目显示和提交时间、播放与暂停事件、累计播放时间、片段总时长、是否听完、播放次数和两项评分。整场有效作答时长可结合页面可见事件，区分墙钟时长和离开页面的时间。浏览器页面关闭或网络中断时保留已提交题目，并在 JSON 会话事件中记录中断。
 
@@ -80,20 +80,21 @@ PC50 01 和 PC50 02 的 Human 边界按指定试听时间设置。其他曲目�
 ## 页面与素材
 
 - `test.html` 是完整对比页面，提供 PC50 和 ASAP23 的全曲列表、指标、乐谱和 8 种方法的试听。
-- `case-study.html` 是用户评估页面，纵向显示当前案例的乐谱和六段匿名演奏。页面自动从第一个案例开始，使用上一个和下一个按钮切换八个片段。每段音频播放满 10 秒后，可以提交节奏自然度和表现力两项 1–5 星评分。
+- `case-study.html` 先展示研究说明并收集参与者的钢琴演奏熟悉度，再提供 Chopin Scherzo No. 2 和 Glinka The Lark 两个评分示例。示例与正式评价共用 `.krn` 乐谱查看器，音符高亮和播放光标随试听进度同步。正式评价包含八道题，每题对应一首作品和六段匿名音频。六段音频的十二项星级评分暂存在浏览器中，点击“下一题”时整题一次提交。正式乐谱只显示选段所在小节及前后两个小节。
 - `results.html` 显示服务器收到的会话与逐题评分，提供 CSV 和 JSON 下载。
-- 页面使用 FastAPI 提供同源 API。会话和评分保存在 SQLite 数据库 `data/responses.sqlite3`，由 `INSPIRE_STUDY_DATA_DIR` 环境变量指定的目录持久化。每道评分在提交时立即写入数据库，重复提交相同参与者和题号时更新原记录。
-- 页面地址为 `/test.html`、`/case-study.html` 和 `/results.html`。直接部署可在本目录运行 `docker compose up -d --build`，再访问服务器的 `http://<服务器地址>:8000/`。Compose 使用持久化卷保存数据库，重建容器时评分记录会保留。使用 Python 环境部署时，安装 `requirements.txt` 中的依赖，然后运行 `uvicorn server:app --host 0.0.0.0 --port 8000`，并将 `INSPIRE_STUDY_DATA_DIR` 指到持久化磁盘目录。
+- 页面使用 FastAPI 提供同源 API。会话和评分保存在 SQLite 数据库 `data/responses.sqlite3`，由 `INSPIRE_STUDY_DATA_DIR` 环境变量指定的目录持久化。只有至少完成一道题的会话会写入数据库。每道评分在提交时立即写入数据库，重复提交相同参与者和题号时更新原记录。
+- 页面地址为 `/test.html`、`/case-study.html` 和 `/results.html`。安装 `requirements.txt` 中的依赖后，在本目录运行 `uvicorn server:app --host 0.0.0.0 --port 8002`，然后访问 `http://<服务器地址>:8002/`。SQLite 数据库保存在 `data/responses.sqlite3`，部署时应将 `data/` 放在可持久化、当前服务用户可写的目录。
 - `server.py` 实现页面路由、评分 API、SQLite 存储和 CSV/JSON 导出。
-- `Dockerfile` 和 `docker-compose.yml` 用于服务器部署。数据库存放于独立的 Compose 持久化卷中。
 - `study-data.json` 保存逐曲与汇总指标，以及对应乐谱、MIDI、音频和对齐文件的路径。
 - `PC50/` 与 `ASAP23/` 保存全曲乐谱、MIDI、MP3 和播放对齐 sidecar。
 - `case-study/cases.json` 保存评分曲目、固定谱面范围、匿名音频文件名及方法映射。
 - `scripts/prepare_case_study_clips.py` 根据案例清单和全曲音频重建固定试听片段，需要系统安装 FFmpeg。
-- `scripts/prepare_alignments.py` 用于生成播放对齐 sidecar。播放时间线和谱面匹配逻辑复用 ScoreViewer 的实现，位于 `performanceTimeline.js` 和 `scoreNoteAlignment.js`。
+- `scripts/prepare_alignments.py` 用于生成播放对齐 sidecar。两个页面共用 `scoreViewer.js` 渲染乐谱与跟随播放高亮，并共用 `performanceTimeline.js` 和 `scoreNoteAlignment.js` 计算对齐。
 - `assets/audio/` 保存浏览器 MIDI 合成器和 SoundFont。`vendor/verovio/` 保存 Humdrum 乐谱渲染所需的 Verovio WebAssembly 文件。
+- `case-study/listening-examples/` 保存由对应 MusicXML 片段转换而来的 Chopin 和 Glinka `.krn` 乐谱及示例音频。
+- `assets/inspire-mark.svg` 是页面标题栏和浏览器标签使用的 INSPIRE 图标。
 - `backup/` 保存旧的三样本音频和 MIDI 资源，不作为本案例评分素材。
 
-评估结果页只显示简要记录列表，完整数据可下载为 CSV 或 JSON。Compose 部署使用 `inspire-study-data` 数据卷保存 SQLite 数据库，可用 `docker compose down` 停止服务并保留数据。备份数据库时建议使用 SQLite 的在线备份接口，或先停止容器后复制数据库文件。
+评估结果页只显示简要记录列表，完整数据可下载为 CSV 或 JSON。备份数据库时建议使用 SQLite 的在线备份接口，或先停止服务后复制 `data/responses.sqlite3`。
 
 第三方组件和音源许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

@@ -69,11 +69,48 @@ def initialize_database() -> None:
                 question_opened_at TEXT NOT NULL,
                 submitted_at TEXT NOT NULL,
                 response_seconds REAL NOT NULL,
-                PRIMARY KEY (participant_id, question_number),
+                PRIMARY KEY (participant_id, question_number, audio_label),
                 FOREIGN KEY (participant_id) REFERENCES sessions(id) ON DELETE CASCADE
             );
             '''
         )
+        primary_key = [
+            row['name'] for row in sorted(
+                (row for row in connection.execute('PRAGMA table_info(responses)') if row['pk']),
+                key=lambda row: row['pk'],
+            )
+        ]
+        if primary_key == ['participant_id', 'question_number']:
+            connection.executescript(
+                '''
+                ALTER TABLE responses RENAME TO responses_before_question_batch;
+                CREATE TABLE responses (
+                    participant_id TEXT NOT NULL,
+                    question_number INTEGER NOT NULL,
+                    corpus TEXT NOT NULL,
+                    work_rank INTEGER NOT NULL,
+                    sample_id TEXT NOT NULL,
+                    work_title TEXT NOT NULL,
+                    excerpt TEXT NOT NULL,
+                    audio_label TEXT NOT NULL,
+                    method TEXT NOT NULL,
+                    rhythm_rating INTEGER NOT NULL CHECK (rhythm_rating BETWEEN 1 AND 5),
+                    expression_rating INTEGER NOT NULL CHECK (expression_rating BETWEEN 1 AND 5),
+                    clip_duration_seconds REAL NOT NULL,
+                    distinct_listened_seconds REAL NOT NULL,
+                    playback_seconds REAL NOT NULL,
+                    playback_finished INTEGER NOT NULL,
+                    play_count INTEGER NOT NULL,
+                    question_opened_at TEXT NOT NULL,
+                    submitted_at TEXT NOT NULL,
+                    response_seconds REAL NOT NULL,
+                    PRIMARY KEY (participant_id, question_number, audio_label),
+                    FOREIGN KEY (participant_id) REFERENCES sessions(id) ON DELETE CASCADE
+                );
+                INSERT INTO responses SELECT * FROM responses_before_question_batch;
+                DROP TABLE responses_before_question_batch;
+                '''
+            )
         connection.commit()
 
 
@@ -114,8 +151,8 @@ class RatingResponse(InputModel):
     rhythm_rating: int = Field(ge=1, le=5)
     expression_rating: int = Field(ge=1, le=5)
     clip_duration_seconds: float = Field(ge=0, le=600)
-    playback_seconds: float = Field(ge=10, le=3600)
-    distinct_listened_seconds: float = Field(ge=10, le=3600)
+    playback_seconds: float = Field(ge=0, le=3600)
+    distinct_listened_seconds: float = Field(ge=0, le=3600)
     playback_finished: bool
     play_count: int = Field(ge=1, le=100)
     question_opened_at: str
@@ -125,7 +162,8 @@ class RatingResponse(InputModel):
 
 class ResponseSubmission(InputModel):
     participant_id: str = Field(min_length=8, max_length=80)
-    response: RatingResponse
+    responses: list[RatingResponse] = Field(min_length=6, max_length=6)
+    session: SessionUpdate
 
 
 @app.get('/')
@@ -148,78 +186,93 @@ def results_page() -> FileResponse:
     return FileResponse(ROOT / 'results.html')
 
 
+def save_session_record(connection: sqlite3.Connection, payload: SessionUpdate) -> None:
+    now = datetime.now(timezone.utc).isoformat()
+    connection.execute(
+        '''
+        INSERT INTO sessions (
+            id, status, experience, started_at, completed_at, wall_clock_seconds,
+            total_questions, events_json, updated_at
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ON CONFLICT(id) DO UPDATE SET
+            status = excluded.status,
+            experience = excluded.experience,
+            completed_at = COALESCE(excluded.completed_at, sessions.completed_at),
+            wall_clock_seconds = COALESCE(excluded.wall_clock_seconds, sessions.wall_clock_seconds),
+            total_questions = excluded.total_questions,
+            events_json = excluded.events_json,
+            updated_at = excluded.updated_at
+        ''',
+        (
+            payload.id, payload.status, payload.experience, payload.started_at,
+            payload.completed_at, payload.wall_clock_seconds, payload.total_questions,
+            json.dumps(payload.events, ensure_ascii=False), now,
+        ),
+    )
+
+
 @app.post('/api/sessions')
 def save_session(payload: SessionUpdate) -> dict[str, bool]:
-    now = datetime.now(timezone.utc).isoformat()
     with closing(connect_database()) as connection:
-        connection.execute(
-            '''
-            INSERT INTO sessions (
-                id, status, experience, started_at, completed_at, wall_clock_seconds,
-                total_questions, events_json, updated_at
-            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
-            ON CONFLICT(id) DO UPDATE SET
-                status = excluded.status,
-                experience = excluded.experience,
-                completed_at = COALESCE(excluded.completed_at, sessions.completed_at),
-                wall_clock_seconds = COALESCE(excluded.wall_clock_seconds, sessions.wall_clock_seconds),
-                total_questions = excluded.total_questions,
-                events_json = excluded.events_json,
-                updated_at = excluded.updated_at
-            ''',
-            (
-                payload.id, payload.status, payload.experience, payload.started_at,
-                payload.completed_at, payload.wall_clock_seconds, payload.total_questions,
-                json.dumps(payload.events, ensure_ascii=False), now,
-            ),
-        )
+        exists = connection.execute(
+            'SELECT 1 FROM responses WHERE participant_id = ? LIMIT 1', (payload.id,),
+        ).fetchone()
+        if exists:
+            save_session_record(connection, payload)
         connection.commit()
     return {'saved': True}
 
 
 @app.post('/api/responses')
 def save_response(payload: ResponseSubmission) -> dict[str, bool]:
-    response = payload.response
+    if payload.session.id != payload.participant_id:
+        raise HTTPException(status_code=400, detail='The participant session ID does not match.')
+    questions = {response.question_number for response in payload.responses}
+    samples = {response.sample_id for response in payload.responses}
+    labels = {response.audio_label for response in payload.responses}
+    if len(questions) != 1 or len(samples) != 1 or labels != {f'Audio {label}' for label in 'ABCDEF'}:
+        raise HTTPException(status_code=400, detail='A submitted question must contain all six audio ratings for one work.')
     try:
         with closing(connect_database()) as connection:
-            connection.execute(
-                '''
-                INSERT INTO responses (
-                    participant_id, question_number, corpus, work_rank, sample_id, work_title,
-                    excerpt, audio_label, method, rhythm_rating, expression_rating,
-                    clip_duration_seconds, distinct_listened_seconds, playback_seconds,
-                    playback_finished, play_count, question_opened_at, submitted_at,
-                    response_seconds
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-                ON CONFLICT(participant_id, question_number) DO UPDATE SET
-                    corpus = excluded.corpus,
-                    work_rank = excluded.work_rank,
-                    sample_id = excluded.sample_id,
-                    work_title = excluded.work_title,
-                    excerpt = excluded.excerpt,
-                    audio_label = excluded.audio_label,
-                    method = excluded.method,
-                    rhythm_rating = excluded.rhythm_rating,
-                    expression_rating = excluded.expression_rating,
-                    clip_duration_seconds = excluded.clip_duration_seconds,
-                    distinct_listened_seconds = excluded.distinct_listened_seconds,
-                    playback_seconds = excluded.playback_seconds,
-                    playback_finished = excluded.playback_finished,
-                    play_count = excluded.play_count,
-                    question_opened_at = excluded.question_opened_at,
-                    submitted_at = excluded.submitted_at,
-                    response_seconds = excluded.response_seconds
-                ''',
-                (
-                    payload.participant_id, response.question_number, response.corpus,
-                    response.rank, response.sample_id, response.title, response.excerpt,
-                    response.audio_label, response.method, response.rhythm_rating,
-                    response.expression_rating, response.clip_duration_seconds,
-                    response.distinct_listened_seconds, response.playback_seconds,
-                    int(response.playback_finished), response.play_count,
-                    response.question_opened_at, response.submitted_at, response.response_seconds,
-                ),
-            )
+            save_session_record(connection, payload.session)
+            for response in payload.responses:
+                connection.execute(
+                    '''
+                    INSERT INTO responses (
+                        participant_id, question_number, corpus, work_rank, sample_id, work_title,
+                        excerpt, audio_label, method, rhythm_rating, expression_rating,
+                        clip_duration_seconds, distinct_listened_seconds, playback_seconds,
+                        playback_finished, play_count, question_opened_at, submitted_at,
+                        response_seconds
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    ON CONFLICT(participant_id, question_number, audio_label) DO UPDATE SET
+                        corpus = excluded.corpus,
+                        work_rank = excluded.work_rank,
+                        sample_id = excluded.sample_id,
+                        work_title = excluded.work_title,
+                        excerpt = excluded.excerpt,
+                        method = excluded.method,
+                        rhythm_rating = excluded.rhythm_rating,
+                        expression_rating = excluded.expression_rating,
+                        clip_duration_seconds = excluded.clip_duration_seconds,
+                        distinct_listened_seconds = excluded.distinct_listened_seconds,
+                        playback_seconds = excluded.playback_seconds,
+                        playback_finished = excluded.playback_finished,
+                        play_count = excluded.play_count,
+                        question_opened_at = excluded.question_opened_at,
+                        submitted_at = excluded.submitted_at,
+                        response_seconds = excluded.response_seconds
+                    ''',
+                    (
+                        payload.participant_id, response.question_number, response.corpus,
+                        response.rank, response.sample_id, response.title, response.excerpt,
+                        response.audio_label, response.method, response.rhythm_rating,
+                        response.expression_rating, response.clip_duration_seconds,
+                        response.distinct_listened_seconds, response.playback_seconds,
+                        int(response.playback_finished), response.play_count,
+                        response.question_opened_at, response.submitted_at, response.response_seconds,
+                    ),
+                )
             connection.commit()
     except sqlite3.IntegrityError as error:
         raise HTTPException(status_code=409, detail='The participant session is unavailable.') from error
@@ -231,9 +284,9 @@ def results() -> dict[str, list[dict[str, Any]]]:
     with closing(connect_database()) as connection:
         sessions = [dict(row) for row in connection.execute(
             '''
-            SELECT s.*, COUNT(r.question_number) AS response_count
+            SELECT s.*, COUNT(DISTINCT r.question_number) AS response_count
             FROM sessions AS s LEFT JOIN responses AS r ON r.participant_id = s.id
-            GROUP BY s.id ORDER BY s.started_at DESC
+            GROUP BY s.id HAVING COUNT(r.question_number) > 0 ORDER BY s.started_at DESC
             '''
         )]
         responses = [dict(row) for row in connection.execute(
@@ -295,7 +348,7 @@ for directory in ('PC50', 'ASAP23', 'assets', 'vendor', 'case-study'):
 
 for filename in (
     'study-data.json', 'styles.css', 'case-study.css', 'app.js', 'case-study.js',
-    'results.css', 'results.js', 'performanceTimeline.js', 'scoreNoteAlignment.js',
+    'results.css', 'results.js', 'scoreViewer.js', 'performanceTimeline.js', 'scoreNoteAlignment.js',
 ):
     app.add_api_route(
         f'/{filename}',
