@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="case-study.css">
+  <link rel="stylesheet" href="case-study.css?v=20261217-mobile-score">
 </head>
 <body class="study-body">
   <header class="topbar study-topbar">
@@ -23,14 +23,15 @@
     <p class="save-error page-save-error" id="start-error" role="alert" hidden></p>
     <section class="study-intro" id="study-intro">
       <p class="study-kicker">INSPIRE LISTENING STUDY</p>
-      <h1>演奏听感评价</h1>
-      <p>本实验共有 8 道正式评价题，每题对应一首作品的一个谱面片段。每题下方有 6 段匿名演奏音频。请先浏览该题谱面，再依次试听六段音频，并为每段分别评节奏自然度和表现力，各选 1–5 星。请完成当前题的全部 12 项评分后点击“下一题”，系统届时才会提交本题的六段评分。</p>
+      <h1>古典作品 AI 演奏合成评估</h1>
+      <p>本实验比较古典钢琴作品的 AI 合成演奏与真人演奏。开始时会先提供两个试听示例，帮助你熟悉两个评分维度和星级。示例提供参考评分，随后进入 8 道正式评价题。</p>
+      <p>请先浏览谱面，再依次试听音频，为每段音频分别评价节奏自然度和表现力，各选 1–5 星。音频标签使用随机顺序的匿名编号，请依据个人听感评分。系统使用随机参与编号，不收集姓名。</p>
       <p>每段音频约 20–40 秒，整个实验预计约 25 分钟。</p>
-      <p>音频标签是随机顺序的匿名编号。请依据个人听感评分，没有标准答案；问卷使用随机参与编号，不收集姓名。前七题点击“下一题”时提交当前题，第八题点击“保存并结束评估”时提交最后一题。</p>
+      <p>每题完成全部 12 项评分后才能提交。没有标准答案，请按照你听到的实际效果判断。</p>
       <div class="rating-definitions">
         <p><strong>节奏自然度</strong>：音符和乐句的快慢变化是否连贯、自然，是否有合适的速度弹性。</p>
         <p><strong>表现力</strong>：力度、乐句呼吸、时值和踏板变化是否能塑造音乐情绪与层次。</p>
-        <p><strong>星级范围</strong>：1 星表示很不自然或缺少表现变化，3 星表示整体可以但仍有明显不足，5 星表示自然流畅且富有表现力。</p>
+        <p><strong>评分尺度</strong>　两个维度分别评分。1 星很差，2 星较差，3 星一般，4 星较好，5 星很好。</p>
       </div>
       <label class="experience-field" for="piano-experience">你是否熟悉钢琴演奏？
         <select id="piano-experience" required>
@@ -46,11 +47,16 @@
     <section class="rating-layout example-layout" id="listening-examples" hidden>
       <section class="case-content example-content">
         <section class="case-score-panel">
-          <div class="case-panel-heading"><div><p class="study-kicker">评分示例</p><h2 id="example-title">Chopin · Scherzo No. 2, Op. 31</h2></div><div class="score-heading-tools"><span id="example-progress"></span></div></div>
+          <div class="case-panel-heading"><div><p class="study-kicker" id="example-progress">试听示例</p><h2 id="example-title">Chopin · Scherzo No. 2, Op. 31</h2></div><div class="score-heading-tools"><span id="example-measures"></span></div></div>
           <div class="case-score-stage example-score-stage" id="example-score-stage"><div class="case-score-placeholder">谱面加载中…</div></div>
         </section>
         <section class="recordings-panel">
           <div class="recordings-heading"><h2>演奏试听与评分示例</h2><span>先听音频，再参考示范评分</span></div>
+          <div class="rating-guide">
+            <p><strong>节奏自然度</strong>：快慢变化是否连贯自然，是否有合适的速度弹性。</p>
+            <p><strong>表现力</strong>：力度、乐句呼吸、时值和踏板是否塑造出音乐层次。</p>
+            <p><strong>评分尺度</strong>　1 星很差，2 星较差，3 星一般，4 星较好，5 星很好。</p>
+          </div>
           <div class="recording-matrix example-matrix" id="examples-list"></div>
         </section>
         <div class="case-navigation">
@@ -68,21 +74,25 @@
         </section>
         <section class="recordings-panel">
           <div class="recordings-heading"><h2>演奏试听与评分</h2><span>试听后，为两个维度各选 1–5 星</span></div>
+          <div class="rating-guide">
+            <p><strong>节奏自然度</strong>：快慢变化是否连贯自然，是否有合适的速度弹性。</p>
+            <p><strong>表现力</strong>：力度、乐句呼吸、时值和踏板是否塑造出音乐层次。</p>
+            <p><strong>评分尺度</strong>　1 星很差，2 星较差，3 星一般，4 星较好，5 星很好。</p>
+          </div>
           <div class="recording-matrix" id="recording-list"></div>
           <p class="save-error question-error" id="question-error" role="alert" hidden></p>
         </section>
         <div class="case-navigation">
-          <button class="secondary-button" id="previous-work" type="button">← 上一个</button>
-          <button class="finish-button" id="finish-study" type="button">保存并结束评估</button>
-          <button class="primary-button" id="next-work" type="button">下一个 →</button>
+          <button class="secondary-button" id="previous-work" type="button">← 上一题</button>
+          <button class="primary-button" id="next-work" type="button">下一题 →</button>
         </div>
       </section>
     </div>
     <section class="study-done" id="done-view" hidden>
-      <p class="study-kicker">RESPONSE SAVED</p><h1>感谢参与</h1><p id="completion-copy"></p>
-      <div class="done-actions"><a class="primary-button" href="results.html">查看评分记录</a><a class="secondary-button" href="test.html">返回完整对比</a></div>
+      <h1 tabindex="-1">感谢参与实验</h1><p id="completion-copy"></p>
+      <p>完整的测试集对比见 <a href="test.html">完整对比页面</a>。</p>
     </section>
   </main>
-  <script type="module" src="case-study.js"></script>
+  <script type="module" src="case-study.js?v=20261218-piano"></script>
 </body>
 </html>

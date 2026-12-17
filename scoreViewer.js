@@ -1,18 +1,49 @@
 import createVerovioModule from './vendor/verovio/verovio-module-hum.mjs'
 import { VerovioToolkit } from './vendor/verovio/verovio.mjs'
 import { performanceTimeline } from './performanceTimeline.js'
+import { alignMidiNotesToScore } from './scoreNoteAlignment.js?v=20261217-midi-score-sync-4'
+import { parseMidi } from './midiPlayback.js?v=20261217-midi-score-sync-4'
 
 export class ScoreViewer {
-  constructor(stage) {
+  constructor(stage, { responsive = false } = {}) {
     this.stage = stage
     this.revision = 0
     this.cursor = null
     this.resetPlayback()
+    if (responsive) {
+      this.resizeObserver = new ResizeObserver(() => {
+        const width = this.pageWidth()
+        const spacing = this.spacingOptions()
+        if (!this.layoutToolkit || !width || (width === this.layoutWidth && spacing.scale === this.layoutScale)) return
+        this.layoutWidth = width
+        this.layoutScale = spacing.scale
+        this.layoutToolkit.setOptions({ pageWidth: width, ...spacing })
+        this.layoutToolkit.redoLayout()
+        this.drawScore(this.layoutToolkit, this.lastNote?.element.id)
+      })
+      this.resizeObserver.observe(stage)
+    }
   }
 
   cancel() {
     this.revision++
+    this.layoutToolkit = null
     this.resetPlayback()
+  }
+
+  pageWidth() {
+    if (!this.stage.clientWidth) return 0
+    const style = getComputedStyle(this.stage)
+    const padding = parseFloat(style.paddingLeft) + parseFloat(style.paddingRight)
+    const { scale } = this.spacingOptions()
+    return Math.max(700, Math.floor((this.stage.clientWidth - padding - 12) * 100 / scale))
+  }
+
+  spacingOptions() {
+    const compact = this.resizeObserver && this.stage.clientWidth < 620
+    return compact
+      ? { scale: 32, spacingStaff: 7, spacingBraceGroup: 7, spacingSystem: 4 }
+      : { scale: 42, spacingStaff: 12, spacingBraceGroup: 12, spacingSystem: 8 }
   }
 
   async render(scorePath, startBeat = 0, endBeat = Infinity) {
@@ -29,11 +60,13 @@ export class ScoreViewer {
     const kern = await response.text()
     if (revision !== this.revision) return
 
-    const pageWidth = Math.max(700, Math.floor(this.stage.clientWidth / .42))
+    const pageWidth = this.pageWidth() || 700
+    const spacing = this.spacingOptions()
+    const verticalMargin = this.resizeObserver ? 30 : 100
     toolkit.setOptions({
-      breaks: 'auto', pageWidth, pageHeight: 60000, scale: 42, adjustPageHeight: true,
-      justifyVertically: false, header: 'none', footer: 'none', spacingStaff: 12,
-      spacingBraceGroup: 12, spacingSystem: 8, pageMarginTop: 100, pageMarginBottom: 100,
+      breaks: 'auto', pageWidth, pageHeight: 60000, ...spacing, adjustPageHeight: true,
+      justifyVertically: false, header: 'none', footer: 'none',
+      pageMarginTop: verticalMargin, pageMarginBottom: verticalMargin,
     })
     if (!toolkit.loadData(kern)) throw new Error('Verovio could not engrave this Kern score.')
     this.timemap = toolkit.renderToTimemap({ includeMeasures: true })
@@ -47,6 +80,16 @@ export class ScoreViewer {
       }
     }
 
+    this.excerptStartBeat = startBeat
+    this.excerptEndBeat = endBeat
+    if (Number.isFinite(endBeat)) this.layoutExcerpt(toolkit, startBeat, endBeat)
+    this.layoutToolkit = toolkit
+    this.layoutWidth = pageWidth
+    this.layoutScale = spacing.scale
+    return this.drawScore(toolkit)
+  }
+
+  drawScore(toolkit, currentId) {
     const wrapper = document.createElement('div')
     wrapper.className = 'score-pages'
     const pages = toolkit.getPageCount()
@@ -58,9 +101,6 @@ export class ScoreViewer {
       wrapper.append(holder)
     }
     this.stage.replaceChildren(wrapper)
-    if (Number.isFinite(endBeat)) this.filterExcerpt(wrapper, startBeat, endBeat)
-    this.excerptStartBeat = startBeat
-    this.excerptEndBeat = endBeat
     this.systems = [...wrapper.querySelectorAll('.system')]
     this.notesById = new Map()
     for (const [, , milliseconds, id] of this.notes) {
@@ -70,30 +110,30 @@ export class ScoreViewer {
       if (system >= 0) this.notesById.set(id, { element, system, milliseconds })
     }
     wrapper.querySelector('.measure')?.classList.add('active-measure')
-    const start = this.notes.find(([beat, , , id]) => beat >= startBeat && this.notesById.has(id))
-    this.setCurrentNote(start?.[3])
+    this.followedSystem = -1
+    this.lastNote = this.notesById.get(currentId) ?? null
+    const start = this.notes.find(([beat, , , id]) => beat >= this.excerptStartBeat && this.notesById.has(id))
+    this.setCurrentNote(this.lastNote?.element.id ?? start?.[3])
     return pages
   }
 
-  filterExcerpt(wrapper, startBeat, endBeat) {
+  layoutExcerpt(toolkit, startBeat, endBeat) {
     const measures = this.timemap.flatMap(event => event.measureOn && Number.isFinite(event.qstamp)
-      ? [[event.measureOn, event.qstamp]]
+      ? [[toolkit.getNotatedIdForElement(event.measureOn) || event.measureOn, event.qstamp]]
       : [])
     if (!measures.length) return
-    const first = Math.max(0, measures.findLastIndex(([, beat]) => beat <= startBeat) - 2)
-    const lastAtEnd = measures.findIndex(([, beat]) => beat > endBeat)
-    const last = Math.min(measures.length - 1, (lastAtEnd < 0 ? measures.length - 1 : lastAtEnd) + 1)
-    const visibleIds = new Set(measures.slice(first, last + 1).map(([id]) => id))
-    const visibleSystems = new Set()
-    for (const [id] of measures) {
-      const measure = wrapper.querySelector(`#${CSS.escape(id)}`)
-      if (!measure) continue
-      if (visibleIds.has(id)) visibleSystems.add(measure.closest('.system'))
-      else measure.remove()
-    }
-    wrapper.querySelectorAll('.system').forEach(system => {
-      if (!visibleSystems.has(system)) system.remove()
-    })
+    const first = Math.max(0, measures.findLastIndex(([, beat]) => beat <= startBeat))
+    const last = Math.max(first, measures.findLastIndex(([, beat]) => beat < endBeat))
+    const excerptIds = new Set(measures.slice(first, last + 1).map(([id]) => id))
+    const score = new DOMParser().parseFromString(toolkit.getMEI(), 'application/xml')
+    const notated = [...score.getElementsByTagName('measure')]
+    const inExcerpt = measure => excerptIds.has(measure.getAttribute('xml:id'))
+    const firstMeasure = notated.findIndex(inExcerpt)
+    if (firstMeasure < 0) return
+    const lastMeasure = notated.findLastIndex(inExcerpt)
+    // Keep the full playback timemap and engrave the excerpt with two context measures.
+    const measureRange = `${Math.max(1, firstMeasure - 1)}-${Math.min(notated.length, lastMeasure + 3)}`
+    if (toolkit.select({ measureRange })) toolkit.redoLayout()
   }
 
   async timeline(alignment) {
@@ -101,6 +141,61 @@ export class ScoreViewer {
     await this.ready
     if (revision !== this.revision || !this.notes?.length) return
     return performanceTimeline(alignment, this.timemap, this.notes)
+  }
+
+  async timelineFromMidi(buffer) {
+    const revision = this.revision
+    await this.ready
+    if (revision !== this.revision || !this.notes?.length) return
+
+    const performance = parseMidi(buffer)
+    const scoreNotes = this.notes
+      .filter(([, , , id]) => this.notesById.has(id))
+      .map(([beat, pitch, , id]) => [beat, pitch, id])
+    const matches = alignMidiNotesToScore(scoreNotes, performance.notes)
+    const matchedNotes = new Map()
+    const midiNoteIds = new Map()
+    for (const [scoreIndex, midiIndex] of matches) {
+      const [, , id] = scoreNotes[scoreIndex]
+      const midiNote = performance.notes[midiIndex]
+      matchedNotes.set(midiIndex, { midiNote, id })
+      midiNoteIds.set(midiNote, id)
+    }
+    if (!matchedNotes.size) throw new Error('试听 MIDI 与当前 kern 乐谱没有匹配音符。')
+
+    const anchors = [...matchedNotes.values()]
+      .map(({ midiNote, id }) => [midiNote.seconds, this.notesById.get(id).milliseconds])
+      .sort((left, right) => left[0] - right[0])
+      .filter((point, index, points) => index === 0 || point[0] > points[index - 1][0])
+    const lastScoreNote = this.notes.findLast(([beat, , , id]) =>
+      beat <= this.excerptEndBeat && this.notesById.has(id)
+    )
+    const scoreEnd = lastScoreNote && this.notesById.get(lastScoreNote[3]).milliseconds
+    if (anchors.length && scoreEnd > anchors.at(-1)[1] && performance.duration > anchors.at(-1)[0]) {
+      anchors.push([performance.duration, scoreEnd])
+    }
+    const scoreMillisecondsAt = seconds => {
+      if (seconds <= anchors[0][0]) return anchors[0][1]
+      for (let index = 1; index < anchors.length; index++) {
+        const [rightSeconds, rightMilliseconds] = anchors[index]
+        if (seconds > rightSeconds) continue
+        const [leftSeconds, leftMilliseconds] = anchors[index - 1]
+        const progress = (seconds - leftSeconds) / (rightSeconds - leftSeconds)
+        return leftMilliseconds + progress * (rightMilliseconds - leftMilliseconds)
+      }
+      return anchors.at(-1)[1]
+    }
+    const timelineNotes = performance.notes.filter(note => midiNoteIds.has(note))
+    return {
+      coverage: matchedNotes.size / performance.notes.length,
+      atPerformanceTime(seconds) {
+        const active = timelineNotes.filter(note => note.seconds <= seconds && note.end > seconds)
+        return {
+          milliseconds: scoreMillisecondsAt(seconds),
+          ids: active.map(note => midiNoteIds.get(note)),
+        }
+      },
+    }
   }
 
   resetPlayback() {
@@ -122,36 +217,30 @@ export class ScoreViewer {
   }
 
   moveCursor(note) {
-    const holder = note.element.closest('.score-page-svg')
     const system = note.element.closest('.system')
-    if (!holder || !system) return
-    if (!this.cursor || this.cursor.parentElement !== holder) {
+    const layer = system?.parentNode
+    const transform = layer?.getScreenCTM?.()
+    const bounds = note.element.getBoundingClientRect()
+    const systemBounds = system?.getBoundingClientRect()
+    if (!system || !layer || !transform?.a || !bounds.width || !systemBounds?.height) return
+    if (!this.cursor || this.cursor.parentNode !== layer) {
       this.cursor?.remove()
-      this.cursor = document.createElement('div')
-      this.cursor.className = 'score-cursor'
-      holder.append(this.cursor)
+      this.cursor = document.createElementNS(layer.namespaceURI, 'rect')
+      this.cursor.setAttribute('class', 'score-cursor')
+      this.cursor.setAttribute('aria-hidden', 'true')
+      layer.append(this.cursor)
     }
-    const holderBounds = holder.getBoundingClientRect()
-    const systemBounds = system.getBoundingClientRect()
-    const noteBounds = note.element.getBoundingClientRect()
-    this.cursor.style.left = `${noteBounds.left + noteBounds.width / 2 - holderBounds.left}px`
-    this.cursor.style.top = `${systemBounds.top - holderBounds.top}px`
-    this.cursor.style.height = `${systemBounds.height}px`
-  }
-
-  highlightProgress(progress) {
-    if (!this.notesById?.size) return
-    const range = this.notes.filter(([beat, , , id]) =>
-      beat >= this.excerptStartBeat && beat <= this.excerptEndBeat && this.notesById.has(id)
-    )
-    if (!range.length) return
-    const position = Math.min(range.length - 1, Math.floor(Math.max(0, Math.min(1, progress)) * range.length))
-    const note = this.notesById.get(range[position][3])
-    if (!note) return
-    this.stage.querySelectorAll('.active-note').forEach(element => element.classList.remove('active-note'))
-    note.element.classList.add('active-note')
-    this.moveCursor(note)
-    if (note.system >= this.followedSystem) this.showSystem(note.system)
+    const inverse = transform.inverse()
+    const x = bounds.left + bounds.width / 2
+    const top = new DOMPoint(x, systemBounds.top).matrixTransform(inverse)
+    const bottom = new DOMPoint(x, systemBounds.bottom).matrixTransform(inverse)
+    const noteWidth = bounds.width / Math.abs(transform.a)
+    const width = Math.max(180, Math.min(420, noteWidth * 1.55))
+    this.cursor.setAttribute('x', String(top.x - width / 2))
+    this.cursor.setAttribute('y', String(top.y - 80))
+    this.cursor.setAttribute('width', String(width))
+    this.cursor.setAttribute('height', String(bottom.y - top.y + 160))
+    this.cursor.setAttribute('rx', String(width * .14))
   }
 
   highlight(timeline, seconds) {
@@ -167,12 +256,12 @@ export class ScoreViewer {
     const target = current ?? this.notesById.get(atPosition?.[3])
     if (target && target.system >= this.followedSystem) {
       // A sustaining note can outlast the next attack. Only follow forward.
-      if (!this.lastNote || target.system > this.lastNote.system || target.milliseconds >= this.lastNote.milliseconds) {
+      if (!this.lastNote || target.milliseconds >= this.lastNote.milliseconds) {
         this.lastNote = target
         this.showSystem(target.system)
       }
     }
-    if (target) this.moveCursor(target)
+    if (this.lastNote) this.moveCursor(this.lastNote)
     const highlighted = new Set(active.filter(note =>
       note.system === this.lastNote?.system && note.milliseconds === this.lastNote.milliseconds
     ).map(note => note.element))

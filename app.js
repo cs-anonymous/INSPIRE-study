@@ -1,4 +1,5 @@
-import { ScoreViewer } from './scoreViewer.js'
+import { ScoreViewer } from './scoreViewer.js?v=20261217-midi-score-sync-4'
+import { parseMidi, renderMidiAudio } from './midiPlayback.js?v=20261218-piano'
 
 
 const METHODS = ['Human', 'Score MIDI', 'ScorePerformer', 'DExter', 'VirtuosoNet', 'PianoTransformer', 'PianoFlow', 'INSPIRE']
@@ -347,7 +348,7 @@ async function loadMidiAlignment(midiPath, alignmentPath, signal) {
   const performance = parseMidi(midiBuffer.slice(0))
   const alignment = await alignmentResponse.json()
   signal.throwIfAborted()
-  return { performance, alignment }
+  return { performance, alignment, midiBuffer }
 }
 
 async function toggleMethod(method) {
@@ -382,7 +383,9 @@ async function toggleMethod(method) {
     request.signal.throwIfAborted()
     if (!timeline) throw new Error('The score is unavailable.')
     state.alignment = timeline
-    audioUrl = state.work.audio[method]
+    const blob = await renderMidiAudio(state.work.midiFiles[method], {cache:false, signal:request.signal, buffer:result.midiBuffer})
+    request.signal.throwIfAborted()
+    audioUrl = URL.createObjectURL(blob)
     audio.src = audioUrl
     await audio.play()
     if (state.work) {
@@ -400,93 +403,6 @@ async function toggleMethod(method) {
       toast(error.message || 'MIDI playback failed.')
     }
   }
-}
-
-function parseMidi(buffer) {
-  const bytes = new Uint8Array(buffer)
-  const view = new DataView(buffer)
-  const text = (offset, length) => String.fromCharCode(...bytes.subarray(offset, offset + length))
-  if (text(0, 4) !== 'MThd') throw new Error('Invalid MIDI file.')
-  const tracks = view.getUint16(10)
-  const division = view.getUint16(12)
-  if (division & 0x8000) throw new Error('SMPTE timecode MIDI is not supported.')
-  const events = []
-  let offset = 14
-  let sequence = 0
-  for (let track = 0; track < tracks; track++) {
-    if (text(offset, 4) !== 'MTrk') throw new Error('Invalid MIDI track.')
-    const end = offset + 8 + view.getUint32(offset + 4)
-    let pos = offset + 8
-    let tick = 0
-    let running = 0
-    while (pos < end) {
-      let delta = 0
-      let byte
-      do { byte = bytes[pos++]; delta = (delta << 7) | (byte & 0x7f) } while (byte & 0x80)
-      tick += delta
-      let status = bytes[pos]
-      if (status & 0x80) { pos++; running = status } else status = running
-      if (status === 0xff) {
-        const type = bytes[pos++]
-        let length = 0
-        do { byte = bytes[pos++]; length = (length << 7) | (byte & 0x7f) } while (byte & 0x80)
-        if (type === 0x51 && length === 3) {
-          const tempo = (bytes[pos] << 16) | (bytes[pos + 1] << 8) | bytes[pos + 2]
-          events.push({ tick, type: 'tempo', tempo, sequence: sequence++ })
-        }
-        pos += length
-        if (type === 0x2f) break
-        continue
-      }
-      if (status === 0xf0 || status === 0xf7) {
-        let length = 0
-        do { byte = bytes[pos++]; length = (length << 7) | (byte & 0x7f) } while (byte & 0x80)
-        pos += length
-        continue
-      }
-      const kind = status & 0xf0
-      const channel = status & 0x0f
-      const first = bytes[pos++]
-      const second = kind === 0xc0 || kind === 0xd0 ? 0 : bytes[pos++]
-      if (kind === 0x90 && second > 0) events.push({ tick, type: 'on', pitch: first, velocity: second, channel, sequence: sequence++ })
-      else if (kind === 0x80 || kind === 0x90) events.push({ tick, type: 'off', pitch: first, channel, sequence: sequence++ })
-    }
-    offset = end
-  }
-  events.sort((a, b) => a.tick - b.tick || a.sequence - b.sequence)
-  const tempos = events.filter(event => event.type === 'tempo')
-  let tempo = 500000
-  let previousTick = 0
-  let seconds = 0
-  let tempoIndex = 0
-  const timeAt = tick => {
-    while (tempoIndex < tempos.length && tempos[tempoIndex].tick <= tick) {
-      const change = tempos[tempoIndex++]
-      seconds += (change.tick - previousTick) * tempo / division / 1e6
-      previousTick = change.tick
-      tempo = change.tempo
-    }
-    return seconds + (tick - previousTick) * tempo / division / 1e6
-  }
-  const active = new Map()
-  const notes = []
-  for (const event of events) {
-    if (event.type !== 'on' && event.type !== 'off') continue
-    const key = `${event.channel}:${event.pitch}`
-    if (event.type === 'on') {
-      const queue = active.get(key) ?? []
-      queue.push({ tick: event.tick, seconds: timeAt(event.tick), pitch: event.pitch })
-      active.set(key, queue)
-    } else {
-      const queue = active.get(key)
-      const note = queue?.shift()
-      if (note) notes.push({ ...note, end: timeAt(event.tick) })
-    }
-  }
-  const finalTick = events.at(-1)?.tick ?? previousTick
-  for (const queue of active.values()) for (const note of queue) notes.push({ ...note, end: timeAt(finalTick) })
-  notes.sort((a, b) => a.seconds - b.seconds || a.pitch - b.pitch)
-  return { notes, duration: Math.max(timeAt(finalTick), ...notes.map(note => note.end), 0) }
 }
 
 function audioTick() {

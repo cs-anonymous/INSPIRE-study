@@ -195,3 +195,48 @@ export function matchRenderedScoreNotes(scoreNotes, renderedNotes) {
     renderBeatAt: beat => beat + offsetAt(beat),
   }
 }
+
+export function alignMidiNotesToScore(scoreNotes, midiNotes) {
+  const scoreOrder = scoreNotes
+    .map((note, index) => ({ note, index }))
+    .sort((left, right) => left.note[0] - right.note[0] || left.note[1] - right.note[1])
+  const midiOrder = midiNotes
+    .map((note, index) => ({ note, index }))
+    .sort((left, right) => left.note.seconds - right.note.seconds || left.note.pitch - right.note.pitch)
+  const columns = midiOrder.length + 1
+  const scores = Array.from({ length: scoreOrder.length + 1 }, () => new Uint16Array(columns))
+  const steps = Array.from({ length: scoreOrder.length + 1 }, () => new Uint8Array(columns))
+
+  for (let scoreIndex = 1; scoreIndex <= scoreOrder.length; scoreIndex++) {
+    for (let midiIndex = 1; midiIndex <= midiOrder.length; midiIndex++) {
+      if (scoreOrder[scoreIndex - 1].note[1] === midiOrder[midiIndex - 1].note.pitch) {
+        scores[scoreIndex][midiIndex] = scores[scoreIndex - 1][midiIndex - 1] + 1
+        steps[scoreIndex][midiIndex] = 1
+      } else if (scores[scoreIndex - 1][midiIndex] >= scores[scoreIndex][midiIndex - 1]) {
+        scores[scoreIndex][midiIndex] = scores[scoreIndex - 1][midiIndex]
+        steps[scoreIndex][midiIndex] = 2
+      } else {
+        scores[scoreIndex][midiIndex] = scores[scoreIndex][midiIndex - 1]
+        steps[scoreIndex][midiIndex] = 3
+      }
+    }
+  }
+
+  const matches = []
+  let scoreIndex = scoreOrder.length
+  let midiIndex = midiOrder.length
+  while (scoreIndex > 0 && midiIndex > 0) {
+    const step = steps[scoreIndex][midiIndex]
+    if (step === 1) {
+      matches.push([scoreOrder[scoreIndex - 1].index, midiOrder[midiIndex - 1].index])
+      scoreIndex--
+      midiIndex--
+    } else if (step === 2) {
+      scoreIndex--
+    } else {
+      midiIndex--
+    }
+  }
+  matches.reverse()
+  return matches
+}

@@ -115,8 +115,7 @@ h2 { font-size: 21px; }
 .score-page-svg svg { display: block; width: 100%; min-width: 0; height: auto; transform: none; overflow: visible; }
 .score-page-svg .active-note { filter: drop-shadow(0 0 4px rgba(204,0,0,.65)); }
 .score-page-svg .active-note .notehead use, .score-page-svg .active-note .notehead path, .score-page-svg .active-note .notehead ellipse { fill: #c00 !important; stroke: #c00 !important; }
-.score-cursor { position: absolute; z-index: 4; top: 0; left: 0; width: 2px; height: 0; background: #0878ef; box-shadow: 0 0 0 1px rgba(8,120,239,.12), 0 0 10px rgba(8,120,239,.45); pointer-events: none; }
-.score-cursor::before { position: absolute; top: 3px; left: -4px; width: 10px; height: 10px; border-radius: 50%; background: #0878ef; box-shadow: 0 0 0 3px rgba(8,120,239,.16); content: ""; }
+.score-cursor { fill: #3b82f6; fill-opacity: .28; stroke: none; pointer-events: none; }
 .score-page-svg .active-measure > .staff { opacity: .88; }
 .score-heading .eyebrow { margin-bottom: 1px; }
 .methods-heading { min-height: 48px; }

@@ -4,9 +4,9 @@
 
 The WebAssembly Humdrum engraving toolkit and ESM wrapper in `vendor/verovio/` are from Verovio, copyright the Verovio contributors, under LGPL-3.0-only. The LGPL text is included in `vendor/verovio/LICENSE-LGPL-3.0.txt`. Project: <https://github.com/rism-digital/verovio>.
 
-## TimGM6mb SoundFont
+## Salamander Grand Piano
 
-`assets/audio/TimGM6mb.sf2` is distributed under GPL-2.0-only. Copyright details and license are included in `assets/audio/TimGM6mb-Copyright.txt` and `assets/audio/TimGM6mb-GPL-2.0.txt`.
+Salamander Grand Piano V3 by Alexander Holm, FreePats SF2 by Roberto (https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html). CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ . Stereo 48 kHz, all 16 velocity layers, samples longer than 8 s faded from 7.5 to 8 s and stored as FLAC. See piano/SOURCE-README.txt.
 
 ## FluidSynth and js-synthesizer
 

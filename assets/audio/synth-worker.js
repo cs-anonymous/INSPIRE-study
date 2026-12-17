@@ -34,15 +34,17 @@ OF SUCH DAMAGE.
 //# sourceMappingURL=js-synthesizer.min.js.map
 ;
 // This runs after the bundled FluidSynth and JSSynth scripts in a dedicated worker.
-self.onmessage = async ({ data: { midi, soundFont } }) => {
+self.onmessage = async ({ data: { midi, soundFont, durationSeconds } }) => {
   let synth;
   try {
     await JSSynth.waitForReady();
     const sampleRate = 44100;
     const blockSize = 4096;
-    const left = new Float32Array(blockSize);
-    const right = new Float32Array(blockSize);
     const chunks = [];
+    const maximumFrames = Number.isFinite(durationSeconds)
+      ? Math.ceil(durationSeconds * sampleRate)
+      : Infinity;
+    let renderedFrames = 0;
 
     synth = new JSSynth.Synthesizer();
     synth.init(sampleRate, { initialGain: 0.55, chorusActive: false, reverbActive: false });
@@ -50,19 +52,23 @@ self.onmessage = async ({ data: { midi, soundFont } }) => {
     await synth.addSMFDataToPlayer(midi);
     await synth.playPlayer();
 
-    while (synth.isPlayerPlaying()) {
+    while (synth.isPlayerPlaying() && renderedFrames < maximumFrames) {
+      const frameCount = Math.min(blockSize, maximumFrames - renderedFrames);
+      const left = new Float32Array(frameCount);
+      const right = new Float32Array(frameCount);
       synth.render([left, right]);
-      const pcm = new DataView(new ArrayBuffer(blockSize * 4));
-      for (let i = 0; i < blockSize; i++) {
+      const pcm = new DataView(new ArrayBuffer(frameCount * 4));
+      for (let i = 0; i < frameCount; i++) {
         pcm.setInt16(i * 4, Math.round(Math.max(-1, Math.min(1, left[i])) * 32767), true);
         pcm.setInt16(i * 4 + 2, Math.round(Math.max(-1, Math.min(1, right[i])) * 32767), true);
       }
       chunks.push(pcm.buffer);
+      renderedFrames += frameCount;
     }
     if (!chunks.length) throw new Error('FluidSynth did not render any audio.');
 
     const header = new DataView(new ArrayBuffer(44));
-    const dataSize = chunks.length * blockSize * 4;
+    const dataSize = renderedFrames * 4;
     header.setUint32(0, 0x52494646); // RIFF
     header.setUint32(4, 36 + dataSize, true);
     header.setUint32(8, 0x57415645); // WAVE

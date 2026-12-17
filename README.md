@@ -6,17 +6,17 @@
 
 ## 曲目与片段
 
-计划选取 5 首 PC50 曲目和 3 首 ASAP23 曲目。选曲保留此前指定的三首 PC50 曲目，并加入节奏、风格和作曲家不同的作品。ASAP23 分别选择巴赫、贝多芬和拉威尔，避免三个案例集中在同一作曲家。片段按共同乐谱位置确定，不按每种方法分别挑选乐句。具体小节、score beat 范围、Human 试听起点和各音频时长列在本设计后文，供试听核对。
+计划选取 5 首 PC50 曲目和 3 首 ASAP23 曲目。选曲保留此前指定的三首 PC50 曲目，并加入节奏、风格和作曲家不同的作品。ASAP23 分别选择舒曼、贝多芬和拉威尔，避免三个案例集中在同一作曲家。片段按共同乐谱位置确定，不按每种方法分别挑选乐句。具体小节、score beat 范围、Human 试听起点和各音频时长列在本设计后文，供试听核对。
 
 | 数据集与编号 | 曲目 | 选择理由 |
 | --- | --- | --- |
-| PC50 01 | Chopin, *Fantaisie-Impromptu*, Op. 66 | 开头 Human 0:04–0:26，快速连续音型，考察密集音符中的速度层次与流畅度 |
-| PC50 02 | Liszt, *Liebesträume* No. 3, S. 541 | Human 1:47–2:11，抒情旋律段，考察速度伸缩和力度塑形 |
-| PC50 24 | Rimsky-Korsakov, *Flight of the Bumblebee* | 第 15–49 小节，高速音型段，考察快速演奏中的稳定性与清晰度 |
-| PC50 50 | Lyadov, *Prelude* in F major, Op. 40 No. 3 | 第 8–15 小节，慢速、较稀疏织体，观察慢速表达和长音处理 |
+| PC50 01 | Chopin, *Fantaisie-Impromptu*, Op. 66 | 序奏和第一主题段，快速连续音型，考察密集音符中的速度层次与流畅度 |
+| PC50 02 | Liszt, *Liebesträume* No. 3, S. 541 | 第 39–51 小节，抒情旋律段，考察速度伸缩和力度塑形 |
+| PC50 24 | Rimsky-Korsakov, *Flight of the Bumblebee* | 第 17–54 小节，高速音型段，考察快速演奏中的稳定性与清晰度 |
+| PC50 12 | Grieg, *Lyric Pieces*, Book 3, Op. 43 No. 1, *Butterfly* | 第 16–26 小节，从 dolce 到下一次恢复原速之前 |
 | PC50 14 | Mozart, *Twelve Variations in C*, K. 265 | 完整 Variation 6 并延伸到 Variation 7 开头，展现同一主题的变奏处理 |
-| ASAP23 06 | Beethoven, Piano Sonata No. 2, movement I | 第 69–91 小节，古典奏鸣曲段落，考察动机、节拍和乐句的一致性 |
-| ASAP23 02 | Bach, Fugue in A minor, BWV 864 | 第 31–38 小节，巴洛克复调片段，考察节拍与声部线条 |
+| ASAP23 06 | Beethoven, Piano Sonata No. 2, movement I | 第 59–92 小节，古典奏鸣曲段落，考察动机、节拍和乐句的一致性 |
+| ASAP23 23 | Schumann, *Kreisleriana*, Op. 16 No. 1 | 第 56–78 小节，快速段落回归至曲尾 |
 | ASAP23 22 | Ravel, *Miroirs* No. 3, *Une barque sur l’océan* | 第 29–38 小节，印象派流动织体，考察宽幅音色和动态处理 |
 
 上述曲目是有意选择的案例，PC50 与 ASAP23 的数量不按数据集规模比例分配。它们覆盖不同作曲家和风格，并包含适合观察模型表现的片段。展示时应说明这一选曲方式，避免把案例结果解释成对整套曲目的无偏抽样。
@@ -54,20 +54,18 @@ Score MIDI 作为默认的乐谱参考显示，不进入音频评分。DExter �
 
 ### 片段试听定位
 
-小节范围按各曲目 Kern 谱从开头数起的小节序号，起始小节包含在内，结束小节不包含。括号中的 score beat 是对齐 sidecar 使用的四分音符拍坐标。“Score MIDI 起点”可用于在完整版页面跳转试听；生成方法应按其各自 MIDI 的对齐位置播放。所有方法裁切同一谱面拍范围，所以实际音频时长会随演奏速度变化。下表预计时长来自现有对齐数据。正式出题前仍须试听并核对边界、音乐完整性和对齐质量。
+小节序号以全曲谱面为准，表中末小节包含在试听片段内。每道题独立排版选定的小节，并从同一谱面范围导出六条 MIDI，统一用浏览器钢琴音源播放。片段保留各自源文件的演奏时序，评分页没有额外做 score-span 时间缩放。全曲指标计算时会把预测和 Human 参考的起音跨度统一缩放到 Score MIDI 的起音跨度。
 
-| 曲目 | 小节与 score beat 范围 | Human 片段试听 | 六种评分音频的预计时长范围 |
-| --- | --- | ---: | ---: |
-| PC50 01 Chopin | Human 0:04–0:26，beat 8.221–63.544 | [播放](case-study/clips/PC50-01/9e0f1439d6ed.mp3) | 19.6–23.0 秒 |
-| PC50 02 Liszt | Human 1:47–2:11，beat 251.495–337.056 | [播放](case-study/clips/PC50-02/7ff70de8d8f0.mp3) | 24.0–62.5 秒 |
-| PC50 24 Rimsky-Korsakov | 小节 15–49，beat 28–100 | [播放](case-study/clips/PC50-24/ba25e0fe0af5.mp3) | 20.7–39.3 秒 |
-| PC50 50 Lyadov | 小节 8–15，beat 19–46 | [播放](case-study/clips/PC50-50/aae132914998.mp3) | 12.9–30.0 秒 |
-| PC50 14 Mozart | 完整 Variation 6 与 Variation 7 开头，beat 292–364 | [播放](case-study/clips/PC50-14-var6-var7/bf4607e99d06.mp3) | 17.4–35.3 秒 |
-| ASAP23 06 Beethoven | 小节 69–91，beat 134.5–182.5 | [播放](case-study/clips/ASAP23-06/68da38c4360a.mp3) | 19.0–30.6 秒 |
-| ASAP23 02 Bach | 小节 31–38，beat 135–175.5 | [播放](case-study/clips/ASAP23-02/b146f10cea67.mp3) | 10.0–30.4 秒 |
-| ASAP23 22 Ravel | 小节 29–38，beat 59–93.525 | [播放](case-study/clips/ASAP23-22/25b795b9002e.mp3) | 10.7–53.6 秒 |
-
-PC50 01 和 PC50 02 的 Human 边界按指定试听时间设置。其他曲目按小节或乐句边界切分，Human 时长以约 20–40 秒为目标。Mozart K.265 的片段覆盖 Variation 6 全段和 Variation 7 前半段。表中各方法的预计时长来自逐音对齐结果。部分模型的演奏速度与 Human 差异较大，因此对应片段长度也会不同。48 条片段及其起止位置已写入 `case-study/cases.json`，音频保存在 `case-study/clips/`。正式招募前仍须人工试听核对边界、音乐完整性和对齐质量。
+| 曲目 | 小节 | 原始 Score MIDI 拍范围 | Human 原文件位置与片段时长 | 六种 MIDI 时长范围 |
+| --- | ---: | ---: | ---: | ---: |
+| PC50 01 Chopin | 1–16 | 0–64 | 0.00–26.43 秒（片段 26.4 秒） | 23.0–27.5 秒 |
+| PC50 02 Liszt | 39–51 | 252–330 | 107.00–128.85 秒（片段 21.8 秒） | 21.8–56.6 秒 |
+| PC50 14 Mozart | 146–177 | 288–352 | 132.54–161.04 秒（片段 28.5 秒） | 15.2–31.4 秒 |
+| PC50 24 Rimsky-Korsakov | 17–54 | 32–108 | 9.06–33.85 秒（片段 24.8 秒） | 21.8–41.3 秒 |
+| PC50 12 Grieg | 16–26 | 84–128 | 48.47–74.56 秒（片段 26.1 秒） | 15.5–34.8 秒 |
+| ASAP23 23 Schumann | 56–78 | 198.25–242.25 | 147.66–174.50 秒（片段 26.8 秒） | 15.2–30.8 秒 |
+| ASAP23 06 Beethoven | 59–92 | 114.5–182.5 | 55.63–88.70 秒（片段 33.1 秒） | 27.7–42.8 秒 |
+| ASAP23 22 Ravel | 29–38 | 59–89 | 80.57–104.40 秒（片段 23.8 秒） | 9.2–45.4 秒 |
 
 ## 记录与分析
 
@@ -80,15 +78,15 @@ PC50 01 和 PC50 02 的 Human 边界按指定试听时间设置。其他曲目�
 ## 页面与素材
 
 - `test.html` 是完整对比页面，提供 PC50 和 ASAP23 的全曲列表、指标、乐谱和 8 种方法的试听。
-- `case-study.html` 先展示研究说明并收集参与者的钢琴演奏熟悉度，再提供 Chopin Scherzo No. 2 和 Glinka The Lark 两个评分示例。示例与正式评价共用 `.krn` 乐谱查看器，音符高亮和播放光标随试听进度同步。正式评价包含八道题，每题对应一首作品和六段匿名音频。六段音频的十二项星级评分暂存在浏览器中，点击“下一题”时整题一次提交。正式乐谱只显示选段所在小节及前后两个小节。
+- `case-study.html` 先展示研究说明并收集参与者的钢琴演奏熟悉度，再提供 Chopin Scherzo No. 2 和 Glinka The Lark 两个评分示例。示例与正式评价共用乐谱查看器，音符高亮和播放光标随试听进度同步。正式评价包含八道题，每题对应一首作品和六段匿名音频。六段音频的十二项星级评分暂存在浏览器中，点击“下一题”时整题一次提交。正式乐谱显示试听片段对应的小节。
 - `results.html` 显示服务器收到的会话与逐题评分，提供 CSV 和 JSON 下载。
 - 页面使用 FastAPI 提供同源 API。会话和评分保存在 SQLite 数据库 `data/responses.sqlite3`，由 `INSPIRE_STUDY_DATA_DIR` 环境变量指定的目录持久化。只有至少完成一道题的会话会写入数据库。每道评分在提交时立即写入数据库，重复提交相同参与者和题号时更新原记录。
 - 页面地址为 `/test.html`、`/case-study.html` 和 `/results.html`。安装 `requirements.txt` 中的依赖后，在本目录运行 `uvicorn server:app --host 0.0.0.0 --port 8002`，然后访问 `http://<服务器地址>:8002/`。SQLite 数据库保存在 `data/responses.sqlite3`，部署时应将 `data/` 放在可持久化、当前服务用户可写的目录。
 - `server.py` 实现页面路由、评分 API、SQLite 存储和 CSV/JSON 导出。
 - `study-data.json` 保存逐曲与汇总指标，以及对应乐谱、MIDI、音频和对齐文件的路径。
 - `PC50/` 与 `ASAP23/` 保存全曲乐谱、MIDI、MP3 和播放对齐 sidecar。
-- `case-study/cases.json` 保存评分曲目、固定谱面范围、匿名音频文件名及方法映射。
-- `scripts/prepare_case_study_clips.py` 根据案例清单和全曲音频重建固定试听片段，需要系统安装 FFmpeg。
+- `case-study/cases.json` 保存评分曲目、固定谱面范围、匿名 MIDI 文件名及方法映射。
+- `scripts/prepare_case_study_clips.py` 用于重建旧版 MP3 试听片段，需要系统安装 FFmpeg。
 - `scripts/prepare_alignments.py` 用于生成播放对齐 sidecar。两个页面共用 `scoreViewer.js` 渲染乐谱与跟随播放高亮，并共用 `performanceTimeline.js` 和 `scoreNoteAlignment.js` 计算对齐。
 - `assets/audio/` 保存浏览器 MIDI 合成器和 SoundFont。`vendor/verovio/` 保存 Humdrum 乐谱渲染所需的 Verovio WebAssembly 文件。
 - `case-study/listening-examples/` 保存由对应 MusicXML 片段转换而来的 Chopin 和 Glinka `.krn` 乐谱及示例音频。
@@ -98,3 +96,14 @@ PC50 01 和 PC50 02 的 Human 边界按指定试听时间设置。其他曲目�
 评估结果页只显示简要记录列表，完整数据可下载为 CSV 或 JSON。备份数据库时建议使用 SQLite 的在线备份接口，或先停止服务后复制 `data/responses.sqlite3`。
 
 第三方组件和音源许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+## 网页钢琴音源
+
+完整对比、练习和正式评估统一使用 Salamander Grand Piano V3。浏览器按 MIDI 音高和力度加载 FLAC 采样，重建当前演奏需要的 SF2 后交给 FluidSynth。全库约 108 MB，包含 480 组立体声采样，48 kHz，16 层力度。仅超过 8 秒的采样在第 7.5–8 秒淡出。出处与许可见 THIRD_PARTY_NOTICES.md。
+
+重新生成需要 FreePats V3+20200602 SF2、Python、NumPy 和 FFmpeg。
+
+```sh
+python tools/salamander_b.py /path/to/SalamanderGrandPiano-V3+20200602.sf2 /tmp/eight 8
+python tools/pack_piano.py /tmp/eight.sf2 assets/audio/piano
+```

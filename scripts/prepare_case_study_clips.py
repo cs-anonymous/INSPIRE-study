@@ -25,6 +25,8 @@ def main() -> None:
         key = f"{case['corpus']}/{case['rank']:02}"
         work = works[key]
         for method, clip in case['clips'].items():
+            if 'midi' in clip:
+                continue
             output = ROOT / clip['audio']
             output.parent.mkdir(parents=True, exist_ok=True)
             source = ROOT / work['audio'][method]

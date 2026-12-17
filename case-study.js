@@ -1,11 +1,12 @@
-import { ScoreViewer } from './scoreViewer.js'
+import { ScoreViewer } from './scoreViewer.js?v=20261217-mobile-score'
+import { renderMidiAudio } from './midiPlayback.js?v=20261218-piano'
 
 
-const manifest = await fetch('case-study/cases.json').then(response => {
+const manifest = await fetch('case-study/cases.json?v=20261218-piano', { cache: 'no-store' }).then(response => {
   if (!response.ok) throw new Error('无法读取案例音频清单。')
   return response.json()
 })
-const examples = await fetch('case-study/listening-examples.json').then(response => {
+const examples = await fetch('case-study/listening-examples.json?v=20261217-phrase-excerpts', { cache: 'no-store' }).then(response => {
   if (!response.ok) throw new Error('无法读取试听样例清单。')
   return response.json()
 })
@@ -14,15 +15,15 @@ const LABELS = ['Audio A', 'Audio B', 'Audio C', 'Audio D', 'Audio E', 'Audio F'
 const TOTAL_RESPONSES = manifest.works.length * METHODS.length
 const TOTAL_QUESTIONS = manifest.works.length
 const elements = Object.fromEntries([
-  'startError', 'studyIntro', 'pianoExperience', 'introError', 'beginExamples', 'listeningExamples', 'examplesList', 'exampleTitle', 'exampleProgress', 'exampleScoreStage', 'previousExample', 'nextExample', 'beginFormal', 'ratingLayout', 'workProgress', 'questionError', 'finishStudy', 'previousWork', 'nextWork',
-  'scoreCorpus', 'scoreTitle', 'scoreMeasures', 'fullScoreLink', 'scoreStage', 'recordingList',
+  'startError', 'studyIntro', 'pianoExperience', 'introError', 'beginExamples', 'listeningExamples', 'examplesList', 'exampleTitle', 'exampleProgress', 'exampleScoreStage', 'previousExample', 'nextExample', 'beginFormal', 'ratingLayout', 'workProgress', 'questionError', 'previousWork', 'nextWork',
+  'scoreCorpus', 'scoreTitle', 'scoreMeasures', 'fullScoreLink', 'scoreStage', 'recordingList', 'exampleMeasures',
   'doneView', 'completionCopy',
 ].map(id => [id, document.getElementById(id === 'scoreStage'
   ? 'case-score-stage'
   : id.replace(/[A-Z]/g, value => `-${value.toLowerCase()}`))]))
 
-const scoreViewer = new ScoreViewer(elements.scoreStage)
-const exampleScoreViewer = new ScoreViewer(elements.exampleScoreStage)
+const scoreViewer = new ScoreViewer(elements.scoreStage, { responsive: true })
+const exampleScoreViewer = new ScoreViewer(elements.exampleScoreStage, { responsive: true })
 let session
 let selectedWork = null
 let activeAudio = null
@@ -112,6 +113,13 @@ function createStarRating(track, field, label) {
   group.className = 'star-rating'
   group.setAttribute('role', 'radiogroup')
   group.setAttribute('aria-label', `${track.label} · ${label}`)
+  const updateStars = (previewScore = track[field]) => {
+    group.querySelectorAll('.star-button').forEach((star, index) => {
+      star.classList.toggle('selected', track[field] === index + 1)
+      star.classList.toggle('in-range', previewScore !== null && index + 1 <= previewScore)
+      star.setAttribute('aria-checked', String(track[field] === index + 1))
+    })
+  }
   for (let score = 1; score <= 5; score++) {
     const button = document.createElement('button')
     button.type = 'button'
@@ -124,19 +132,20 @@ function createStarRating(track, field, label) {
     button.disabled = track.saving
     button.classList.toggle('selected', track[field] === score)
     button.classList.toggle('in-range', track[field] !== null && score <= track[field])
+    button.addEventListener('mouseenter', () => updateStars(score))
+    button.addEventListener('focus', () => updateStars(score))
     button.addEventListener('click', () => {
       track[field] = score
-      group.querySelectorAll('.star-button').forEach((star, index) => {
-        const selected = index + 1 === score
-        star.classList.toggle('selected', selected)
-        star.classList.toggle('in-range', index + 1 <= score)
-        star.setAttribute('aria-checked', String(selected))
-      })
+      updateStars()
       persistLocalCopy()
       updateNavigation()
     })
     group.append(button)
   }
+  group.addEventListener('mouseleave', () => updateStars())
+  group.addEventListener('focusout', event => {
+    if (!group.contains(event.relatedTarget)) updateStars()
+  })
   return group
 }
 
@@ -182,7 +191,10 @@ function createExampleRating(label, score) {
 }
 
 function renderListeningExamples() {
-  document.querySelectorAll('.example-recording-row audio').forEach(audio => audio.pause())
+  document.querySelectorAll('.example-recording-row audio').forEach(audio => {
+    audio.pause()
+    if (audio.src.startsWith('blob:')) URL.revokeObjectURL(audio.src)
+  })
   activeExampleAudio = null
   exampleScoreViewer.resetPlayback()
   const example = examples.works[exampleIndex]
@@ -204,9 +216,10 @@ function renderListeningExamples() {
     identity.append(name)
 
     const audio = document.createElement('audio')
-    audio.preload = 'metadata'
-    audio.src = `/${sample.path}`
+    audio.preload = 'none'
     audio.setAttribute('aria-label', `${sample.label} 演奏音频`)
+    let timeline
+    let preparing = false
     const play = document.createElement('button')
     play.type = 'button'
     play.className = 'play-method'
@@ -235,10 +248,34 @@ function renderListeningExamples() {
           activeExampleAudio = audio
           exampleScoreViewer.resetPlayback()
         }
+        if (preparing) return
+        preparing = true
+        play.disabled = true
+        play.textContent = '…'
         try {
+          if (!audio.src) {
+            const [audioBlob, midiResponse] = await Promise.all([
+              renderMidiAudio(sample.midiPath),
+              fetch(`/${sample.midiPath}`),
+            ])
+            if (!midiResponse.ok) throw new Error('无法读取试听 MIDI。')
+            const midi = await midiResponse.arrayBuffer()
+            timeline = await exampleScoreViewer.timelineFromMidi(midi)
+            if (!audio.isConnected || activeExampleAudio !== audio) return
+            audio.src = URL.createObjectURL(audioBlob)
+            audio.load()
+          }
           await audio.play()
         } catch (error) {
           console.error('试听播放失败。', error)
+        } finally {
+          preparing = false
+          play.disabled = false
+          if (audio.paused) {
+            play.textContent = '▶'
+            play.classList.remove('is-playing')
+            play.setAttribute('aria-label', `播放 ${sample.label}`)
+          }
         }
       } else {
         audio.pause()
@@ -258,10 +295,13 @@ function renderListeningExamples() {
       play.setAttribute('aria-label', `播放 ${sample.label}`)
     })
     slider.addEventListener('input', () => { audio.currentTime = Number(slider.value) })
-    const followPlayback = () => {
-      if (activeExampleAudio === audio) {
-        exampleScoreViewer.highlightProgress(audio.currentTime / (audio.duration || 25))
+    const updateScore = () => {
+      if (activeExampleAudio === audio && audio.isConnected && timeline && !audio.seeking) {
+        exampleScoreViewer.highlight(timeline, audio.currentTime)
       }
+    }
+    const followPlayback = () => {
+      updateScore()
       if (!audio.paused && audio.isConnected) frame = requestAnimationFrame(followPlayback)
     }
     let frame
@@ -274,17 +314,15 @@ function renderListeningExamples() {
       slider.value = String(audio.currentTime)
       slider.max = String(audio.duration || 30)
       time.textContent = `${formatClock(audio.currentTime)} / ${formatClock(audio.duration)}`
-      if (activeExampleAudio === audio) {
-        exampleScoreViewer.highlightProgress(audio.currentTime / (audio.duration || 25))
-      }
+      updateScore()
     })
-    audio.addEventListener('seeking', () => exampleScoreViewer.resetPlayback())
     audio.addEventListener('seeked', () => {
-      if (activeExampleAudio === audio) {
-        exampleScoreViewer.highlightProgress(audio.currentTime / (audio.duration || 25))
-      }
+      updateScore()
     })
-    audio.addEventListener('ended', () => { activeExampleAudio = null })
+    audio.addEventListener('ended', () => {
+      activeExampleAudio = null
+      exampleScoreViewer.resetPlayback()
+    })
 
     const rhythm = document.createElement('div')
     rhythm.className = 'rating-cell example-rating-cell'
@@ -300,12 +338,13 @@ function renderListeningExamples() {
   })
   elements.examplesList.replaceChildren(header, ...rows)
   elements.exampleTitle.textContent = example.title
-  elements.exampleProgress.textContent = `${exampleIndex + 1} / ${examples.works.length}`
+  elements.exampleProgress.textContent = `试听示例 ${exampleIndex + 1} / ${examples.works.length}`
+  elements.exampleMeasures.textContent = `第 ${example.measureStart}–${example.measureEnd} 小节`
   elements.previousExample.disabled = exampleIndex === 0
   elements.nextExample.hidden = exampleIndex === examples.works.length - 1
   elements.beginFormal.hidden = exampleIndex !== examples.works.length - 1
   elements.exampleScoreStage.innerHTML = '<div class="case-score-placeholder">正在排版乐谱…</div>'
-  void exampleScoreViewer.render(example.scorePath, example.scoreStartBeat, example.scoreEndBeat).catch(error => {
+  void exampleScoreViewer.render(example.scorePath).catch(error => {
     console.error('无法排版试听示例乐谱。', error)
     const message = document.createElement('div')
     message.className = 'case-score-placeholder'
@@ -323,7 +362,7 @@ function renderRecordings() {
     heading.textContent = label
     header.append(heading)
   }
-  const rows = selectedWork.tracks.map((track, index) => {
+  const rows = selectedWork.tracks.map(track => {
     const work = selectedWork.work
     let timeline
     const row = document.createElement('article')
@@ -337,12 +376,11 @@ function renderRecordings() {
     name.textContent = track.label
     const subtitle = document.createElement('span')
     subtitle.className = 'audio-subtitle'
-  subtitle.textContent = track.saving ? '正在保存' : track.error ? track.error : track.saved ? '已保存' : ''
+    subtitle.textContent = track.saving ? '正在保存' : track.error || (track.saved ? '已保存' : '')
     identity.append(name, subtitle)
 
     const audio = document.createElement('audio')
     audio.preload = 'metadata'
-    audio.src = `/${track.clip.audio}`
     audio.setAttribute('aria-label', `${track.label} 演奏音频`)
     const play = document.createElement('button')
     play.type = 'button'
@@ -355,6 +393,7 @@ function renderRecordings() {
     slider.max = String(track.clip.duration)
     slider.step = '.05'
     slider.value = '0'
+    slider.disabled = true
     slider.className = 'clip-seek method-progress'
     slider.setAttribute('aria-label', `${track.label} 播放位置`)
     slider.addEventListener('input', () => { audio.currentTime = Number(slider.value) })
@@ -370,19 +409,43 @@ function renderRecordings() {
         document.querySelectorAll('.recording-row audio').forEach(other => {
           if (other !== audio) other.pause()
         })
+        activeAudio = audio
+        play.disabled = true
+        if (!audio.src) play.textContent = '…'
         try {
+          if (!audio.src) {
+            const [blob, alignment] = await Promise.all([
+              renderMidiAudio(track.clip.midi, { cache: false }),
+              loadAlignment(work, track),
+            ])
+            if (activeAudio !== audio || !audio.isConnected) return
+            timeline = await scoreViewer.timeline(alignment)
+            if (activeAudio !== audio || !audio.isConnected) return
+            audio.src = URL.createObjectURL(blob)
+            audio.currentTime = track.previousTime
+            slider.disabled = false
+          }
+          scoreViewer.resetPlayback()
+          track.error = ''
+          updateRatingRow(track)
           await audio.play()
         } catch (error) {
+          if (audio.isConnected) {
+            track.error = '播放失败，请重试'
+            updateRatingRow(track)
+          }
           console.error('演奏播放失败。', error)
+        } finally {
+          play.disabled = false
+          if (audio.paused) play.textContent = '▶'
         }
       } else {
         audio.pause()
       }
     })
 
-    audio.currentTime = track.previousTime
     slider.value = String(track.previousTime)
-    audio.addEventListener('play', async () => {
+    audio.addEventListener('play', () => {
       if (!audio.isConnected) return
       play.textContent = 'Ⅱ'
       play.classList.add('is-playing')
@@ -390,23 +453,10 @@ function renderRecordings() {
       document.querySelectorAll('.recording-row audio').forEach(other => {
         if (other !== audio) other.pause()
       })
-      if (activeAudio !== audio || audio.currentTime === 0) scoreViewer.resetPlayback()
       activeAudio = audio
       track.playCount++
       session.events.push({ type: 'audio-played', sampleId: work.id, audioLabel: track.label, at: new Date().toISOString() })
-      try {
-        if (!timeline) {
-          const revision = scoreViewer.revision
-          track.alignment ??= loadAlignment(work, track)
-          const alignment = await track.alignment
-          if (revision !== scoreViewer.revision || activeAudio !== audio || !audio.isConnected) return
-          timeline = await scoreViewer.timeline(alignment)
-        }
-        updateScore()
-      } catch (error) {
-        track.alignment = null
-        if (activeAudio === audio) console.error('无法读取谱面对齐数据。', error)
-      }
+      updateScore()
     })
     audio.addEventListener('pause', () => {
       play.textContent = '▶'
@@ -414,10 +464,16 @@ function renderRecordings() {
       play.setAttribute('aria-label', `播放 ${track.label}`)
       if (!audio.ended) session.events.push({ type: 'audio-paused', sampleId: work.id, audioLabel: track.label, at: new Date().toISOString() })
     })
-    audio.addEventListener('ended', () => { track.playbackFinished = true })
+    audio.addEventListener('ended', () => {
+      track.playbackFinished = true
+      if (activeAudio === audio) {
+        activeAudio = null
+        scoreViewer.resetPlayback()
+      }
+    })
     const updateScore = () => {
       if (audio === activeAudio && audio.isConnected && timeline && !audio.seeking) {
-        scoreViewer.highlight(timeline, track.clip.start + audio.currentTime)
+        scoreViewer.highlight(timeline, audio.currentTime)
       }
     }
     let frame
@@ -436,10 +492,7 @@ function renderRecordings() {
     audio.addEventListener('seeked', () => {
       track.previousTime = audio.currentTime
       track.seeking = false
-      if (activeAudio === audio && audio.isConnected) {
-        scoreViewer.resetPlayback()
-        updateScore()
-      }
+      if (activeAudio === audio && audio.isConnected) updateScore()
     })
 
     const rhythm = document.createElement('div')
@@ -457,7 +510,7 @@ function renderRecordings() {
 
 async function saveQuestion() {
   if (!selectedWork.tracks.every(track => track.rhythmRating !== null && track.expressionRating !== null)) {
-    elements.questionError.textContent = '请完成本题六段音频的节奏自然度和表现力评分，再进入下一题。'
+    elements.questionError.textContent = '请完成本题六段音频的节奏自然度和表现力评分。'
     elements.questionError.hidden = false
     return false
   }
@@ -485,8 +538,7 @@ async function saveQuestion() {
     responseSeconds: Math.max(0, (Date.parse(submittedAt) - Date.parse(openedAt)) / 1000),
   }))
   selectedWork.tracks.forEach(track => { track.saving = true; track.error = '' })
-  elements.nextWork.disabled = true
-  elements.finishStudy.disabled = true
+  updateNavigation()
   updateRatingRows()
   try {
     await api('/api/responses', { participantId: session.id, responses, session: sessionPayload() })
@@ -496,10 +548,9 @@ async function saveQuestion() {
     session.events.push({ type: 'question-submitted', sampleId: selectedWork.work.id, questionNumber: currentWorkIndex + 1, at: submittedAt })
     session.wallClockSeconds = (Date.parse(submittedAt) - Date.parse(session.startedAt)) / 1000
     persistLocalCopy()
-    updateNavigation()
     return true
   } catch (error) {
-    elements.questionError.textContent = `本题提交失败：${error.message}。请重试后再进入下一题。`
+    elements.questionError.textContent = `本题提交失败：${error.message}。请重试。`
     elements.questionError.hidden = false
     return false
   } finally {
@@ -516,14 +567,16 @@ function updateRatingRows() {
 function updateNavigation() {
   const completedQuestions = new Set(session.responses.map(response => response.sampleId)).size
   elements.workProgress.textContent = `第 ${currentWorkIndex + 1} / ${session.works.length} 题 · 已提交 ${completedQuestions} / ${session.works.length} 题`
-  elements.previousWork.disabled = currentWorkIndex === 0
-  const questionComplete = selectedWork?.tracks.every(track => track.rhythmRating !== null && track.expressionRating !== null)
-  elements.nextWork.disabled = currentWorkIndex >= session.works.length - 1 || !questionComplete
-  elements.finishStudy.disabled = !questionComplete
+  const busy = session.status !== 'in progress' || selectedWork.tracks.some(track => track.saving)
+  const questionComplete = selectedWork.tracks.every(track => track.rhythmRating !== null && track.expressionRating !== null)
+  const isLastQuestion = currentWorkIndex === session.works.length - 1
+  elements.previousWork.disabled = busy || currentWorkIndex === 0
+  elements.nextWork.textContent = isLastQuestion ? '提交' : '下一题 →'
+  elements.nextWork.disabled = busy || !questionComplete
 }
 
 async function selectWork(entry, index) {
-  document.querySelectorAll('.recording-row audio').forEach(audio => audio.pause())
+  releaseRecordings()
   activeAudio = null
   currentWorkIndex = index
   selectedWork = entry
@@ -541,7 +594,7 @@ async function selectWork(entry, index) {
   renderRecordings()
   elements.scoreStage.innerHTML = '<div class="case-score-placeholder">正在排版乐谱…</div>'
   try {
-    await scoreViewer.render(work.scorePath, work.scoreStartBeat, work.scoreEndBeat)
+    await scoreViewer.render(work.excerptScorePath)
   } catch (error) {
     if (selectedWork !== entry) return
     const message = document.createElement('div')
@@ -553,18 +606,27 @@ async function selectWork(entry, index) {
 }
 
 async function loadAlignment(work, track) {
-  const path = `${work.corpus}/${String(work.rank).padStart(2, '0')}/${track.method}.alignment.json`
-  const response = await fetch(path)
+  const response = await fetch(work.excerptAlignmentPath)
   if (!response.ok) throw new Error(`无法读取 ${track.label} 的谱面对齐数据。`)
-  return response.json()
+  const data = await response.json()
+  return data[track.method]
+}
+
+function releaseRecordings() {
+  elements.recordingList.querySelectorAll('audio').forEach(audio => {
+    audio.pause()
+    if (audio.src.startsWith('blob:')) URL.revokeObjectURL(audio.src)
+  })
+  activeAudio = null
 }
 
 async function finishSession() {
   if (!await saveQuestion()) return
-  document.querySelectorAll('.recording-row audio').forEach(audio => audio.pause())
+  releaseRecordings()
   const now = new Date().toISOString()
   session.completedAt = now
   session.status = session.responses.length === TOTAL_RESPONSES ? 'complete' : 'incomplete'
+  updateNavigation()
   session.wallClockSeconds = (Date.parse(now) - Date.parse(session.startedAt)) / 1000
   session.events.push({ type: 'session-ended', at: now })
   persistLocalCopy()
@@ -580,6 +642,7 @@ async function finishSession() {
   const seconds = Math.round(session.wallClockSeconds % 60)
   const completedQuestions = new Set(session.responses.map(response => response.sampleId)).size
   elements.completionCopy.textContent = `已提交 ${completedQuestions} / ${session.works.length} 题（共 ${session.responses.length} 条音频评分）。本次用时 ${minutes} 分 ${seconds} 秒。`
+  elements.doneView.querySelector('h1').focus()
 }
 
 async function startSession() {
@@ -622,18 +685,21 @@ elements.nextExample.addEventListener('click', () => {
     renderListeningExamples()
   }
 })
-elements.finishStudy.addEventListener('click', finishSession)
 elements.previousWork.addEventListener('click', () => {
   if (currentWorkIndex > 0) void selectWork(session.works[currentWorkIndex - 1], currentWorkIndex - 1)
 })
 elements.nextWork.addEventListener('click', async () => {
-  if (currentWorkIndex >= session.works.length - 1 || !await saveQuestion()) return
+  if (currentWorkIndex >= session.works.length - 1) {
+    await finishSession()
+    return
+  }
+  if (!await saveQuestion()) return
   await selectWork(session.works[currentWorkIndex + 1], currentWorkIndex + 1)
 })
 document.addEventListener('keydown', event => {
-  if (event.altKey || event.ctrlKey || event.metaKey || event.target.closest('audio, button, input, select, textarea')) return
-  if (event.key === 'ArrowLeft' && currentWorkIndex > 0) void selectWork(session.works[currentWorkIndex - 1], currentWorkIndex - 1)
-  if (event.key === 'ArrowRight' && currentWorkIndex < session.works.length - 1) void selectWork(session.works[currentWorkIndex + 1], currentWorkIndex + 1)
+  if (elements.ratingLayout.hidden || event.altKey || event.ctrlKey || event.metaKey || event.target.closest('audio, button, input, select, textarea')) return
+  if (event.key === 'ArrowLeft') elements.previousWork.click()
+  if (event.key === 'ArrowRight' && currentWorkIndex < session.works.length - 1) elements.nextWork.click()
 })
 
 document.addEventListener('visibilitychange', () => {

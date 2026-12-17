@@ -6,29 +6,29 @@
       "audio": [
         {
           "label": "Audio A",
-          "path": "case-study/listening-examples/chopin_scherzo_no2/score.mp3",
-          "rhythmRating": 2,
-          "expressionRating": 2,
-          "reason": "力度和速度变化少，节奏规整，听感较机械。"
+          "rhythmRating": 3,
+          "expressionRating": 1,
+          "reason": "按谱面节奏正常演奏，但速度和力度变化少，听感较机械。",
+          "midiPath": "case-study/listening-examples/chopin_scherzo_no2/score.mid?v=phrase-end"
         },
         {
           "label": "Audio B",
-          "path": "case-study/listening-examples/chopin_scherzo_no2/human-expression.mp3",
-          "rhythmRating": 3,
+          "rhythmRating": 4,
           "expressionRating": 5,
-          "reason": "力度层次和乐句呼吸鲜明，节奏弹性也较大。"
+          "reason": "真人演奏的速度处理自然，力度层次和乐句呼吸鲜明。",
+          "midiPath": "case-study/listening-examples/chopin_scherzo_no2/human-expression.mid?v=phrase-end"
         },
         {
           "label": "Audio C",
-          "path": "case-study/listening-examples/chopin_scherzo_no2/human-rhythm.mp3",
-          "rhythmRating": 4,
-          "expressionRating": 3,
-          "reason": "音符间隔较稳定，同时保留适度的力度与乐句变化。"
+          "rhythmRating": 1,
+          "expressionRating": 4,
+          "reason": "力度和乐句塑造更鲜明，但快慢变化突兀，节奏自然度较低。",
+          "midiPath": "case-study/listening-examples/chopin_scherzo_no2/audio-c.mid?v=phrase-end"
         }
       ],
-      "scorePath": "case-study/listening-examples/chopin_scherzo_no2/score.krn",
-      "scoreStartBeat": 0.0,
-      "scoreEndBeat": 196.5
+      "scorePath": "case-study/listening-examples/chopin_scherzo_no2/score.krn?v=phrase-end",
+      "measureStart": 83,
+      "measureEnd": 130
     },
     {
       "id": "glinka_the_lark",
@@ -36,29 +36,29 @@
       "audio": [
         {
           "label": "Audio A",
-          "path": "case-study/listening-examples/glinka_the_lark/score.mp3",
-          "rhythmRating": 2,
-          "expressionRating": 2,
-          "reason": "力度和速度较为恒定，旋律线条的起伏感较弱。"
+          "rhythmRating": 3,
+          "expressionRating": 1,
+          "reason": "按谱面节奏正常演奏，但速度和力度变化少，听感较机械。",
+          "midiPath": "case-study/listening-examples/glinka_the_lark/score.mid?v=phrase"
         },
         {
           "label": "Audio B",
-          "path": "case-study/listening-examples/glinka_the_lark/human-expression.mp3",
-          "rhythmRating": 3,
+          "rhythmRating": 4,
           "expressionRating": 5,
-          "reason": "rubato、踏板与力度塑造出明显的旋律呼吸感。"
+          "reason": "真人演奏的速度处理自然，力度层次和乐句呼吸鲜明。",
+          "midiPath": "case-study/listening-examples/glinka_the_lark/human-expression.mid?v=phrase"
         },
         {
           "label": "Audio C",
-          "path": "case-study/listening-examples/glinka_the_lark/human-rhythm.mp3",
-          "rhythmRating": 4,
-          "expressionRating": 3,
-          "reason": "节奏脉冲较稳，仍有一定的旋律塑形和动态变化。"
+          "rhythmRating": 2,
+          "expressionRating": 4,
+          "reason": "力度和乐句层次较清楚，整体节奏可辨，部分速度变化仍显突兀。",
+          "midiPath": "case-study/listening-examples/glinka_the_lark/audio-c.mid?v=phrase"
         }
       ],
-      "scorePath": "case-study/listening-examples/glinka_the_lark/score.krn",
-      "scoreStartBeat": 0.0,
-      "scoreEndBeat": 68.0
+      "scorePath": "case-study/listening-examples/glinka_the_lark/score.krn?v=phrase",
+      "measureStart": 40,
+      "measureEnd": 48
     }
   ]
 }
