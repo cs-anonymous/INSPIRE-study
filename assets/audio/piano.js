@@ -1,11 +1,11 @@
-// Rebuild a sparse SF2 for FluidSynth using only the required note/velocity pairs.
+import { waitForPiano } from './pianoLoader.js?v=standard-1'
+
+// Blend phase-aligned signals with complementary weights across 2.0–2.1 seconds.
+const blend = Float64Array.from({length:4800}, (_,i) => (1-Math.cos(Math.PI*i/4799))/2)
 export async function pianoBank(notes, base, signal) {
-  async function read(file) {
-    const response = await fetch(new URL('piano/' + file, base), {signal})
-    if (!response.ok) throw Error('Cannot load Salamander ' + file)
-    return response.arrayBuffer()
-  }
-  const layout = await read('layout.bin')
+  const {files,quality} = await waitForPiano(signal)
+  const mixed = quality === 'standard'
+  const layout = files[0].slice().buffer
   const view = new DataView(layout)
   const u32 = p => view.getUint32(p,true)
   const u16 = p => view.getUint16(p,true)
@@ -54,12 +54,24 @@ export async function pianoBank(notes, base, signal) {
   async function decode() {
     while(queue.length) {
       const id=queue.pop()
-      const audio=await decoder.decodeAudioData(await read(id+'.flac'))
+      signal?.throwIfAborted()
+      const index = 1 + id*(mixed ? 2 : 1)
+      const audio = await decoder.decodeAudioData(files[index].slice().buffer)
+      const tail = mixed ? await decoder.decodeAudioData(files[index+1].slice().buffer) : null
       for(let c=0;c<2;c++) {
         const {start,n}=samples[id*2+c]
         const data=audio.getChannelData(c)
-        if(data.length!==n) throw Error('Invalid piano sample length')
-        for(let i=0;i<n;i++) pcm[start+i]=Math.min(32767,Math.round(data[i]*32768))
+        const end = tail?.getChannelData(c)
+        if (mixed ? data.length !== 100800 || Math.abs(end.length+96000-n)>1 : data.length!==n)
+          throw Error('Invalid piano sample length')
+        for (let i=0;i<n;i++) {
+          let x = data[i]
+          if (mixed && i>=96000) {
+            const j = i-96000
+            x = j<blend.length ? x*(1-blend[j])+end[j]*blend[j] : end[j]
+          }
+          pcm[start+i]=Math.max(-32768,Math.min(32767,Math.round(x*32768)))
+        }
       }
     }
   }

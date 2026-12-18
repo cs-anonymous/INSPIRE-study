@@ -37,7 +37,7 @@
         {
           "label": "Audio A",
           "rhythmRating": 3,
-          "expressionRating": 1,
+          "expressionRating": 2,
           "reason": "按谱面节奏正常演奏，但速度和力度变化少，听感较机械。",
           "midiPath": "case-study/listening-examples/glinka_the_lark/score.mid?v=phrase"
         },
@@ -51,7 +51,7 @@
         {
           "label": "Audio C",
           "rhythmRating": 2,
-          "expressionRating": 4,
+          "expressionRating": 3,
           "reason": "力度和乐句层次较清楚，整体节奏可辨，部分速度变化仍显突兀。",
           "midiPath": "case-study/listening-examples/glinka_the_lark/audio-c.mid?v=phrase"
         }

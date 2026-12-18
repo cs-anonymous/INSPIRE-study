@@ -1,4 +1,7 @@
-import { pianoBank } from './assets/audio/piano.js'
+import { pianoBank } from './assets/audio/piano.js?v=standard-1'
+import { initPiano, waitForPiano } from './assets/audio/pianoLoader.js?v=standard-1'
+initPiano(new URL('./assets/audio/',import.meta.url))
+export { waitForPiano }
 const audioCache = new Map()
 
 

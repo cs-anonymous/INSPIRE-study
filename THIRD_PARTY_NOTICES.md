@@ -6,7 +6,7 @@ The WebAssembly Humdrum engraving toolkit and ESM wrapper in `vendor/verovio/` a
 
 ## Salamander Grand Piano
 
-Salamander Grand Piano V3 by Alexander Holm, FreePats SF2 by Roberto (https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html). CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ . Stereo 48 kHz, all 16 velocity layers, samples longer than 8 s faded from 7.5 to 8 s and stored as FLAC. See piano/SOURCE-README.txt.
+Salamander Grand Piano V3 by Alexander Holm, FreePats SF2 by Roberto (https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html). CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ . Stereo FLAC, 16 layers. 48 kHz attack, 100 ms crossfade at 2 seconds to 24 kHz, up to 5 seconds. See assets/audio/Salamander.txt.
 
 ## FluidSynth and js-synthesizer
 

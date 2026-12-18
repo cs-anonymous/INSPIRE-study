@@ -78,71 +78,71 @@
     },
     {
       "id": "PC50-02",
+      "scorePath": "PC50/02/score.krn",
       "corpus": "PC50",
       "rank": 2,
-      "title": "Liszt · Liebesträume No. 3",
-      "excerpt": "第 39–51 小节",
-      "humanSeconds": [
-        106.998,
-        128.847
-      ],
-      "measureStart": 39,
-      "measureEndExclusive": 52,
-      "scorePath": "PC50/02/score.krn",
-      "scoreStartBeat": 252,
-      "scoreEndBeat": 330,
       "clips": {
         "Human": {
-          "id": "8a5fddf45458",
+          "id": "42b859a8cb18",
+          "midi": "case-study/clips/PC50-02-phrases-m1-13/42b859a8cb18.mid",
           "start": 0,
-          "duration": 21.84925,
-          "scoreStartBeat": 252,
-          "scoreEndBeat": 330,
-          "midi": "case-study/clips/PC50-02-phrases/8a5fddf45458.mid"
+          "duration": 34.093,
+          "scoreStartBeat": 5,
+          "scoreEndBeat": 78
         },
         "ScorePerformer": {
-          "id": "4fe933728442",
+          "id": "65b7c81a2d46",
+          "midi": "case-study/clips/PC50-02-phrases-m1-13/65b7c81a2d46.mid",
           "start": 0,
-          "duration": 27.8045,
-          "scoreStartBeat": 252,
-          "scoreEndBeat": 330,
-          "midi": "case-study/clips/PC50-02-phrases/4fe933728442.mid"
+          "duration": 28.28275,
+          "scoreStartBeat": 5,
+          "scoreEndBeat": 78
         },
         "VirtuosoNet": {
-          "id": "4754ed9e97d9",
+          "id": "cc743e62e849",
+          "midi": "case-study/clips/PC50-02-phrases-m1-13/cc743e62e849.mid",
           "start": 0,
-          "duration": 34.50475,
-          "scoreStartBeat": 252,
-          "scoreEndBeat": 330,
-          "midi": "case-study/clips/PC50-02-phrases/4754ed9e97d9.mid"
+          "duration": 51.4865,
+          "scoreStartBeat": 5,
+          "scoreEndBeat": 78
         },
         "PianoTransformer": {
-          "id": "951e36e023ea",
+          "id": "08e564d5f92a",
+          "midi": "case-study/clips/PC50-02-phrases-m1-13/08e564d5f92a.mid",
           "start": 0,
-          "duration": 30.99675,
-          "scoreStartBeat": 252,
-          "scoreEndBeat": 330,
-          "midi": "case-study/clips/PC50-02-phrases/951e36e023ea.mid"
+          "duration": 19.69,
+          "scoreStartBeat": 5,
+          "scoreEndBeat": 78
         },
         "PianoFlow": {
-          "id": "28ff4aa8ad64",
+          "id": "8ff72754d681",
+          "midi": "case-study/clips/PC50-02-phrases-m1-13/8ff72754d681.mid",
           "start": 0,
-          "duration": 56.61075,
-          "scoreStartBeat": 252,
-          "scoreEndBeat": 330,
-          "midi": "case-study/clips/PC50-02-phrases/28ff4aa8ad64.mid"
+          "duration": 49.26275,
+          "scoreStartBeat": 5,
+          "scoreEndBeat": 78
         },
         "INSPIRE": {
-          "id": "33cd8555f0cf",
+          "id": "e71a217f1f8a",
+          "midi": "case-study/clips/PC50-02-phrases-m1-13/e71a217f1f8a.mid",
           "start": 0,
-          "duration": 29.57025,
-          "scoreStartBeat": 252,
-          "scoreEndBeat": 330,
-          "midi": "case-study/clips/PC50-02-phrases/33cd8555f0cf.mid"
+          "duration": 29.73525,
+          "scoreStartBeat": 5,
+          "scoreEndBeat": 78
         }
       },
-      "excerptScorePath": "case-study/clips/PC50-02-phrases/score.mei",
-      "excerptAlignmentPath": "case-study/clips/PC50-02-phrases/alignments.json"
+      "title": "Liszt · Liebesträume No. 3",
+      "measureStart": 1,
+      "measureEndExclusive": 14,
+      "scoreStartBeat": 5,
+      "scoreEndBeat": 78,
+      "humanSeconds": [
+        4.461,
+        38.554
+      ],
+      "excerptScorePath": "case-study/clips/PC50-02-phrases-m1-13/score.mei",
+      "excerptAlignmentPath": "case-study/clips/PC50-02-phrases-m1-13/alignments.json",
+      "excerpt": "第 1–13 小节"
     },
     {
       "id": "PC50-14-var6-var7",
@@ -214,343 +214,207 @@
     },
     {
       "id": "PC50-24",
+      "scorePath": "PC50/24/score.krn",
       "corpus": "PC50",
       "rank": 24,
-      "title": "Rimsky-Korsakov · Flight of the Bumblebee",
-      "excerpt": "第 17–54 小节",
-      "measureStart": 17,
-      "measureEndExclusive": 55,
-      "scorePath": "PC50/24/score.krn",
-      "scoreStartBeat": 32,
-      "scoreEndBeat": 108,
       "clips": {
         "Human": {
-          "id": "1eeafd60577f",
+          "id": "ddcf4ca71f06",
+          "midi": "case-study/clips/PC50-24-phrases-m9-54/ddcf4ca71f06.mid",
           "start": 0,
-          "duration": 24.78875,
-          "scoreStartBeat": 32,
-          "scoreEndBeat": 108,
-          "midi": "case-study/clips/PC50-24-phrases/1eeafd60577f.mid"
+          "duration": 29.669,
+          "scoreStartBeat": 16,
+          "scoreEndBeat": 108
         },
         "ScorePerformer": {
-          "id": "d74eacb696ea",
+          "id": "e69be5d7f016",
+          "midi": "case-study/clips/PC50-24-phrases-m9-54/e69be5d7f016.mid",
           "start": 0,
-          "duration": 22.97025,
-          "scoreStartBeat": 32,
-          "scoreEndBeat": 108,
-          "midi": "case-study/clips/PC50-24-phrases/d74eacb696ea.mid"
+          "duration": 27.819,
+          "scoreStartBeat": 16,
+          "scoreEndBeat": 108
         },
         "VirtuosoNet": {
-          "id": "bce0ae58cd77",
+          "id": "70d02a4bc19d",
+          "midi": "case-study/clips/PC50-24-phrases-m9-54/70d02a4bc19d.mid",
           "start": 0,
-          "duration": 25.09125,
-          "scoreStartBeat": 32,
-          "scoreEndBeat": 108,
-          "midi": "case-study/clips/PC50-24-phrases/bce0ae58cd77.mid"
+          "duration": 30.264,
+          "scoreStartBeat": 16,
+          "scoreEndBeat": 108
         },
         "PianoTransformer": {
-          "id": "d1858d70cf2f",
+          "id": "f55274c88daf",
+          "midi": "case-study/clips/PC50-24-phrases-m9-54/f55274c88daf.mid",
           "start": 0,
-          "duration": 24.036,
-          "scoreStartBeat": 32,
-          "scoreEndBeat": 108,
-          "midi": "case-study/clips/PC50-24-phrases/d1858d70cf2f.mid"
+          "duration": 29.18525,
+          "scoreStartBeat": 16,
+          "scoreEndBeat": 108
         },
         "PianoFlow": {
-          "id": "356094e22f42",
+          "id": "b046ab396848",
+          "midi": "case-study/clips/PC50-24-phrases-m9-54/b046ab396848.mid",
           "start": 0,
-          "duration": 41.27625,
-          "scoreStartBeat": 32,
-          "scoreEndBeat": 108,
-          "midi": "case-study/clips/PC50-24-phrases/356094e22f42.mid"
+          "duration": 50.46575,
+          "scoreStartBeat": 16,
+          "scoreEndBeat": 108
         },
         "INSPIRE": {
-          "id": "ee3dc52b2dfa",
+          "id": "e0eca386f2d0",
+          "midi": "case-study/clips/PC50-24-phrases-m9-54/e0eca386f2d0.mid",
           "start": 0,
-          "duration": 21.78925,
-          "scoreStartBeat": 32,
-          "scoreEndBeat": 108,
-          "midi": "case-study/clips/PC50-24-phrases/ee3dc52b2dfa.mid"
+          "duration": 26.34725,
+          "scoreStartBeat": 16,
+          "scoreEndBeat": 108
         }
       },
+      "title": "Rimsky-Korsakov · Flight of the Bumblebee",
+      "measureStart": 9,
+      "measureEndExclusive": 55,
+      "scoreStartBeat": 16,
+      "scoreEndBeat": 108,
       "humanSeconds": [
-        9.064,
+        4.183,
         33.852
       ],
-      "excerptScorePath": "case-study/clips/PC50-24-phrases/score.mei",
-      "excerptAlignmentPath": "case-study/clips/PC50-24-phrases/alignments.json"
+      "excerptScorePath": "case-study/clips/PC50-24-phrases-m9-54/score.mei",
+      "excerptAlignmentPath": "case-study/clips/PC50-24-phrases-m9-54/alignments.json",
+      "excerpt": "第 9–54 小节"
     },
     {
       "id": "PC50-12",
+      "scorePath": "PC50/12/score.krn",
       "corpus": "PC50",
       "rank": 12,
+      "clips": {
+        "Human": {
+          "id": "fa23fa628463",
+          "midi": "case-study/clips/PC50-12-phrases-m27-41/fa23fa628463.mid",
+          "start": 0,
+          "duration": 37.16375,
+          "scoreStartBeat": 128,
+          "scoreEndBeat": 188
+        },
+        "ScorePerformer": {
+          "id": "ddae1957cd4a",
+          "midi": "case-study/clips/PC50-12-phrases-m27-41/ddae1957cd4a.mid",
+          "start": 0,
+          "duration": 20.609,
+          "scoreStartBeat": 128,
+          "scoreEndBeat": 188
+        },
+        "VirtuosoNet": {
+          "id": "023e7b7cd129",
+          "midi": "case-study/clips/PC50-12-phrases-m27-41/023e7b7cd129.mid",
+          "start": 0,
+          "duration": 23.09575,
+          "scoreStartBeat": 128,
+          "scoreEndBeat": 188
+        },
+        "PianoTransformer": {
+          "id": "b82172d659d0",
+          "midi": "case-study/clips/PC50-12-phrases-m27-41/b82172d659d0.mid",
+          "start": 0,
+          "duration": 21.4855,
+          "scoreStartBeat": 128,
+          "scoreEndBeat": 188
+        },
+        "PianoFlow": {
+          "id": "399a3900de9c",
+          "midi": "case-study/clips/PC50-12-phrases-m27-41/399a3900de9c.mid",
+          "start": 0,
+          "duration": 48.244,
+          "scoreStartBeat": 128,
+          "scoreEndBeat": 188
+        },
+        "INSPIRE": {
+          "id": "4b97e741e99e",
+          "midi": "case-study/clips/PC50-12-phrases-m27-41/4b97e741e99e.mid",
+          "start": 0,
+          "duration": 22.89025,
+          "scoreStartBeat": 128,
+          "scoreEndBeat": 188
+        }
+      },
       "title": "Grieg · Lyric Pieces, Book 3, Op. 43 No. 1, Butterfly",
-      "excerpt": "第 16–26 小节",
-      "scoreStartBeat": 84,
-      "scoreEndBeat": 128,
-      "measureStart": 16,
-      "measureEndExclusive": 27,
+      "measureStart": 27,
+      "measureEndExclusive": 42,
+      "scoreStartBeat": 128,
+      "scoreEndBeat": 188,
       "humanSeconds": [
-        48.469,
-        74.558
+        74.558,
+        111.722
       ],
-      "scorePath": "PC50/12/score.krn",
-      "clips": {
-        "Human": {
-          "id": "30c4d9fbf783",
-          "start": 0,
-          "duration": 26.08975,
-          "scoreStartBeat": 84,
-          "scoreEndBeat": 128,
-          "midi": "case-study/clips/PC50-12-phrases/30c4d9fbf783.mid"
-        },
-        "ScorePerformer": {
-          "id": "4c24f3be7e74",
-          "start": 0,
-          "duration": 15.54875,
-          "scoreStartBeat": 84,
-          "scoreEndBeat": 128,
-          "midi": "case-study/clips/PC50-12-phrases/4c24f3be7e74.mid"
-        },
-        "VirtuosoNet": {
-          "id": "0bf3e5eee241",
-          "start": 0,
-          "duration": 15.55025,
-          "scoreStartBeat": 84,
-          "scoreEndBeat": 128,
-          "midi": "case-study/clips/PC50-12-phrases/0bf3e5eee241.mid"
-        },
-        "PianoTransformer": {
-          "id": "3114b27ec121",
-          "start": 0,
-          "duration": 16.48575,
-          "scoreStartBeat": 84,
-          "scoreEndBeat": 128,
-          "midi": "case-study/clips/PC50-12-phrases/3114b27ec121.mid"
-        },
-        "PianoFlow": {
-          "id": "52cb354ee00c",
-          "start": 0,
-          "duration": 34.819,
-          "scoreStartBeat": 84,
-          "scoreEndBeat": 128,
-          "midi": "case-study/clips/PC50-12-phrases/52cb354ee00c.mid"
-        },
-        "INSPIRE": {
-          "id": "e5bd9d5f8330",
-          "start": 0,
-          "duration": 16.66425,
-          "scoreStartBeat": 84,
-          "scoreEndBeat": 128,
-          "midi": "case-study/clips/PC50-12-phrases/e5bd9d5f8330.mid"
-        }
-      },
-      "excerptScorePath": "case-study/clips/PC50-12-phrases/score.mei",
-      "excerptAlignmentPath": "case-study/clips/PC50-12-phrases/alignments.json"
-    },
-    {
-      "id": "ASAP23-23",
-      "corpus": "ASAP23",
-      "rank": 23,
-      "title": "Schumann · Kreisleriana, Op. 16 No. 1",
-      "excerpt": "第 56–78 小节",
-      "scoreStartBeat": 198.25,
-      "scoreEndBeat": 242.25,
-      "humanSeconds": [
-        147.658,
-        174.505
-      ],
-      "scorePath": "ASAP23/23/score.krn",
-      "clips": {
-        "Human": {
-          "id": "1302c700e478",
-          "start": 0,
-          "duration": 26.848,
-          "scoreStartBeat": 198.25,
-          "scoreEndBeat": 242.25,
-          "midi": "case-study/clips/ASAP23-23-phrases/1302c700e478.mid"
-        },
-        "ScorePerformer": {
-          "id": "4d4f79c4faf3",
-          "start": 0,
-          "duration": 20.01775,
-          "scoreStartBeat": 198.25,
-          "scoreEndBeat": 242.25,
-          "midi": "case-study/clips/ASAP23-23-phrases/4d4f79c4faf3.mid"
-        },
-        "VirtuosoNet": {
-          "id": "22b22a79c5f6",
-          "start": 0,
-          "duration": 15.1935,
-          "scoreStartBeat": 198.25,
-          "scoreEndBeat": 242.25,
-          "midi": "case-study/clips/ASAP23-23-phrases/22b22a79c5f6.mid"
-        },
-        "PianoTransformer": {
-          "id": "3715150c423a",
-          "start": 0,
-          "duration": 17.91825,
-          "scoreStartBeat": 198.25,
-          "scoreEndBeat": 242.25,
-          "midi": "case-study/clips/ASAP23-23-phrases/3715150c423a.mid"
-        },
-        "PianoFlow": {
-          "id": "5b48435da75e",
-          "start": 0,
-          "duration": 30.7545,
-          "scoreStartBeat": 198.25,
-          "scoreEndBeat": 242.25,
-          "midi": "case-study/clips/ASAP23-23-phrases/5b48435da75e.mid"
-        },
-        "INSPIRE": {
-          "id": "276d3fff07b0",
-          "start": 0,
-          "duration": 21.96225,
-          "scoreStartBeat": 198.25,
-          "scoreEndBeat": 242.25,
-          "midi": "case-study/clips/ASAP23-23-phrases/276d3fff07b0.mid"
-        }
-      },
-      "measureStart": 56,
-      "measureEndExclusive": 79,
-      "excerptScorePath": "case-study/clips/ASAP23-23-phrases/score.mei",
-      "excerptAlignmentPath": "case-study/clips/ASAP23-23-phrases/alignments.json"
-    },
-    {
-      "id": "ASAP23-06",
-      "corpus": "ASAP23",
-      "rank": 6,
-      "title": "Beethoven · Piano Sonata No. 2, movement I",
-      "excerpt": "第 59–92 小节",
-      "measureStart": 59,
-      "measureEndExclusive": 93,
-      "scorePath": "ASAP23/06/score.krn",
-      "scoreStartBeat": 114.5,
-      "scoreEndBeat": 182.5,
-      "clips": {
-        "Human": {
-          "id": "4d99342ccec2",
-          "start": 0,
-          "duration": 33.07575,
-          "scoreStartBeat": 114.5,
-          "scoreEndBeat": 182.5,
-          "midi": "case-study/clips/ASAP23-06-phrases/4d99342ccec2.mid"
-        },
-        "ScorePerformer": {
-          "id": "8470fdf746dc",
-          "start": 0,
-          "duration": 29.68725,
-          "scoreStartBeat": 114.5,
-          "scoreEndBeat": 182.5,
-          "midi": "case-study/clips/ASAP23-06-phrases/8470fdf746dc.mid"
-        },
-        "VirtuosoNet": {
-          "id": "5e0fccd1fe02",
-          "start": 0,
-          "duration": 27.698,
-          "scoreStartBeat": 114.5,
-          "scoreEndBeat": 182.5,
-          "midi": "case-study/clips/ASAP23-06-phrases/5e0fccd1fe02.mid"
-        },
-        "PianoTransformer": {
-          "id": "fff1c2ee9b65",
-          "start": 0,
-          "duration": 32.0625,
-          "scoreStartBeat": 114.5,
-          "scoreEndBeat": 182.5,
-          "midi": "case-study/clips/ASAP23-06-phrases/fff1c2ee9b65.mid"
-        },
-        "PianoFlow": {
-          "id": "346ae11af461",
-          "start": 0,
-          "duration": 42.7595,
-          "scoreStartBeat": 114.5,
-          "scoreEndBeat": 182.5,
-          "midi": "case-study/clips/ASAP23-06-phrases/346ae11af461.mid"
-        },
-        "INSPIRE": {
-          "id": "29bc1bf374a3",
-          "start": 0,
-          "duration": 31.15425,
-          "scoreStartBeat": 114.5,
-          "scoreEndBeat": 182.5,
-          "midi": "case-study/clips/ASAP23-06-phrases/29bc1bf374a3.mid"
-        }
-      },
-      "humanSeconds": [
-        55.628,
-        88.703
-      ],
-      "excerptScorePath": "case-study/clips/ASAP23-06-phrases/score.mei",
-      "excerptAlignmentPath": "case-study/clips/ASAP23-06-phrases/alignments.json"
+      "excerptScorePath": "case-study/clips/PC50-12-phrases-m27-41/score.mei",
+      "excerptAlignmentPath": "case-study/clips/PC50-12-phrases-m27-41/alignments.json",
+      "excerpt": "第 27–41 小节"
     },
     {
       "id": "ASAP23-22",
+      "scorePath": "ASAP23/22/score.krn",
       "corpus": "ASAP23",
       "rank": 22,
-      "title": "Maurice Ravel · Miroirs, No. 3, Une barque sur l’océan",
-      "excerpt": "第 29–38 小节",
-      "measureStart": 29,
-      "measureEndExclusive": 39,
-      "scorePath": "ASAP23/22/score.krn",
-      "scoreStartBeat": 59,
-      "scoreEndBeat": 89,
       "clips": {
         "Human": {
-          "id": "6b78894abad3",
+          "id": "d6e7620c8ca1",
+          "midi": "case-study/clips/ASAP23-22-phrases-m1-10/d6e7620c8ca1.mid",
           "start": 0,
-          "duration": 23.829,
-          "scoreStartBeat": 59,
-          "scoreEndBeat": 89,
-          "midi": "case-study/clips/ASAP23-22-phrases/6b78894abad3.mid"
+          "duration": 26.40525,
+          "scoreStartBeat": 0,
+          "scoreEndBeat": 20
         },
         "ScorePerformer": {
-          "id": "1c3207c594d9",
+          "id": "b5419ef4862e",
+          "midi": "case-study/clips/ASAP23-22-phrases-m1-10/b5419ef4862e.mid",
           "start": 0,
-          "duration": 22.33275,
-          "scoreStartBeat": 59,
-          "scoreEndBeat": 89,
-          "midi": "case-study/clips/ASAP23-22-phrases/1c3207c594d9.mid"
+          "duration": 21.81025,
+          "scoreStartBeat": 0,
+          "scoreEndBeat": 20
         },
         "VirtuosoNet": {
-          "id": "7e529164a0f3",
+          "id": "e1877afc8309",
+          "midi": "case-study/clips/ASAP23-22-phrases-m1-10/e1877afc8309.mid",
           "start": 0,
-          "duration": 9.22525,
-          "scoreStartBeat": 59,
-          "scoreEndBeat": 89,
-          "midi": "case-study/clips/ASAP23-22-phrases/7e529164a0f3.mid"
+          "duration": 6.1185,
+          "scoreStartBeat": 0,
+          "scoreEndBeat": 20
         },
         "PianoTransformer": {
-          "id": "850945398e53",
+          "id": "55d846395862",
+          "midi": "case-study/clips/ASAP23-22-phrases-m1-10/55d846395862.mid",
           "start": 0,
-          "duration": 31.29675,
-          "scoreStartBeat": 59,
-          "scoreEndBeat": 89,
-          "midi": "case-study/clips/ASAP23-22-phrases/850945398e53.mid"
+          "duration": 24.2015,
+          "scoreStartBeat": 0,
+          "scoreEndBeat": 20
         },
         "PianoFlow": {
-          "id": "80c747ba64ca",
+          "id": "439b4e6e72ad",
+          "midi": "case-study/clips/ASAP23-22-phrases-m1-10/439b4e6e72ad.mid",
           "start": 0,
-          "duration": 30.37325,
-          "scoreStartBeat": 59,
-          "scoreEndBeat": 89,
-          "midi": "case-study/clips/ASAP23-22-phrases/80c747ba64ca.mid"
+          "duration": 28.3085,
+          "scoreStartBeat": 0,
+          "scoreEndBeat": 20
         },
         "INSPIRE": {
-          "id": "7fc3ce1395dd",
+          "id": "93f66b0f8f5d",
+          "midi": "case-study/clips/ASAP23-22-phrases-m1-10/93f66b0f8f5d.mid",
           "start": 0,
-          "duration": 45.35425,
-          "scoreStartBeat": 59,
-          "scoreEndBeat": 89,
-          "midi": "case-study/clips/ASAP23-22-phrases/7fc3ce1395dd.mid"
+          "duration": 29.83125,
+          "scoreStartBeat": 0,
+          "scoreEndBeat": 20
         }
       },
+      "title": "Maurice Ravel · Miroirs, No. 3, Une barque sur l’océan",
+      "measureStart": 1,
+      "measureEndExclusive": 11,
+      "scoreStartBeat": 0,
+      "scoreEndBeat": 20,
       "humanSeconds": [
-        80.569,
-        104.398
+        0.517,
+        26.922
       ],
-      "excerptScorePath": "case-study/clips/ASAP23-22-phrases/score.mei",
-      "excerptAlignmentPath": "case-study/clips/ASAP23-22-phrases/alignments.json"
+      "excerptScorePath": "case-study/clips/ASAP23-22-phrases-m1-10/score.mei",
+      "excerptAlignmentPath": "case-study/clips/ASAP23-22-phrases-m1-10/alignments.json",
+      "excerpt": "第 1–10 小节"
     }
   ]
 }

@@ -2,7 +2,7 @@ import createVerovioModule from './vendor/verovio/verovio-module-hum.mjs'
 import { VerovioToolkit } from './vendor/verovio/verovio.mjs'
 import { performanceTimeline } from './performanceTimeline.js'
 import { alignMidiNotesToScore } from './scoreNoteAlignment.js?v=20261217-midi-score-sync-4'
-import { parseMidi } from './midiPlayback.js?v=20261217-midi-score-sync-4'
+import { parseMidi } from './midiPlayback.js?v=20261218-standard-v2'
 
 export class ScoreViewer {
   constructor(stage, { responsive = false } = {}) {

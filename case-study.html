@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="case-study.css?v=20261217-mobile-score">
+  <link rel="stylesheet" href="case-study.css?v=20261218-invite">
 </head>
 <body class="study-body">
   <header class="topbar study-topbar">
@@ -23,16 +23,17 @@
     <p class="save-error page-save-error" id="start-error" role="alert" hidden></p>
     <section class="study-intro" id="study-intro">
       <p class="study-kicker">INSPIRE LISTENING STUDY</p>
-      <h1>古典作品 AI 演奏合成评估</h1>
-      <p>本实验比较古典钢琴作品的 AI 合成演奏与真人演奏。开始时会先提供两个试听示例，帮助你熟悉两个评分维度和星级。示例提供参考评分，随后进入 8 道正式评价题。</p>
-      <p>请先浏览谱面，再依次试听音频，为每段音频分别评价节奏自然度和表现力，各选 1–5 星。音频标签使用随机顺序的匿名编号，请依据个人听感评分。系统使用随机参与编号，不收集姓名。</p>
-      <p>每段音频约 20–40 秒，整个实验预计约 25 分钟。</p>
-      <p>每题完成全部 12 项评分后才能提交。没有标准答案，请按照你听到的实际效果判断。</p>
+      <h1>🎹 邀你一起听古典钢琴</h1>
+      <p>同一段旋律，换一种弹法，会带给你怎样的感受？我们想邀请你听听 AI 和真人演奏的不同版本。即使没学过钢琴，也很欢迎你来分享听感。</p>
+      <p class="study-time">⏱️ <strong>全程约 20 分钟</strong>　每题约 3–5 分钟，重听时可能会久一些。</p>
+      <p>🎧 建议戴上耳机，在安静的地方先听两个示例，看看参考评分。接下来有 6 道正式题，每题听同一首曲子的 6 个版本，顺序随机，不标出演奏来源。</p>
       <div class="rating-definitions">
-        <p><strong>节奏自然度</strong>：音符和乐句的快慢变化是否连贯、自然，是否有合适的速度弹性。</p>
-        <p><strong>表现力</strong>：力度、乐句呼吸、时值和踏板变化是否能塑造音乐情绪与层次。</p>
-        <p><strong>评分尺度</strong>　两个维度分别评分。1 星很差，2 星较差，3 星一般，4 星较好，5 星很好。</p>
+        <p>请给每个版本打两项分。没有标准答案，相信自己的耳朵就好。</p>
+        <p><strong>节奏自然度</strong>　快慢变化听起来流畅吗？有没有突然加速或拖慢的地方？</p>
+        <p><strong>表现力</strong>　你能从轻重起伏和乐句的呼吸中，感受到音乐的情绪吗？</p>
+        <p>1 星很差，2 星较差，3 星一般，4 星较好，5 星很好。</p>
       </div>
+      <p>我们用随机编号记录评分，不收集姓名。</p>
       <label class="experience-field" for="piano-experience">你是否熟悉钢琴演奏？
         <select id="piano-experience" required>
           <option value="" selected disabled>请选择</option>
@@ -42,7 +43,7 @@
         </select>
       </label>
       <p class="save-error" id="intro-error" role="alert" hidden>请选择一项后继续。</p>
-      <div class="examples-footer"><button class="primary-button" id="begin-examples" type="button">开始试听示例</button></div>
+      <div class="examples-footer"><button class="primary-button" id="begin-examples" type="button">先听两个示例 →</button></div>
     </section>
     <section class="rating-layout example-layout" id="listening-examples" hidden>
       <section class="case-content example-content">
@@ -93,6 +94,6 @@
       <p>完整的测试集对比见 <a href="test.html">完整对比页面</a>。</p>
     </section>
   </main>
-  <script type="module" src="case-study.js?v=20261218-piano"></script>
+  <script type="module" src="case-study.js?v=20261218-standard-v2"></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-"""Build 8 or 10 second Salamander V3+20200602 SF2 and its stereo FLAC sample stream."""
+"""Build 5, 8 or 10 second Salamander V3+20200602 SF2 and its stereo FLAC sample stream."""
 import struct
 import subprocess
 import sys
@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 
 def build(source, dest, seconds=10):
-    assert seconds in (8, 10)
+    assert seconds in (5, 8, 10)
     raw = np.memmap(source, mode='r', dtype='u1')
     start = bytes(raw[:4096]).index(b'smpl') + 8
     fmt = '<20sIIIIIBbHH'

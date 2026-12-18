@@ -1,8 +1,8 @@
 import { ScoreViewer } from './scoreViewer.js?v=20261217-mobile-score'
-import { renderMidiAudio } from './midiPlayback.js?v=20261218-piano'
+import { renderMidiAudio, waitForPiano } from './midiPlayback.js?v=20261218-standard-v2'
 
 
-const manifest = await fetch('case-study/cases.json?v=20261218-piano', { cache: 'no-store' }).then(response => {
+const manifest = await fetch('case-study/cases.json?v=20261218-standard-v2', { cache: 'no-store' }).then(response => {
   if (!response.ok) throw new Error('无法读取案例音频清单。')
   return response.json()
 })
@@ -241,6 +241,8 @@ function renderListeningExamples() {
     player.append(audio, play, slider, time)
     play.addEventListener('click', async () => {
       if (audio.paused) {
+        try { await waitForPiano() } catch { return }
+        if (!audio.isConnected) return
         document.querySelectorAll('.example-recording-row audio').forEach(other => {
           if (other !== audio) other.pause()
         })
@@ -406,6 +408,8 @@ function renderRecordings() {
 
     play.addEventListener('click', async () => {
       if (audio.paused) {
+        try { await waitForPiano() } catch { return }
+        if (!audio.isConnected) return
         document.querySelectorAll('.recording-row audio').forEach(other => {
           if (other !== audio) other.pause()
         })

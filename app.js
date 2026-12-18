@@ -1,5 +1,5 @@
 import { ScoreViewer } from './scoreViewer.js?v=20261217-midi-score-sync-4'
-import { parseMidi, renderMidiAudio } from './midiPlayback.js?v=20261218-piano'
+import { parseMidi, renderMidiAudio, waitForPiano } from './midiPlayback.js?v=20261218-standard-v2'
 
 
 const METHODS = ['Human', 'Score MIDI', 'ScorePerformer', 'DExter', 'VirtuosoNet', 'PianoTransformer', 'PianoFlow', 'INSPIRE']
@@ -352,6 +352,7 @@ async function loadMidiAlignment(midiPath, alignmentPath, signal) {
 }
 
 async function toggleMethod(method) {
+  try { await waitForPiano() } catch { return }
   if (!state.work) return
   if (state.activeMethod === method && state.loading) {
     stopPlayback()
