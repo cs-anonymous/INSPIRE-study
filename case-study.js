@@ -624,6 +624,50 @@ function releaseRecordings() {
   activeAudio = null
 }
 
+function ratingTable(rows, detailed) {
+  const table = document.createElement('table')
+  table.setAttribute('aria-label', detailed ? '逐曲评分与演奏来源' : '六首曲目的个人平均评分')
+  const header = table.createTHead().insertRow()
+  const columns = ['演奏版本', '节奏自然度', '表现力']
+  if (detailed) columns.unshift('音频')
+  for (const title of columns) {
+    const th = document.createElement('th')
+    th.scope = 'col'
+    th.textContent = title
+    header.append(th)
+  }
+  const body = table.createTBody()
+  for (const entry of rows) {
+    const row = body.insertRow()
+    if (detailed) row.insertCell().textContent = entry.audioLabel.slice(-1)
+    row.insertCell().textContent = entry.method === 'Human' ? '钢琴家（Human）' : entry.method
+    for (const key of ['rhythmRating', 'expressionRating']) {
+      const cell = row.insertCell()
+      cell.textContent = entry[key].toFixed(detailed ? 0 : 2)
+      cell.style.setProperty('--score', (entry[key] * 20) + '%')
+    }
+  }
+  return table
+}
+
+function showPersonalResults() {
+  const root = document.getElementById('personal-results')
+  const means = METHODS.map(method => {
+    const rows = session.responses.filter(row => row.method === method)
+    const mean = field => rows.reduce((sum, row) => sum + row[field], 0) / rows.length
+    return { method, rhythmRating: mean('rhythmRating'), expressionRating: mean('expressionRating') }
+  })
+  root.replaceChildren(ratingTable(means, false))
+  session.works.forEach(({ work }, index) => {
+    const detail = document.createElement('details')
+    const heading = document.createElement('summary')
+    heading.textContent = (index + 1) + ' · ' + work.title
+    const rows = session.responses.filter(row => row.sampleId === work.id)
+    detail.append(heading, ratingTable(rows, true))
+    root.append(detail)
+  })
+}
+
 async function finishSession() {
   if (!await saveQuestion()) return
   releaseRecordings()
@@ -646,6 +690,7 @@ async function finishSession() {
   const seconds = Math.round(session.wallClockSeconds % 60)
   const completedQuestions = new Set(session.responses.map(response => response.sampleId)).size
   elements.completionCopy.textContent = `已提交 ${completedQuestions} / ${session.works.length} 题（共 ${session.responses.length} 条音频评分）。本次用时 ${minutes} 分 ${seconds} 秒。`
+  if (session.status === 'complete') showPersonalResults()
   elements.doneView.querySelector('h1').focus()
 }
 

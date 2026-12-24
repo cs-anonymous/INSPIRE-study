@@ -102,3 +102,23 @@
   .example-matrix .matrix-header, .example-matrix .recording-row { min-width: 950px; }
   .case-navigation { position: sticky; bottom: 0; z-index: 4; }
 }
+
+.study-main { overflow-y: auto; }
+.study-intro { max-height: none; }
+.study-done h1 { margin: 8px 0; }
+#personal-results { font-size: 13px; }
+#personal-results table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-variant-numeric: tabular-nums; }
+#personal-results th, #personal-results td { padding: 9px 8px; text-align: left; border-bottom: 1px solid var(--line); }
+#personal-results th { color: var(--green-dark); font-size: 12px; }
+#personal-results td:nth-last-child(-n+2) {
+  width: 27%; background: linear-gradient(90deg, #e0efe7 var(--score), transparent var(--score)) left bottom / 100% 5px no-repeat;
+}
+#personal-results details { border-top: 1px solid var(--line); }
+#personal-results summary { padding: 13px 0; cursor: pointer; color: var(--green-dark); }
+@media (max-width: 620px) {
+  .study-done { padding: 16px; }
+  #personal-results { font-size: 11px; }
+  #personal-results th, #personal-results td { padding: 9px 3px; }
+}
+.case-navigation button[hidden] { display: none; }
+#personal-results td { overflow-wrap: anywhere; }

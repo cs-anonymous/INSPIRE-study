@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="case-study.css?v=20261218-invite">
+  <link rel="stylesheet" href="case-study.css?v=personal-1">
 </head>
 <body class="study-body">
   <header class="topbar study-topbar">
@@ -27,6 +27,7 @@
       <p>同一段旋律，换一种弹法，会带给你怎样的感受？我们想邀请你听听 AI 和真人演奏的不同版本。即使没学过钢琴，也很欢迎你来分享听感。</p>
       <p class="study-time">⏱️ <strong>全程约 20 分钟</strong>　每题约 3–5 分钟，重听时可能会久一些。</p>
       <p>🎧 建议戴上耳机，在安静的地方先听两个示例，看看参考评分。接下来有 6 道正式题，每题听同一首曲子的 6 个版本，顺序随机，不标出演奏来源。</p>
+      <p>🔊 不同版本的音量可能差异较大，部分音频可能较响或较轻，请根据需要将音量调至舒适的聆听范围。</p>
       <div class="rating-definitions">
         <p>请给每个版本打两项分。没有标准答案，相信自己的耳朵就好。</p>
         <p><strong>节奏自然度</strong>　快慢变化听起来流畅吗？有没有突然加速或拖慢的地方？</p>
@@ -52,7 +53,7 @@
           <div class="case-score-stage example-score-stage" id="example-score-stage"><div class="case-score-placeholder">谱面加载中…</div></div>
         </section>
         <section class="recordings-panel">
-          <div class="recordings-heading"><h2>演奏试听与评分示例</h2><span>先听音频，再参考示范评分</span></div>
+          <div class="recordings-heading"><h2>演奏试听与评分示例</h2><span>🔊 不同版本的音量可能差异较大，部分音频可能较响或较轻，请根据需要将音量调至舒适的聆听范围。先听音频，再参考示范评分</span></div>
           <div class="rating-guide">
             <p><strong>节奏自然度</strong>：快慢变化是否连贯自然，是否有合适的速度弹性。</p>
             <p><strong>表现力</strong>：力度、乐句呼吸、时值和踏板是否塑造出音乐层次。</p>
@@ -74,7 +75,7 @@
           <div class="case-score-stage" id="case-score-stage"><div class="case-score-placeholder">谱面加载中…</div></div>
         </section>
         <section class="recordings-panel">
-          <div class="recordings-heading"><h2>演奏试听与评分</h2><span>试听后，为两个维度各选 1–5 星</span></div>
+          <div class="recordings-heading"><h2>演奏试听与评分</h2><span>🔊 不同版本的音量可能差异较大，部分音频可能较响或较轻，请根据需要将音量调至舒适的聆听范围。试听后，为两个维度各选 1–5 星</span></div>
           <div class="rating-guide">
             <p><strong>节奏自然度</strong>：快慢变化是否连贯自然，是否有合适的速度弹性。</p>
             <p><strong>表现力</strong>：力度、乐句呼吸、时值和踏板是否塑造出音乐层次。</p>
@@ -91,9 +92,12 @@
     </div>
     <section class="study-done" id="done-view" hidden>
       <h1 tabindex="-1">感谢参与实验</h1><p id="completion-copy"></p>
+      <h2>你的评分</h2>
+      <p>下表显示你对各版本在六首曲子上的平均评分，满分 5 星。展开曲目即可查看每段音频的演奏来源和你的逐项评分。每题的 A–F 顺序独立随机分配。</p>
+      <div id="personal-results"></div>
       <p>完整的测试集对比见 <a href="test.html">完整对比页面</a>。</p>
     </section>
   </main>
-  <script type="module" src="case-study.js?v=20261218-standard-v2"></script>
+  <script type="module" src="case-study.js?v=personal-1"></script>
 </body>
 </html>
