@@ -10,3 +10,8 @@ __pycache__/
 
 # Local compatibility assets for tabs opened before the six-question release
 /assets/audio/piano/
+
+# Research records are private and never part of the demo.
+/silicon_sampling/
+/docs/
+/inspire-listening-responses.csv

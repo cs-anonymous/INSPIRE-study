@@ -200,3 +200,8 @@ kbd { padding: 1px 4px; border: 1px solid #e4e5de; border-radius: 3px; color: #8
   .method-description { font-size: 8px; }
   .method-progress { width: auto; }
 }
+@media (max-width: 620px) {
+  .topbar .study-header-left { gap: 12px; }
+  .topbar .study-nav { gap: 10px; font-size: 10px; }
+  .topbar .brand strong { display: none; }
+}

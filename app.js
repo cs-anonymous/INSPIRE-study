@@ -1,3 +1,4 @@
+import { bindLanguage, t } from './language.js'
 import { ScoreViewer } from './scoreViewer.js?v=20261217-midi-score-sync-4'
 import { parseMidi, renderMidiAudio, waitForPiano } from './midiPlayback.js?v=20261218-standard-v2'
 
@@ -80,10 +81,12 @@ function renderMetricHelp() {
 }
 
 function applyLanguage() {
-  document.documentElement.lang = state.language === 'zh' ? 'zh-CN' : 'en'
-  document.documentElement.dataset.language = state.language
+  if (state.work && /systems|行/.test(el.scorePage.textContent)) {
+    el.scorePage.textContent = el.scorePage.textContent.replace(/systems|行/, t('systems', '行'))
+  }
+  el.barMetric.replaceChildren(...FIELDS.map(field => new Option(t(field.label, field.shortZh), field.key)))
+  el.barMetric.value = state.barMetric
   document.querySelectorAll('[data-i18n]').forEach(node => { node.textContent = languageText(node.dataset.i18n) })
-  document.querySelectorAll('.language-button').forEach(button => button.classList.toggle('active', button.dataset.language === state.language))
   document.querySelectorAll('.view-button').forEach(button => { button.title = state.language === 'zh' ? button.dataset.titleZh : button.dataset.titleEn })
   el.kernDownload.title = state.language === 'zh' ? '下载乐谱' : 'Download score'
   el.kernDownload.setAttribute('aria-label', el.kernDownload.title)
@@ -198,7 +201,7 @@ function renderRadar() {
     const [x, y] = pointAt(index, 1)
     const [lx, ly] = pointAt(index, 1.23)
     const anchor = Math.abs(lx - cx) < 12 ? 'middle' : lx > cx ? 'start' : 'end'
-    const label = FIELDS[index].short
+    const label = t(FIELDS[index].short, FIELDS[index].shortZh)
     return `<line class="radar-axis" x1="${cx}" y1="${cy}" x2="${x}" y2="${y}"/><text class="radar-label" x="${lx}" y="${ly}" text-anchor="${anchor}" dominant-baseline="middle">${label}</text>`
   }).join('')
   const polygons = METHODS.map((method, methodIndex) => {
@@ -271,8 +274,8 @@ function renderMethodRows() {
     play.dataset.method = method
     play.type = 'button'
     play.disabled = !state.work || state.loading
-    play.setAttribute('aria-label', `${state.activeMethod === method ? 'Pause' : 'Play'} ${method}`)
-    play.title = state.activeMethod === method ? 'Pause' : `Play ${method}`
+    play.setAttribute('aria-label', `${state.activeMethod === method ? t('Pause','暂停') : t('Play','播放')} ${method}`)
+    play.title = play.getAttribute('aria-label')
     play.textContent = state.loading && state.activeMethod === method ? '…' : state.activeMethod === method ? 'Ⅱ' : '▶'
     play.addEventListener('click', () => toggleMethod(method))
     const progress = document.createElement('input')
@@ -284,7 +287,7 @@ function renderMethodRows() {
     progress.value = String(state.activeMethod === method ? audio.currentTime || 0 : 0)
     progress.className = 'method-progress'
     progress.dataset.method = method
-    progress.setAttribute('aria-label', `${method} playback position`)
+    progress.setAttribute('aria-label', `${method} ${t('playback position','播放位置')}`)
     progress.disabled = !state.work
     progress.addEventListener('input', () => { if (state.activeMethod === method) audio.currentTime = Number(progress.value) })
     const time = document.createElement('span')
@@ -296,8 +299,8 @@ function renderMethodRows() {
     download.href = state.work?.midiFiles?.[method] ?? '#'
     download.download = `${method.replaceAll(' ', '-')}.mid`
     download.textContent = '↓'
-    download.title = `Download ${method} MIDI`
-    download.setAttribute('aria-label', `Download ${method} MIDI`)
+    download.title = `${t('Download','下载')} ${method} MIDI`
+    download.setAttribute('aria-label', `${t('Download','下载')} ${method} MIDI`)
     if (!state.work) download.setAttribute('aria-disabled', 'true')
     controls.append(play, progress, time, download)
     row.append(copy, controls)
@@ -422,8 +425,8 @@ async function loadKern(work) {
   el.scoreHeading.textContent = displayTitle(work)
   el.kernDownload.href = work.scorePath
   el.kernDownload.download = `${work.work.split('/').at(-1).replace(/\.mid$/, '')}.krn`
-  el.scoreStage.innerHTML = '<div class="loading">Engraving score…</div>'
-  el.scorePage.textContent = 'Rendering'
+  el.scoreStage.innerHTML = `<div class="loading">${t('Engraving score…','乐谱排版中…')}</div>`
+  el.scorePage.textContent = t('Rendering','排版中')
   try {
     const pages = await scoreViewer.render(work.scorePath)
     if (!pages || state.work !== work) return
@@ -491,16 +494,12 @@ function setView(view) {
 }
 
 function init() {
-  const barOptions = FIELDS.map(field => `<option value="${field.key}">${field.label}</option>`).join('')
-  el.barMetric.innerHTML = barOptions
-  el.barMetric.value = state.barMetric
   el.barMetric.addEventListener('change', () => { state.barMetric = el.barMetric.value; renderMetrics() })
   document.querySelectorAll('.dataset-button').forEach(button => button.addEventListener('click', () => {
     changeCorpus(button.dataset.dataset)
     document.querySelectorAll('.dataset-button').forEach(item => item.classList.toggle('active', item === button))
   }))
   document.querySelectorAll('.view-button').forEach(button => button.addEventListener('click', () => setView(button.dataset.view)))
-  document.querySelectorAll('.language-button').forEach(button => button.addEventListener('click', () => { state.language = button.dataset.language; applyLanguage() }))
   metricHelp.open.addEventListener('click', () => { metricHelp.panel.hidden = false })
   metricHelp.close.addEventListener('click', () => { metricHelp.panel.hidden = true })
   metricHelp.panel.addEventListener('click', event => { if (event.target === metricHelp.panel) metricHelp.panel.hidden = true })
@@ -521,7 +520,7 @@ function init() {
     else audio.pause()
   })
   renderLegend()
-  applyLanguage()
+  bindLanguage(lang => { state.language = lang; applyLanguage() })
   renderAll()
 }
 

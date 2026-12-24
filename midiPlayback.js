@@ -115,7 +115,7 @@ export function parseMidi(buffer) {
 export function renderMidiAudio(midiPath, { cache = true, signal, buffer } = {}) {
   if (cache && audioCache.has(midiPath)) return audioCache.get(midiPath)
   const request = buffer ? Promise.resolve(buffer) :
-    fetch(`/${midiPath}`, {signal}).then(response => {
+    fetch(midiPath, {signal}).then(response => {
       if (!response.ok) throw new Error('无法读取试听 MIDI。')
       return response.arrayBuffer()
     })
@@ -124,7 +124,7 @@ export function renderMidiAudio(midiPath, { cache = true, signal, buffer } = {})
     const soundFont = await pianoBank(notes, new URL('./assets/audio/', import.meta.url), signal)
     signal?.throwIfAborted()
     return new Promise((resolve, reject) => {
-    const worker = new Worker('/assets/audio/synth-worker.js?v=2')
+    const worker = new Worker('./assets/audio/synth-worker.js?v=2')
     worker.onmessage = ({ data }) => {
       worker.terminate()
       if (data.error) reject(new Error(data.error))

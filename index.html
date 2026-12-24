@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-language="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ee">
+  <link rel="icon" href="assets/inspire-mark.svg?v=2" sizes="any">
+  <title data-zh="INSPIRE · 谱面与演奏对比">INSPIRE · Score and performance comparison</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="study-header-left">
+      <div class="brand"><img class="brand-mark" src="assets/inspire-mark.svg?v=2" alt=""><strong>INSPIRE</strong></div>
+      <nav class="study-nav"><a href="index.html" aria-current="page" data-zh="完整对比">Comparison</a><a href="case-study.html" data-zh="匿名听评">Listening test</a></nav>
+    </div>
+    <div class="topbar-meta"><span class="live-dot"></span><span id="dataset-caption">PC50 · Full score comparison</span><span class="topbar-divider"></span><span data-i18n="methodCount">8 methods</span><div class="language-switch" role="group" aria-label="Language"><button class="language-button" data-language="zh">中文</button><button class="language-button active" data-language="en">EN</button></div></div>
+  </header>
+
+  <main class="workspace">
+    <section class="left-column">
+      <section class="panel track-panel" aria-labelledby="track-heading">
+        <div class="panel-heading track-heading">
+          <div class="heading-copy"><h1 id="track-heading" data-i18n="trackHeading">Works</h1></div>
+          <div class="dataset-switch" role="group" aria-label="Dataset">
+            <button class="dataset-button active" data-dataset="PC50">PC50 <span>50</span></button>
+            <button class="dataset-button" data-dataset="ASAP23">ASAP23 <span>23</span></button>
+          </div>
+        </div>
+        <div class="table-header track-table-header"><span data-i18n="composerWork">Composer / Work</span><span data-i18n="duration">Duration</span></div>
+        <div class="track-scroll" id="track-list" role="listbox" aria-label="Works"></div>
+      </section>
+
+      <section class="panel metrics-panel" aria-labelledby="metrics-heading">
+        <div class="panel-heading metrics-heading">
+          <div class="heading-copy"><h2 id="metrics-heading" data-i18n="performanceMetrics">Performance metrics</h2></div>
+          <div class="view-switch" role="tablist" aria-label="Metric view">
+            <button class="view-button" data-view="table" role="tab" aria-selected="false" title="表格" data-title-zh="表格" data-title-en="Table">▤</button>
+            <button class="view-button active" data-view="radar" role="tab" aria-selected="true" title="雷达图" data-title-zh="雷达图" data-title-en="Radar">◎</button>
+            <button class="view-button" data-view="bars" role="tab" aria-selected="false" title="柱状图" data-title-zh="柱状图" data-title-en="Bars">▥</button>
+            <button class="metric-help-button" id="metric-help-button" type="button" aria-label="指标说明" title="指标说明">?</button>
+          </div>
+        </div>
+        <div class="metric-subhead"><span id="metric-scope">PC50 · mean across 50 works</span><select id="bar-metric" aria-label="Bar chart metric" hidden></select></div>
+        <div class="metrics-content" id="metrics-content"></div>
+        <div class="metric-legend" id="metric-legend"></div>
+      </section>
+    </section>
+
+    <section class="right-column">
+      <section class="panel score-panel" aria-labelledby="score-heading">
+        <div class="score-toolbar"><h2 id="score-heading">Choose a work</h2><div class="score-tools"><span class="score-page" id="score-page">—</span><a class="icon-link" id="kern-download" href="#" download title="Download score" aria-label="Download score">↓</a></div></div>
+        <div class="score-stage" id="score-stage">
+          <div class="score-empty"><span class="empty-glyph">♩</span><strong data-i18n="selectWork">Choose a work</strong><span data-i18n="scoreFollows">The score follows the selected performance.</span></div>
+        </div>
+      </section>
+
+      <section class="panel methods-panel" aria-labelledby="methods-heading">
+        <div class="panel-heading methods-heading">
+          <div class="heading-copy"><h2 id="methods-heading" data-i18n="listeningComparison">Listening comparison</h2></div>
+          <div class="player-status"><span class="live-dot" id="player-dot"></span><span id="player-status">Choose a work</span></div>
+        </div>
+        <div class="method-list" id="method-list"></div>
+      </section>
+    </section>
+  </main>
+  <aside class="metric-help" id="metric-help" hidden aria-labelledby="metric-help-title">
+    <div class="metric-help-head"><h2 id="metric-help-title">Metrics and data notes</h2><button type="button" id="metric-help-close" aria-label="Close">×</button></div>
+    <div id="metric-help-body"></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js?v=20261218-standard-v2"></script>
+</body>
+</html>

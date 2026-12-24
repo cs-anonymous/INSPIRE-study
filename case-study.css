@@ -102,3 +102,33 @@
   .example-matrix .matrix-header, .example-matrix .recording-row { min-width: 950px; }
   .case-navigation { position: sticky; bottom: 0; z-index: 4; }
 }
+
+.study-topbar { justify-content: space-between; }
+.study-main { overflow-y: auto; }
+.study-intro { max-height: none; }
+.study-done h1 { margin: 8px 0; }
+#personal-results { font-size: 13px; }
+#personal-results table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-variant-numeric: tabular-nums; }
+#personal-results th, #personal-results td { padding: 9px 8px; text-align: left; border-bottom: 1px solid var(--line); }
+#personal-results th { color: var(--green-dark); font-size: 12px; }
+#personal-results td:nth-last-child(-n+2) {
+  width: 27%; background: linear-gradient(90deg, #e0efe7 var(--score), transparent var(--score)) left bottom / 100% 5px no-repeat;
+}
+#personal-results details { border-top: 1px solid var(--line); }
+#personal-results summary { padding: 13px 0; cursor: pointer; color: var(--green-dark); }
+.result-actions { display: flex; justify-content: space-between; margin-top: 20px; font-size: 13px; }
+@media (max-width: 620px) {
+  .study-done { padding: 16px; }
+  #personal-results { font-size: 11px; }
+  #personal-results th, #personal-results td { padding: 9px 3px; }
+  .recording-matrix .recording-row { min-width: 0; grid-template-columns: 56px 1fr; gap: 8px; padding: 12px; }
+  .recording-matrix .matrix-header { display: none; }
+  .recording-matrix .rating-cell, .example-reason-cell { grid-column: 1 / -1; }
+  .recording-matrix .rating-cell { display: flex; justify-content: space-between; align-items: center; }
+  .rating-cell::before { content: 'Rhythm'; font-size: 12px; }
+  .rating-cell + .rating-cell::before { content: 'Expression'; }
+  html[lang="zh-CN"] .rating-cell::before { content: '节奏自然度'; }
+  html[lang="zh-CN"] .rating-cell + .rating-cell::before { content: '表现力'; }
+  .star-button { width: 34px; height: 34px; }
+}
+.case-navigation button[hidden] { display: none; }
